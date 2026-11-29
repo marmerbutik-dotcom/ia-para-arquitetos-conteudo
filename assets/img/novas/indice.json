@@ -1847,5 +1847,51 @@
     "peca": "story-01 21:30 (capa do reel também)"
    }
   ]
+ },
+ {
+  "arquivo": "novas/praia-2026-11-29/1-planta.jpg",
+  "cenario": "casa na praia (sobrado tropical de 2 pavimentos em L, reboco branco, telha cerâmica, esquadrias de cumaru, restinga e coqueiros, manhã de sol)",
+  "data": "2026-11-29",
+  "canva_media": "MAHcQWmoFt0",
+  "sequencia": "praia-2026-11-29",
+  "descricao": "Croqui a nanquim em perspectiva da casa de praia de 2 pavimentos em L, varanda de quatro águas, chaminé, deck e restinga, sobre papel na mesa com régua, lápis e trena; selo de geração no canto removido",
+  "usos": [
+   {
+    "data": "2026-11-29",
+    "peca": "reel 20:40"
+   }
+  ]
+ },
+ {
+  "arquivo": "novas/praia-2026-11-29/2-estrutura.jpg",
+  "cenario": "casa na praia (sobrado tropical de 2 pavimentos em L, reboco branco, telha cerâmica, esquadrias de cumaru, restinga e coqueiros, manhã de sol)",
+  "data": "2026-11-29",
+  "canva_media": "MAHcQcRd7-g",
+  "sequencia": "praia-2026-11-29",
+  "descricao": "Estrutura de concreto cru da mesma casa: pilares, vigas, lajes, escada interna, telhado só no madeiramento, deck nas vigas e areia de obra; tirada da casa pronta, mesma câmera aérea",
+  "usos": [
+   {
+    "data": "2026-11-29",
+    "peca": "reel 20:40"
+   }
+  ]
+ },
+ {
+  "arquivo": "novas/praia-2026-11-29/3-pronta.jpg",
+  "cenario": "casa na praia (sobrado tropical de 2 pavimentos em L, reboco branco, telha cerâmica, esquadrias de cumaru, restinga e coqueiros, manhã de sol)",
+  "data": "2026-11-29",
+  "canva_media": "MAHcQaExd-g",
+  "sequencia": "praia-2026-11-29",
+  "descricao": "Casa de praia pronta em vista aérea 3/4: reboco branco, telha cerâmica, cumaru, varanda de quatro águas, deck, caminho de pedras, coqueiros e o mar, manhã de sol",
+  "usos": [
+   {
+    "data": "2026-11-29",
+    "peca": "reel 20:40"
+   },
+   {
+    "data": "2026-11-29",
+    "peca": "story 21:30 link"
+   }
+  ]
  }
 ]

@@ -1,0 +1,29 @@
+{
+ "data": "2026-11-29",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 15.8,
+   "legenda": "Render com IA de casa de praia: 3 imagens na mesma câmera aérea, do croqui à manhã de sol.\n\nRender com IA é projeto? Não. É imagem de apresentação feita sobre o seu projeto, que continua sendo a referência das medidas.\n\n1 · Croqui: os 2 pavimentos em L, a varanda coberta no canto, a chaminé, o deck e o caminho de pedras até a areia.\n2 · Estrutura: pilares, vigas e lajes de concreto cru, a escada interna aparente e o telhado só no madeiramento.\n3 · Casa pronta: reboco branco, telha cerâmica, esquadrias de cumaru, a restinga e o mar ao fundo.\n\nNa casa de praia, use o telhado como régua. A varanda tem telhado de quatro águas e a chaminé sai do mesmo ponto no croqui, na estrutura e na casa pronta. Se a IA tira a chaminé ou troca as quatro águas por duas, a imagem já não mostra o seu projeto.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows, 60 prompts prontos e 7 templates em PDF e Word.\n\nSalve para explicar ao cliente a diferença entre imagem e projeto.\n\n#iaparaarquitetos #casadepraia #render #renderizacao #arquitetura",
+   "alt": "Render com IA de casa de praia: croqui a nanquim, estrutura de concreto e casa pronta com o mar ao fundo, mesma câmera",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}
