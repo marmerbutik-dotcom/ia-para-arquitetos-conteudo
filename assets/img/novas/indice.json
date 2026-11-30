@@ -1893,5 +1893,65 @@
     "peca": "story 21:30 link"
    }
   ]
+ },
+ {
+  "arquivo": "novas/leitura-2026-11-30/1-planta.jpg",
+  "cenario": "móveis em diferentes cenários (poltrona de leitura, luminária de piso e aparador numa sala de leitura de casa na montanha, japandi, manhã de inverno com névoa)",
+  "data": "2026-11-30",
+  "canva_media": "MAHcWbhhp60",
+  "sequencia": "leitura-2026-11-30",
+  "descricao": "Planta técnica 2D da sala de leitura: janela larga no fundo, estante embutida à esquerda, aparador à direita, lareira de canto, poltrona com luminária junto à janela, tapete, cotas",
+  "usos": [
+   {
+    "data": "2026-11-30",
+    "peca": "reel 20:40"
+   }
+  ]
+ },
+ {
+  "arquivo": "novas/leitura-2026-11-30/2-humanizada.jpg",
+  "cenario": "móveis em diferentes cenários (poltrona de leitura, luminária de piso e aparador numa sala de leitura de casa na montanha, japandi, manhã de inverno com névoa)",
+  "data": "2026-11-30",
+  "canva_media": "MAHcWf6uSog",
+  "sequencia": "leitura-2026-11-30",
+  "descricao": "Mesma planta humanizada vista de cima: carvalho claro, tapete de lã, poltrona de couro caramelo com luminária, estante de freijó, lareira de pedra acesa, luz da manhã",
+  "usos": [
+   {
+    "data": "2026-11-30",
+    "peca": "reel 20:40"
+   }
+  ]
+ },
+ {
+  "arquivo": "novas/leitura-2026-11-30/3-obra.jpg",
+  "cenario": "móveis em diferentes cenários (poltrona de leitura, luminária de piso e aparador numa sala de leitura de casa na montanha, japandi, manhã de inverno com névoa)",
+  "data": "2026-11-30",
+  "canva_media": "MAHcWZzFBwc",
+  "sequencia": "leitura-2026-11-30",
+  "descricao": "Obra crua da sala de leitura: reboco, contrapiso, nichos da estante e da lareira em alvenaria, eletroduto no teto, mesma janela para as montanhas na névoa; tirada do render, mesma câmera",
+  "usos": [
+   {
+    "data": "2026-11-30",
+    "peca": "reel 20:40"
+   }
+  ]
+ },
+ {
+  "arquivo": "novas/leitura-2026-11-30/4-render.jpg",
+  "cenario": "móveis em diferentes cenários (poltrona de leitura, luminária de piso e aparador numa sala de leitura de casa na montanha, japandi, manhã de inverno com névoa)",
+  "data": "2026-11-30",
+  "canva_media": "MAHcWSXSFPk",
+  "sequencia": "leitura-2026-11-30",
+  "descricao": "Sala de leitura japandi vista da porta: poltrona de couro caramelo e luminária de piso junto à janela larga, estante de freijó com livros, aparador, lareira, montanhas e pinheiros na névoa da manhã de inverno",
+  "usos": [
+   {
+    "data": "2026-11-30",
+    "peca": "reel 20:40"
+   },
+   {
+    "data": "2026-11-30",
+    "peca": "story 21:30 link"
+   }
+  ]
  }
 ]
