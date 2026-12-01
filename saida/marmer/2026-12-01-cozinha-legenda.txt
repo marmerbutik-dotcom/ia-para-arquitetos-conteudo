@@ -1,0 +1,16 @@
+Render com IA de cozinha: 4 imagens na mesma câmera, da planta técnica à ilha de pedra na luz da tarde.
+
+A IA substitui o arquiteto? Não. Ela gera imagem; projeto, responsabilidade técnica e assinatura continuam com o arquiteto.
+
+1 · Planta técnica: a bancada em L com a pia sob a janela larga, a ilha com cooktop no centro, a torre de forno à esquerda e a mesa de jantar à direita.
+2 · Planta humanizada: porcelanato claro, pedra clara na ilha e na bancada, nogueira na marcenaria e tapete sob a mesa, vistos de cima.
+3 · Obra crua: reboco, contrapiso, a base da ilha em alvenaria e os pontos de água na parede sob a janela.
+4 · Render final: a ilha de pedra com banquetas, a marcenaria de nogueira, a mesa de jantar e a serra com araucárias na janela.
+
+Na cozinha, quem decide a ilha é você. Ela tem a mesma medida e o mesmo lugar na planta técnica, na obra crua e no render. Se a IA alarga a ilha ou tira a pia de baixo da janela, corrija o prompt antes de mostrar ao cliente.
+
+O manual IA para Arquitetos é da Marmer Butik. O render de apresentação é o Workflow 01, com cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows, 60 prompts prontos e 7 templates em PDF e Word.
+
+Conheça o manual em iaparaarquitetos.com.br e siga @ia.para.arquitetos.
+
+#iaparaarquitetos #marmerbutik #arquitetura #cozinha #render
