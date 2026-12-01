@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-01",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 15.8,
+   "legenda": "Render com IA de casa na serra: 3 imagens na mesma câmera aérea, da prancha a nanquim à noite com as janelas acesas.\n\nPreciso de modelo 3D para usar IA? Não: dá para partir de foto ou croqui. Quem usa Enscape, V-Ray ou Corona pode usar o Veras dentro do programa.\n\n1 · Planta: a prancha com a perspectiva, as plantas dos 2 pavimentos e o corte, com o deck sobre pilares na encosta.\n2 · Estrutura: pilares, vigas e lajes de concreto cru, a escada aparente e a chaminé já no lugar, no meio da terra da obra.\n3 · Casa pronta: pedra cinza, cumaru, telhado metálico escuro, as araucárias em volta e as janelas acesas na noite de inverno.\n\nNa casa de encosta, use o deck como régua. Ele sai do mesmo canto e sobre os mesmos pilares na prancha, na estrutura e na casa pronta. Se a IA muda o deck de lado ou tira a chaminé, a imagem já não mostra o seu projeto.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows, 60 prompts prontos e 4 vídeo-aulas.\n\nSalve para apresentar a próxima casa na serra.\n\n#iaparaarquitetos #render #renderdefachada #casanaserra #arquitetura",
+   "alt": "Render com IA de casa na serra: prancha a nanquim, estrutura de concreto e casa de pedra e madeira acesa à noite, mesma câmera",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}

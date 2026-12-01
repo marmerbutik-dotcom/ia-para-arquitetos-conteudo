@@ -1953,5 +1953,72 @@
     "peca": "story 21:30 link"
    }
   ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-01/1-planta.jpg",
+  "cenario": "casa na montanha (rústica contemporânea de 2 pavimentos em pedra cinza e cumaru, telhado metálico escuro, deck sobre pilares na encosta, araucárias, noite de inverno com luzes acesas)",
+  "data": "2026-12-01",
+  "canva_media": "MAHccVri-Dg",
+  "sequencia": "montanha-2026-12-01",
+  "descricao": "Prancha a nanquim sobre mesa de madeira: perspectiva, plantas dos 2 pavimentos e corte da casa, régua e lápis",
+  "usos": [
+   "2026-12-01 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-01/2-estrutura.jpg",
+  "cenario": "casa na montanha (rústica contemporânea de 2 pavimentos em pedra cinza e cumaru, telhado metálico escuro, deck sobre pilares na encosta, araucárias, noite de inverno com luzes acesas)",
+  "data": "2026-12-01",
+  "canva_media": "MAHcccWRPXo",
+  "sequencia": "montanha-2026-12-01",
+  "descricao": "Estrutura de concreto da mesma casa, mesma câmera aérea: pilares, lajes, escada, chaminé, terreno de obra, fim de tarde nublado",
+  "usos": [
+   "2026-12-01 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-01/3-pronta.jpg",
+  "cenario": "casa na montanha (rústica contemporânea de 2 pavimentos em pedra cinza e cumaru, telhado metálico escuro, deck sobre pilares na encosta, araucárias, noite de inverno com luzes acesas)",
+  "data": "2026-12-01",
+  "canva_media": "MAHccUtIWtU",
+  "sequencia": "montanha-2026-12-01",
+  "descricao": "Casa de pedra e cumaru à noite com janelas acesas, deck sobre pilares, araucárias e serra nevada, vista aérea 3/4",
+  "usos": [
+   "2026-12-01 reel 20:40",
+   "2026-12-01 story 21:30"
+  ]
+ },
+ {
+  "arquivo": "novas/cozinha-2026-12-01/1-planta.jpg",
+  "cenario": "área interna (cozinha da casa na serra com ilha de pedra clara, marcenaria de nogueira e janela para a serra, luz da tarde de inverno)",
+  "data": "2026-12-01",
+  "canva_media": "MAHccZEwYIY",
+  "sequencia": "cozinha-2026-12-01",
+  "descricao": "Planta técnica 2D da cozinha: bancada em L, ilha com cooktop, torre de forno à esquerda, mesa de jantar à direita, janela no fundo",
+  "usos": [
+   "2026-12-01 marmer 14:00"
+  ]
+ },
+ {
+  "arquivo": "novas/cozinha-2026-12-01/2-humanizada.jpg",
+  "cenario": "área interna (cozinha da casa na serra com ilha de pedra clara, marcenaria de nogueira e janela para a serra, luz da tarde de inverno)",
+  "data": "2026-12-01",
+  "canva_media": "MAHccSypABM",
+  "sequencia": "cozinha-2026-12-01",
+  "descricao": "Planta humanizada: porcelanato claro, pedra clara, nogueira, tapete sob a mesa, plantas e sombras da tarde",
+  "usos": [
+   "2026-12-01 marmer 14:00"
+  ]
+ },
+ {
+  "arquivo": "novas/cozinha-2026-12-01/4-render.jpg",
+  "cenario": "área interna (cozinha da casa na serra com ilha de pedra clara, marcenaria de nogueira e janela para a serra, luz da tarde de inverno)",
+  "data": "2026-12-01",
+  "canva_media": "MAHccZQrmmw",
+  "sequencia": "cozinha-2026-12-01",
+  "descricao": "Render da cozinha: ilha de pedra clara com banquetas, marcenaria de nogueira, mesa de jantar e janela larga para a serra com araucárias, luz da tarde",
+  "usos": [
+   "2026-12-01 marmer 14:00"
+  ]
  }
 ]

@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-01",
+ "obs": "Terça, grade enxuta (19/11): reel 20:40 evolução de casa (dia ímpar) e story link 21:30. Sem carrossel (não é quarta). Reel da Marmer às 14:00 (terça) com a sequência de interior (cozinha da casa na serra), vídeo próprio em saida/marmer. Nada agendado antes para o dia nas duas marcas (14:00 livre na Marmer). Rodízio: casa na montanha (2º), rústica contemporânea de 2 pavimentos em pedra cinza e cumaru, telhado metálico escuro, deck sobre pilares na encosta, araucárias, noite de inverno com luzes acesas; combinação nova em 14 dias (23/11 foi concreto em terraços na manhã de sol). Interior: cozinha da mesma casa (área interna mais próxima; última cozinha em 20/11), ilha de pedra clara, nogueira, luz da tarde. Métricas de 23 a 29/11: o reel de 28/11 (render com IA da varanda gourmet, noite com luz acesa) foi de 1 para 117 de alcance; repetidos o gancho 'Render com IA da …', a palavra-chave 'render com IA' e a cena noturna com luz acesa. Semrush sem unidades de API: palavra-chave pelo GUIA 4b. Pergunta AEO: 'preciso de modelo 3D?' (IA) e 'a IA substitui o arquiteto?' (Marmer), sem uso em 7 dias. Frases: Mesma câmera / Mesma arquitetura (IA) e O arquiteto decide / A IA executa (Marmer).",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render com IA da",
+    "casa na serra"
+   ],
+   "rotulo": "CASA NA SERRA",
+   "etapas": [
+    {
+     "img": "novas/montanha-2026-12-01/1-planta.jpg",
+     "nome": "Planta"
+    },
+    {
+     "img": "novas/montanha-2026-12-01/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "trans": "luz",
+     "prompt": "a partir desta planta: 2 pavimentos, chaminé e deck sobre pilares na encosta"
+    },
+    {
+     "img": "novas/montanha-2026-12-01/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "trans": "ergue",
+     "prompt": "mesma câmera, mesma estrutura: pedra, cumaru e as janelas acesas"
+    }
+   ],
+   "frase": [
+    "Mesma câmera.",
+    "Mesma arquitetura."
+   ],
+   "legenda": "Render com IA de casa na serra: 3 imagens na mesma câmera aérea, da prancha a nanquim à noite com as janelas acesas.\n\nPreciso de modelo 3D para usar IA? Não: dá para partir de foto ou croqui. Quem usa Enscape, V-Ray ou Corona pode usar o Veras dentro do programa.\n\n1 · Planta: a prancha com a perspectiva, as plantas dos 2 pavimentos e o corte, com o deck sobre pilares na encosta.\n2 · Estrutura: pilares, vigas e lajes de concreto cru, a escada aparente e a chaminé já no lugar, no meio da terra da obra.\n3 · Casa pronta: pedra cinza, cumaru, telhado metálico escuro, as araucárias em volta e as janelas acesas na noite de inverno.\n\nNa casa de encosta, use o deck como régua. Ele sai do mesmo canto e sobre os mesmos pilares na prancha, na estrutura e na casa pronta. Se a IA muda o deck de lado ou tira a chaminé, a imagem já não mostra o seu projeto.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows, 60 prompts prontos e 4 vídeo-aulas.\n\nSalve para apresentar a próxima casa na serra.\n\n#iaparaarquitetos #render #renderdefachada #casanaserra #arquitetura",
+   "alt": "Render com IA de casa na serra: prancha a nanquim, estrutura de concreto e casa de pedra e madeira acesa à noite, mesma câmera"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/montanha-2026-12-01/3-pronta.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 60 prompts"
+  }
+ ]
+}
