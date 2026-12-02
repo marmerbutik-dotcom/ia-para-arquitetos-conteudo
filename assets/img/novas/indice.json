@@ -2031,5 +2031,83 @@
   "usos": [
    "2026-12-01 marmer 14:00"
   ]
+ },
+ {
+  "arquivo": "novas/apto-2026-12-02/1-planta.jpg",
+  "cenario": "apartamento (sala ampla integrada à varanda, contemporânea minimalista, porcelanato claro, carvalho e linho, noite com luzes acesas e a cidade iluminada)",
+  "data": "2026-12-02",
+  "canva_media": "MAHciedo2-M",
+  "descricao": "Planta técnica 2D da sala e jantar integrados: parede de vidro, varanda com bancada à direita, sofá em L, mesa para 6, aparador, cotas",
+  "sequencia": "apto-2026-12-02",
+  "usos": [
+   "2026-12-02 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/apto-2026-12-02/2-humanizada.jpg",
+  "cenario": "apartamento (sala ampla integrada à varanda, contemporânea minimalista, porcelanato claro, carvalho e linho, noite com luzes acesas e a cidade iluminada)",
+  "data": "2026-12-02",
+  "canva_media": "MAHciRbDAeU",
+  "descricao": "Mesma planta humanizada vista de cima: porcelanato claro, deck de madeira na varanda, sofá em L de linho, mesa de carvalho, plantas; tirada da 1",
+  "sequencia": "apto-2026-12-02",
+  "usos": [
+   "2026-12-02 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/apto-2026-12-02/4-render.jpg",
+  "cenario": "apartamento (sala ampla integrada à varanda, contemporânea minimalista, porcelanato claro, carvalho e linho, noite com luzes acesas e a cidade iluminada)",
+  "data": "2026-12-02",
+  "canva_media": "MAHcibCUG-Y",
+  "descricao": "Sala ampla à noite na altura do olho: mesa de carvalho com 6 cadeiras, sofá em L de linho, pendente, luzes quentes e a cidade iluminada pela varanda; tirada da 2",
+  "sequencia": "apto-2026-12-02",
+  "usos": [
+   "2026-12-02 reel 20:40",
+   "2026-12-02 story 21:30"
+  ]
+ },
+ {
+  "arquivo": "novas/apto-2026-12-02/3-obra.jpg",
+  "cenario": "apartamento (sala ampla integrada à varanda, contemporânea minimalista, porcelanato claro, carvalho e linho, noite com luzes acesas e a cidade iluminada)",
+  "data": "2026-12-02",
+  "canva_media": "MAHciSn2RRU",
+  "descricao": "Obra crua da mesma sala, mesma câmera do render: contrapiso, reboco, eletrodutos no teto, lâmpada de obra e a cidade à noite no vão da varanda; tirada da 4",
+  "sequencia": "apto-2026-12-02",
+  "usos": [
+   "2026-12-02 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/bairro-2026-12-02/3-pronta.jpg",
+  "cenario": "casa de bairro (sobrado contemporâneo de tijolo claro e concreto, pergolado de madeira na garagem, ipê amarelo na calçada, entardecer)",
+  "data": "2026-12-02",
+  "canva_media": "MAHciUpFnHA",
+  "descricao": "Sobrado de bairro em vista aérea 3/4: tijolo claro, esquadrias pretas, garagem com pergolado de madeira, jardim, muro baixo, ipê amarelo na calçada, entardecer",
+  "sequencia": "bairro-2026-12-02",
+  "usos": [
+   "2026-12-02 carrossel 19:30 (capa e slide 4)"
+  ]
+ },
+ {
+  "arquivo": "novas/bairro-2026-12-02/2-estrutura.jpg",
+  "cenario": "casa de bairro (sobrado contemporâneo de tijolo claro e concreto, pergolado de madeira na garagem, ipê amarelo na calçada, entardecer)",
+  "data": "2026-12-02",
+  "canva_media": "MAHciSPQj7U",
+  "descricao": "Estrutura de concreto do mesmo sobrado, mesma câmera aérea: pilares, vigas, lajes, escada, escoras e areia de obra; tirada da 3",
+  "sequencia": "bairro-2026-12-02",
+  "usos": [
+   "2026-12-02 carrossel 19:30"
+  ]
+ },
+ {
+  "arquivo": "novas/bairro-2026-12-02/1-planta.jpg",
+  "cenario": "casa de bairro (sobrado contemporâneo de tijolo claro e concreto, pergolado de madeira na garagem, ipê amarelo na calçada, entardecer)",
+  "data": "2026-12-02",
+  "canva_media": "MAHciaEBJZY",
+  "descricao": "Prancha a nanquim sobre mesa de madeira: perspectiva do sobrado e plantas dos 2 pavimentos, régua, esquadro, lápis e borracha; tirada da 3",
+  "sequencia": "bairro-2026-12-02",
+  "usos": [
+   "2026-12-02 carrossel 19:30"
+  ]
  }
 ]

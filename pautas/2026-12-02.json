@@ -1,0 +1,110 @@
+{
+ "data": "2026-12-02",
+ "obs": "Quarta, grade enxuta (19/11): reel 20:40 evolução de interior (dia par) em formato pergunta-mito/FAQ (cumpre o FAQ semanal do 4b), carrossel de etapas às 19:30 e story link às 21:30. Sem reel da Marmer (não é terça nem sexta). Nada agendado antes para o dia. Cenários: apartamento (sala ampla integrada à varanda, contemporânea minimalista, porcelanato claro, carvalho e linho, noite com luzes acesas e a cidade iluminada) e casa de bairro (sobrado contemporâneo de tijolo claro e concreto, pergolado de madeira, ipê amarelo na calçada, entardecer); combinações novas em 14 dias. Semrush sem unidades de API: palavras-chave pelo GUIA 4b ('IA para arquitetos' no reel FAQ, 'do projeto à obra com IA' no carrossel). Métricas 24/11 a 01/12: a varanda gourmet noturna de 28/11 segue na frente (119 de alcance), os outros reels entre 3 e 16; salvamentos 0. Aplicado: cena noturna com luz acesa no reel e a conta do escritório (fato do item 2) como pergunta, para buscar salvamento.",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "IA para arquitetos:",
+    "quantas horas voltam?"
+   ],
+   "rotulo": "APARTAMENTO",
+   "etapas": [
+    {
+     "img": "novas/apto-2026-12-02/1-planta.jpg",
+     "nome": "Planta técnica"
+    },
+    {
+     "img": "novas/apto-2026-12-02/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "trans": "scan",
+     "prompt": "mesmas paredes, vista de cima: porcelanato claro, deck e sofá em L de linho"
+    },
+    {
+     "img": "novas/apto-2026-12-02/3-obra.jpg",
+     "nome": "Obra crua",
+     "trans": "mergulho",
+     "foco": [
+      0.43,
+      0.52
+     ]
+    },
+    {
+     "img": "novas/apto-2026-12-02/4-render.jpg",
+     "nome": "Render final",
+     "trans": "linhas",
+     "prompt": "mesma câmera, mesma obra: carvalho, linho e a cidade acesa à noite"
+    }
+   ],
+   "frase": [
+    "O arquiteto decide.",
+    "A IA executa."
+   ],
+   "legenda": "IA para arquitetos: quantas horas voltam por mês? A sala do apartamento em 4 imagens, da planta à cidade acesa.\n\nQuanto tempo a IA devolve por mês? Cerca de 40 h num escritório com 2 projetos por mês. Só no render, a conta é 8 × (4 h − 15 min) = 30 h.\n\nEste reel mostra a parte do render, na mesma câmera:\n\n1 · Planta técnica: sala e jantar integrados, a parede de vidro e a varanda com bancada, definidos por você.\n2 · Planta humanizada: porcelanato claro, deck de madeira, sofá em L de linho e mesa de carvalho, vistos de cima.\n3 · Obra crua: contrapiso, reboco e eletrodutos no teto, na mesma câmera do render.\n4 · Render final: a sala à noite, luzes quentes acesas, pendente sobre a mesa e a cidade iluminada pela varanda.\n\nAs horas só voltam se você não precisar refazer a imagem. Antes de enviar ao cliente, confira o ponto de luz do teto: na obra crua e no render, ele fica no mesmo lugar. Se a IA muda o pendente de posição, refaça.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows, 60 prompts prontos e uma planilha de ROI para fazer a conta do seu escritório.\n\nSalve e refaça a conta com o número de renders do seu mês.\n\n#iaparaarquitetos #escritoriodearquitetura #designdeinteriores #render",
+   "alt": "IA para arquitetos: planta técnica, planta humanizada, obra crua e sala de apartamento pronta à noite com a cidade acesa, mesma câmera"
+  }
+ ],
+ "carrosseis": [
+  {
+   "horario": "19:30",
+   "ia": true,
+   "tema": "Casa de bairro com IA",
+   "slides": [
+    {
+     "tipo": "capa",
+     "img": "novas/bairro-2026-12-02/3-pronta.jpg",
+     "eb": "Do projeto à obra com IA",
+     "titulo": "Do projeto ao *sobrado pronto.*",
+     "sub": "3 etapas na mesma câmera. O que a IA não faz está no slide 5.",
+     "fs": 92
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/bairro-2026-12-02/1-planta.jpg",
+     "nome": "Planta",
+     "n": "01",
+     "prompt": "Use esta prancha como base: 2 pavimentos, garagem lateral e muro baixo."
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/bairro-2026-12-02/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "n": "02",
+     "prompt": "Mesma câmera aérea: pilares, lajes e escada em concreto, sem fachada."
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/bairro-2026-12-02/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "n": "03",
+     "prompt": "Mesma estrutura: tijolo claro, pergolado de madeira e o ipê no entardecer."
+    },
+    {
+     "eb": "A IA substitui o arquiteto?",
+     "titulo": "Não. Ela gera *a imagem.*",
+     "corpo": "Os pilares da etapa 2 servem para apresentar a obra. Projeto, responsabilidade técnica e assinatura continuam com você."
+    },
+    {
+     "tipo": "cta",
+     "eb": "IA para arquitetos",
+     "titulo": "O manual de IA que faltava *no seu escritório.*",
+     "corpo": "7 workflows · 60 prompts · 4 vídeo-aulas"
+    }
+   ],
+   "legenda": "Do projeto à obra com IA: um sobrado de bairro em 3 etapas na mesma câmera aérea, da prancha ao entardecer.\n\nA IA substitui o arquiteto? Não. Ela gera imagem; projeto, responsabilidade técnica e assinatura continuam com o arquiteto.\n\n1 · Planta: a prancha a nanquim com a perspectiva e as plantas dos 2 pavimentos, a garagem lateral e o muro baixo.\n2 · Estrutura: pilares, vigas, lajes e a escada em concreto, sem fachada, tirados da casa pronta com a mesma câmera.\n3 · Casa pronta: tijolo claro, esquadrias pretas, pergolado de madeira na garagem e o ipê amarelo na calçada.\n\nOs pilares da etapa 2 servem para mostrar ao cliente como a casa sobe. Eles não substituem o projeto estrutural. Confira também a marquise da garagem: ela fica na mesma altura nas 3 imagens. Se a IA muda essa altura, refaça.\n\nArraste e copie o prompt de cada etapa. Cada um diz o que muda e o que fica.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01, em cerca de 15 min por imagem. São 7 workflows, 60 prompts prontos e 4 vídeo-aulas.\n\nSalve para apresentar o próximo projeto de casa.\n\n#iaparaarquitetos #projetodearquitetura #sobrado #arquitetura",
+   "alt": "Do projeto à obra com IA: prancha a nanquim, estrutura de concreto e sobrado de tijolo claro pronto ao entardecer, mesma câmera aérea"
+  }
+ ],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/apto-2026-12-02/4-render.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 60 prompts"
+  }
+ ]
+}
