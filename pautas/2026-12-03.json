@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-03",
+ "obs": "Quinta, grade enxuta (19/11): reel 20:40 evolução de casa (dia ímpar) e story link às 21:30. Sem carrossel (não é quarta) e sem reel da Marmer (não é terça nem sexta). Já estavam agendados para o dia 2 reels de cortes da VSL (11:40 e 17:40, fora da grade, ambos fechando em venda com 'Link na bio'): ficaram como estão e contam no mix, por isso o reel das 20:40 fecha em salvar. Cenário: chalé de montanha (chalé em A de madeira carbonizada escura, telhado metálico preto, empena de vidro, deck de madeira clara, hortênsias azuis, fim de tarde de verão com céu dourado); combinação nova em 14 dias (o chalé de 25/11 era de pedra clara e cedro, manhã de outono). Semrush sem unidades de API: palavra-chave pelo GUIA 4b ('render com IA'). Métricas 25/11 a 02/12: um reel com 120 de alcance (a varanda gourmet noturna de 28/11), os outros entre 0 e 16; salvamentos 0. Aplicado: luz acesa na casa pronta e a pergunta de tempo do Workflow 01 com número logo no gancho (fórmula de número primeiro, para buscar salvamento).",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render com IA:",
+    "de 4 h para 15 min"
+   ],
+   "rotulo": "CHALÉ NA SERRA",
+   "etapas": [
+    {
+     "img": "novas/chale-2026-12-03/1-planta.jpg",
+     "nome": "Planta"
+    },
+    {
+     "img": "novas/chale-2026-12-03/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "trans": "luz",
+     "prompt": "a partir desta prancha: chalé em A, pórticos de madeira e base de concreto"
+    },
+    {
+     "img": "novas/chale-2026-12-03/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "trans": "ergue",
+     "prompt": "mesma câmera, mesmo A: telhado metálico preto, vidro aceso e hortênsias"
+    }
+   ],
+   "frase": [
+    "Apresente a casa",
+    "antes da obra."
+   ],
+   "legenda": "Render com IA: de cerca de 4 h para cerca de 15 min por imagem. O chalé na serra em 3 etapas, na mesma câmera aérea.\n\nQuanto tempo leva um render de apresentação com IA? Cerca de 15 min por imagem, contra cerca de 4 h antes. É o Workflow 01 do manual IA para Arquitetos, que parte do seu modelo 3D.\n\nO reel mostra a sequência, sempre na mesma câmera:\n\n1 · Planta: a prancha a nanquim do chalé em A, sobre a mesa, com a perspectiva, a planta e o corte.\n2 · Estrutura: os pórticos de madeira em A sobre a base de concreto, sem cobertura, sem vidro, com o andaime ainda montado.\n3 · Casa pronta: telhado metálico preto, madeira escura, a empena de vidro acesa, o deck e as hortênsias no fim de tarde.\n\nOs 15 min só valem se a imagem sair certa. Antes de enviar ao cliente, confira o ângulo do A: ele é o mesmo na estrutura e na casa pronta. Se a IA abre ou fecha esse ângulo, refaça com a mesma câmera.\n\nNo manual IA para Arquitetos são 7 workflows, 60 prompts prontos e 4 vídeo-aulas. O projeto e a assinatura continuam com você.\n\nSalve para o próximo projeto de chalé.\n\n#iaparaarquitetos #render #chale #arquitetura",
+   "alt": "Render com IA de chalé de montanha: prancha a nanquim, pórticos de madeira em A e chalé pronto com hortênsias ao entardecer, mesma câmera"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/chale-2026-12-03/3-pronta.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 60 prompts"
+  }
+ ]
+}
