@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-04",
+ "obs": "Sexta, grade enxuta (19/11): reel 20:40 evolução de interior (dia par) e story link às 21:30. Sem carrossel (não é quarta). Reel da Marmer às 14:00 (sexta) com a segunda sequência do dia (casa: rancho na beira do rio), vídeo próprio em saida/marmer. Já estavam agendados para o dia 2 reels de cortes da VSL (11:40 e 17:40, fora da grade, ambos fechando em venda com 'Link na bio'): ficaram como estão e contam no mix, por isso o reel das 20:40 fecha em salvar. Cenários: rancho na beira do rio (6º do rodízio). Interior: suíte de casal do rancho, rústico contemporâneo (tijolo caiado, forro de peroba, madeira de demolição, linho cru), manhã de sol; casa (Marmer): rancho térreo de tijolo aparente e telha cerâmica com varandão e píer, entardecer de verão. Combinações novas em 14 dias (a suíte de 24/11 era de apartamento à noite; o rancho de 18/11 e a sala do rancho de 26/11 eram de fim de tarde, com outros materiais). Semrush sem unidades de API: palavra-chave pelo GUIA 4b ('render com IA'). Métricas 26/11 a 03/12: alcance de 120 e 111 em 2 reels (a varanda gourmet noturna de 28/11 e a casa de praia de 29/11), os outros entre 1 e 16; salvamentos 0; comentários 1 em quase todos. Aplicado: ambiente interno com a paisagem na abertura (como a varanda com a piscina) e a pergunta 'dá para mostrar antes da obra?', com um cuidado concreto no fim para buscar salvamento.",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render com IA:",
+    "a suíte antes da obra"
+   ],
+   "rotulo": "SUÍTE NO RANCHO",
+   "etapas": [
+    {
+     "img": "novas/suite-rancho-2026-12-04/1-planta.jpg",
+     "nome": "Planta técnica"
+    },
+    {
+     "img": "novas/suite-rancho-2026-12-04/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "trans": "scan",
+     "prompt": "humanize esta planta: madeira de demolição, linho cru e manta terracota"
+    },
+    {
+     "img": "novas/suite-rancho-2026-12-04/3-obra.jpg",
+     "nome": "Obra crua",
+     "trans": "mergulho",
+     "foco": [0.5, 0.42]
+    },
+    {
+     "img": "novas/suite-rancho-2026-12-04/4-render.jpg",
+     "nome": "Render final",
+     "trans": "linhas",
+     "prompt": "mesma câmera, mesmo vão: cama de linho, forro de peroba e o rio na porta"
+    }
+   ],
+   "frase": [
+    "Mesma câmera.",
+    "Mesma arquitetura."
+   ],
+   "legenda": "Render com IA de suíte: 4 imagens na mesma câmera, da planta técnica ao rio visto da cama numa manhã de sol.\n\nDá para mostrar a suíte pronta ao cliente antes da obra? Dá: gere o ambiente pronto a partir do seu projeto e tire dele a obra crua com a mesma câmera. É a lógica do Workflow 01 do manual IA para Arquitetos.\n\nO reel mostra a sequência:\n\n1 · Planta técnica: a cama de casal com os criados-mudos, a porta de vidro no fundo e a varanda.\n2 · Planta humanizada: madeira de demolição no piso, linho cru e manta terracota na cama, tapete de juta e o deck da varanda, vistos de cima.\n3 · Obra crua: tijolo sem reboco, contrapiso, o forro de madeira ainda bruto e o vão aberto para o rio.\n4 · Render final: tijolo caiado, forro de peroba, cama de linho, banco de couro, pendente de palha e o rio entre as árvores.\n\nNa suíte, o cuidado é o vão da porta de vidro. Ele fica no mesmo lugar e com a mesma largura na obra crua e no render. Se a IA alarga o vão ou muda as vigas do forro, refaça com a mesma câmera antes de mostrar ao cliente.\n\nNo manual IA para Arquitetos são 7 workflows e 60 prompts prontos. O projeto e a assinatura continuam com você.\n\nSalve para o próximo projeto de suíte.\n\n#iaparaarquitetos #renderdeinteriores #quartodecasal #designdeinteriores",
+   "alt": "Render com IA de suíte de rancho na beira do rio: planta técnica, planta humanizada, obra crua de tijolo e suíte pronta com o rio, mesma câmera"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/suite-rancho-2026-12-04/4-render.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 60 prompts"
+  }
+ ]
+}

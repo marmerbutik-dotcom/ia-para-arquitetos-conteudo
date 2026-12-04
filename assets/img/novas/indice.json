@@ -2143,5 +2143,83 @@
   "usos": [
    "2026-12-03 reel 20:40"
   ]
+ },
+ {
+  "arquivo": "novas/suite-rancho-2026-12-04/1-planta.jpg",
+  "cenario": "área interna (suíte de casal do rancho na beira do rio, rústico contemporâneo: tijolo caiado, forro de peroba, madeira de demolição e linho cru, manhã de sol)",
+  "data": "2026-12-04",
+  "canva_media": "MAHcudE0tSw",
+  "descricao": "Planta técnica 2D da suíte: cama de casal com criados-mudos, porta de vidro no fundo para a varanda",
+  "sequencia": "suite-rancho-2026-12-04",
+  "usos": [
+   "2026-12-04 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/suite-rancho-2026-12-04/2-humanizada.jpg",
+  "cenario": "área interna (suíte de casal do rancho na beira do rio, rústico contemporâneo: tijolo caiado, forro de peroba, madeira de demolição e linho cru, manhã de sol)",
+  "data": "2026-12-04",
+  "canva_media": "MAHcuaq8Lf8",
+  "descricao": "Mesma planta humanizada vista de cima: madeira de demolição, cama de linho com manta terracota, tapete de juta, deck da varanda; tirada da 1",
+  "sequencia": "suite-rancho-2026-12-04",
+  "usos": [
+   "2026-12-04 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/suite-rancho-2026-12-04/3-obra.jpg",
+  "cenario": "área interna (suíte de casal do rancho na beira do rio, rústico contemporâneo: tijolo caiado, forro de peroba, madeira de demolição e linho cru, manhã de sol)",
+  "data": "2026-12-04",
+  "canva_media": "MAHcuYbSQ2s",
+  "descricao": "Obra crua da suíte, mesma câmera do render: tijolo sem reboco, contrapiso, forro de madeira bruto, vão aberto para o rio; tirada da 4",
+  "sequencia": "suite-rancho-2026-12-04",
+  "usos": [
+   "2026-12-04 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/suite-rancho-2026-12-04/4-render.jpg",
+  "cenario": "área interna (suíte de casal do rancho na beira do rio, rústico contemporâneo: tijolo caiado, forro de peroba, madeira de demolição e linho cru, manhã de sol)",
+  "data": "2026-12-04",
+  "canva_media": "MAHcudQaWKU",
+  "descricao": "Suíte do rancho na altura do olho: tijolo caiado, forro de peroba, cama de linho, banco de couro, pendente de palha e o rio pela porta de vidro",
+  "sequencia": "suite-rancho-2026-12-04",
+  "usos": [
+   "2026-12-04 reel 20:40",
+   "2026-12-04 story 21:30"
+  ]
+ },
+ {
+  "arquivo": "novas/rancho-2026-12-04/1-planta.jpg",
+  "cenario": "rancho na beira do rio (térreo de tijolo maciço e telha cerâmica em duas águas, varandão com pilares de madeira, deck e píer, ipês roxos, entardecer de verão)",
+  "data": "2026-12-04",
+  "canva_media": "MAHcuVGGmGY",
+  "descricao": "Prancha a nanquim sobre mesa de madeira: perspectiva do rancho com píer, planta baixa e corte; tirada da 3",
+  "sequencia": "rancho-2026-12-04",
+  "usos": [
+   "2026-12-04 Marmer 14:00"
+  ]
+ },
+ {
+  "arquivo": "novas/rancho-2026-12-04/2-estrutura.jpg",
+  "cenario": "rancho na beira do rio (térreo de tijolo maciço e telha cerâmica em duas águas, varandão com pilares de madeira, deck e píer, ipês roxos, entardecer de verão)",
+  "data": "2026-12-04",
+  "canva_media": "MAHcuZSNaMU",
+  "descricao": "Estrutura do mesmo rancho, mesma câmera aérea: tijolo maciço, pilares de madeira e tesouras sem telhas, terreno de obra; tirada da 3",
+  "sequencia": "rancho-2026-12-04",
+  "usos": [
+   "2026-12-04 Marmer 14:00"
+  ]
+ },
+ {
+  "arquivo": "novas/rancho-2026-12-04/3-pronta.jpg",
+  "cenario": "rancho na beira do rio (térreo de tijolo maciço e telha cerâmica em duas águas, varandão com pilares de madeira, deck e píer, ipês roxos, entardecer de verão)",
+  "data": "2026-12-04",
+  "canva_media": "MAHcuR4ELzQ",
+  "descricao": "Rancho em vista aérea 3/4 ao entardecer: tijolo, telha cerâmica, varandão aceso, deck, píer e ipês roxos",
+  "sequencia": "rancho-2026-12-04",
+  "usos": [
+   "2026-12-04 Marmer 14:00"
+  ]
  }
 ]
