@@ -1,7 +1,0 @@
-{"tipo": "evolucao", "gancho": ["A IA substitui", "o arquiteto?"], "rotulo": "MARMER BUTIK",
- "etapas": [
-  {"img": "novas/cozinha-2026-12-01/1-planta.jpg", "nome": "Planta técnica"},
-  {"img": "novas/cozinha-2026-12-01/2-humanizada.jpg", "nome": "Planta humanizada", "trans": "scan", "prompt": "humanize esta planta: pedra clara, nogueira e porcelanato, mesmas paredes"},
-  {"img": "novas/cozinha-2026-12-01/3-obra.jpg", "nome": "Obra crua", "trans": "mergulho", "foco": [0.47, 0.45]},
-  {"img": "novas/cozinha-2026-12-01/4-render.jpg", "nome": "Render final", "trans": "linhas", "prompt": "mesma câmera, mesma obra: ilha de pedra, nogueira e a serra na janela"}],
- "frase": ["O arquiteto decide.", "A IA executa."]}
