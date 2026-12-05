@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-05",
+ "obs": "Sábado, grade enxuta (19/11): reel 20:40 evolução de casa (dia ímpar) e story link às 21:30. Sem carrossel (não é quarta) e sem reel da Marmer (não é terça nem sexta). Já estavam agendados para o dia 2 reels da VSL/UGC (11:40 e 17:40) e 1 story da UGC (18:40), fora da grade, os 2 reels fechando em venda com 'Link na bio': ficaram como estão e contam no mix, por isso o reel das 20:40 fecha em salvar. Cenário: casa em frente ao lago (7º do rodízio): térrea tropical moderna de tijolo terracota, telhado verde, beirais finos de concreto, deck e píer, palmeiras, helicônias e vitórias-régias, manhã de sol de verão. Combinação nova em 14 dias (o lago de 27/11 era de madeira carbonizada com névoa de outono; o de 19/11, concreto claro em balanço ao fim de tarde). Semrush sem unidades de API: palavra-chave pelo GUIA 4b ('render com IA'). Métricas 27/11 a 04/12: alcance de 122 e 117 nos 2 melhores reels, os outros entre 2 e 34; salvamentos 0 em quase todos (1 num reel); comentários entre 0 e 4. Aplicado: pergunta-mito nova no banco do 4b ('preciso de modelo 3D?'), ainda não usada em 7 dias, com um cuidado concreto no fim para buscar salvamento.",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render com IA",
+    "sem modelo 3D?"
+   ],
+   "rotulo": "CASA NO LAGO",
+   "etapas": [
+    {
+     "img": "novas/lago-2026-12-05/1-planta.jpg",
+     "nome": "Planta"
+    },
+    {
+     "img": "novas/lago-2026-12-05/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "trans": "luz",
+     "prompt": "a partir desta prancha: casa térrea, laje de concreto e tijolo terracota"
+    },
+    {
+     "img": "novas/lago-2026-12-05/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "trans": "ergue",
+     "prompt": "mesma câmera, mesma laje: telhado verde, vidro, deck e o lago"
+    }
+   ],
+   "frase": [
+    "A geometria fica.",
+    "O resto muda."
+   ],
+   "legenda": "Render com IA sem modelo 3D: a casa no lago em 3 etapas, da prancha a nanquim à manhã de sol.\n\nPreciso de modelo 3D para usar IA? Não: dá para partir de foto ou croqui. Quem usa Enscape, V-Ray ou Corona pode usar o Veras dentro do programa.\n\nO reel mostra a sequência, sempre na mesma câmera:\n\n1 · Planta: a prancha a nanquim sobre a mesa, com a perspectiva, a planta baixa e o corte da casa.\n2 · Estrutura: laje plana e pilares de concreto, tijolo terracota até meia altura, escoras e a pilha de tijolos na margem.\n3 · Casa pronta: telhado verde, portas de vidro de piso a teto voltadas para o deck, o píer, as palmeiras e as vitórias-régias no lago.\n\nNa casa no lago, o cuidado é a linha da laje. Ela fica na mesma altura e com o mesmo beiral na estrutura e na casa pronta. Se a IA engrossa o beiral ou muda o reflexo na água, refaça com a mesma câmera antes de mostrar ao cliente.\n\nNo manual IA para Arquitetos, o Workflow 01 parte do modelo 3D e o Workflow 03 parte da foto do imóvel. São 7 workflows e 60 prompts prontos; o projeto e a assinatura continuam com você.\n\nSalve para o próximo projeto à beira d'água.\n\n#iaparaarquitetos #renderizacao #casanolago #arquitetura",
+   "alt": "Render com IA de casa em frente ao lago: prancha a nanquim, estrutura de concreto e tijolo e casa pronta com telhado verde, mesma câmera"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/lago-2026-12-05/3-pronta.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 60 prompts"
+  }
+ ]
+}

@@ -2221,5 +2221,39 @@
   "usos": [
    "2026-12-04 Marmer 14:00"
   ]
+ },
+ {
+  "arquivo": "novas/lago-2026-12-05/1-planta.jpg",
+  "cenario": "casa em frente ao lago (térrea tropical moderna de tijolo terracota, telhado verde, beirais finos de concreto, deck e píer, palmeiras, helicônias e vitórias-régias, manhã de sol de verão)",
+  "data": "2026-12-05",
+  "canva_media": "MAHc0V_7cd8",
+  "descricao": "Prancha a nanquim sobre mesa de madeira clara: perspectiva da casa no lago, planta baixa e corte, régua, esquadro, lapiseira e borracha; tirada da 3",
+  "sequencia": "lago-2026-12-05",
+  "usos": [
+   "2026-12-05 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/lago-2026-12-05/2-estrutura.jpg",
+  "cenario": "casa em frente ao lago (térrea tropical moderna de tijolo terracota, telhado verde, beirais finos de concreto, deck e píer, palmeiras, helicônias e vitórias-régias, manhã de sol de verão)",
+  "data": "2026-12-05",
+  "canva_media": "MAHc0VeF4Jc",
+  "descricao": "Estrutura da mesma casa, mesma câmera: laje plana e pilares de concreto, tijolo terracota até meia altura, escoras, pilha de tijolos e terra na margem do lago; tirada da 3",
+  "sequencia": "lago-2026-12-05",
+  "usos": [
+   "2026-12-05 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/lago-2026-12-05/3-pronta.jpg",
+  "cenario": "casa em frente ao lago (térrea tropical moderna de tijolo terracota, telhado verde, beirais finos de concreto, deck e píer, palmeiras, helicônias e vitórias-régias, manhã de sol de verão)",
+  "data": "2026-12-05",
+  "canva_media": "MAHc0ZUSePg",
+  "descricao": "Casa térrea de tijolo terracota com telhado verde em frente ao lago: portas de vidro, deck e píer, palmeiras, helicônias, vitórias-régias e morros, manhã de sol",
+  "sequencia": "lago-2026-12-05",
+  "usos": [
+   "2026-12-05 reel 20:40",
+   "2026-12-05 story 21:30"
+  ]
  }
 ]
