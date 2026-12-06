@@ -1,0 +1,60 @@
+{
+ "data": "2026-12-06",
+ "obs": "Domingo, grade enxuta (19/11): reel 20:40 evolução de interior (dia par) e story link às 21:30. Sem carrossel (não é quarta) e sem reel da Marmer (não é terça nem sexta). Já estavam agendados para o dia 1 reel da UGC (11:40, fecha em venda com 'Link na bio') e 1 story da UGC (12:40), fora da grade: ficaram como estão e contam no mix, por isso o reel das 20:40 fecha em salvar. Cenário: área interna (9º do rodízio) ligada à casa com piscina (8º): home office minimalista de carvalho claro, laca off-white e concreto polido, rasgo de luz no forro, piscina iluminada e palmeiras, noite com luz acesa. Combinação nova em 14 dias (o home office de 25/11 era tropical moderno de freijó ao fim de tarde). Semrush sem unidades de API: palavra-chave pelo GUIA 4b ('qual IA usar para render', da linha Ferramentas). Pergunta do banco 4b ainda não usada em 7 dias: 'Qual IA usar para render?'.",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Qual IA usar",
+    "para render?"
+   ],
+   "rotulo": "HOME OFFICE",
+   "etapas": [
+    {
+     "img": "novas/homeoffice-piscina-2026-12-06/1-planta.jpg",
+     "nome": "Planta técnica"
+    },
+    {
+     "img": "novas/homeoffice-piscina-2026-12-06/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "trans": "scan",
+     "prompt": "humanize esta planta: concreto claro, carvalho, couro caramelo e a piscina acesa"
+    },
+    {
+     "img": "novas/homeoffice-piscina-2026-12-06/3-obra.jpg",
+     "nome": "Obra crua",
+     "trans": "mergulho",
+     "foco": [
+      0.5,
+      0.38
+     ]
+    },
+    {
+     "img": "novas/homeoffice-piscina-2026-12-06/4-render.jpg",
+     "nome": "Render final",
+     "trans": "linhas",
+     "prompt": "mesma câmera, mesmo vão: carvalho claro, luz no forro e a piscina à noite"
+    }
+   ],
+   "frase": [
+    "Do papel à",
+    "apresentação."
+   ],
+   "legenda": "Qual IA usar para render: o home office com piscina em 4 imagens na mesma câmera, da planta técnica ao render noturno.\n\nQual IA usar para render de arquitetura? Para imagem: Veras, PromeAI, ChatGPT Images, Nano Banana (Gemini) e Midjourney. Quem já trabalha no Enscape, V-Ray ou Corona tem o Veras dentro do programa.\n\nO reel mostra a sequência:\n\n1 · Planta técnica: a mesa longa junto ao vidro, a estante, a poltrona de leitura, o deck e a piscina.\n2 · Planta humanizada: concreto claro no piso, mesa de carvalho, cadeira caramelo, deck de madeira e a piscina acesa, vistos de cima.\n3 · Obra crua: contrapiso, forro aberto com a tubulação, a bancada de concreto e o caixilho da parede de vidro.\n4 · Render final: carvalho claro, estante off-white, rasgo de luz no forro e a piscina iluminada lá fora.\n\nA ferramenta muda, o cuidado continua o mesmo. No render noturno, confira o caixilho da parede de vidro: os montantes ficam no mesmo lugar na obra crua e no render. Se a IA apaga um montante ou alarga o vão, refaça com a mesma câmera antes de mostrar ao cliente.\n\nNo manual IA para Arquitetos, o Workflow 01 leva do modelo 3D ao render de apresentação em cerca de 15 min por imagem (antes, cerca de 4 h). São 7 workflows e 60 prompts prontos; o projeto e a assinatura continuam com você.\n\nSalve para escolher a ferramenta no próximo projeto.\n\n#iaparaarquitetos #renderdeinteriores #homeoffice #inteligenciaartificial",
+   "alt": "Qual IA usar para render: home office com piscina em planta técnica, planta humanizada, obra crua e render noturno, mesma câmera"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/homeoffice-piscina-2026-12-06/4-render.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 60 prompts"
+  }
+ ]
+}

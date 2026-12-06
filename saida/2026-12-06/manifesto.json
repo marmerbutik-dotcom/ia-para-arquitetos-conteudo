@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-06",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 18.1,
+   "legenda": "Qual IA usar para render: o home office com piscina em 4 imagens na mesma câmera, da planta técnica ao render noturno.\n\nQual IA usar para render de arquitetura? Para imagem: Veras, PromeAI, ChatGPT Images, Nano Banana (Gemini) e Midjourney. Quem já trabalha no Enscape, V-Ray ou Corona tem o Veras dentro do programa.\n\nO reel mostra a sequência:\n\n1 · Planta técnica: a mesa longa junto ao vidro, a estante, a poltrona de leitura, o deck e a piscina.\n2 · Planta humanizada: concreto claro no piso, mesa de carvalho, cadeira caramelo, deck de madeira e a piscina acesa, vistos de cima.\n3 · Obra crua: contrapiso, forro aberto com a tubulação, a bancada de concreto e o caixilho da parede de vidro.\n4 · Render final: carvalho claro, estante off-white, rasgo de luz no forro e a piscina iluminada lá fora.\n\nA ferramenta muda, o cuidado continua o mesmo. No render noturno, confira o caixilho da parede de vidro: os montantes ficam no mesmo lugar na obra crua e no render. Se a IA apaga um montante ou alarga o vão, refaça com a mesma câmera antes de mostrar ao cliente.\n\nNo manual IA para Arquitetos, o Workflow 01 leva do modelo 3D ao render de apresentação em cerca de 15 min por imagem (antes, cerca de 4 h). São 7 workflows e 60 prompts prontos; o projeto e a assinatura continuam com você.\n\nSalve para escolher a ferramenta no próximo projeto.\n\n#iaparaarquitetos #renderdeinteriores #homeoffice #inteligenciaartificial",
+   "alt": "Qual IA usar para render: home office com piscina em planta técnica, planta humanizada, obra crua e render noturno, mesma câmera",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}

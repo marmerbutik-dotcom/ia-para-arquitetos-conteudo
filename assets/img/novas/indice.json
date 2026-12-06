@@ -2255,5 +2255,50 @@
    "2026-12-05 reel 20:40",
    "2026-12-05 story 21:30"
   ]
+ },
+ {
+  "arquivo": "novas/homeoffice-piscina-2026-12-06/1-planta.jpg",
+  "cenario": "área interna (home office minimalista de casa com piscina: carvalho claro, laca off-white, concreto polido, rasgo de luz no forro, piscina iluminada e palmeiras, noite com luz acesa)",
+  "data": "2026-12-06",
+  "canva_media": "MAHc6UobXmM",
+  "descricao": "Planta técnica 2D a traço preto: home office com mesa longa junto ao vidro, estante, poltrona, deck e piscina, cotas sem texto legível",
+  "sequencia": "homeoffice-piscina-2026-12-06",
+  "usos": [
+   "2026-12-06 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/homeoffice-piscina-2026-12-06/2-humanizada.jpg",
+  "cenario": "área interna (home office minimalista de casa com piscina: carvalho claro, laca off-white, concreto polido, rasgo de luz no forro, piscina iluminada e palmeiras, noite com luz acesa)",
+  "data": "2026-12-06",
+  "canva_media": "MAHc6WYA0WM",
+  "descricao": "Planta humanizada vista de cima, mesmas paredes: concreto claro, mesa de carvalho, cadeira caramelo, deck de madeira e piscina turquesa acesa à noite; tirada da 1",
+  "sequencia": "homeoffice-piscina-2026-12-06",
+  "usos": [
+   "2026-12-06 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/homeoffice-piscina-2026-12-06/3-obra.jpg",
+  "cenario": "área interna (home office minimalista de casa com piscina: carvalho claro, laca off-white, concreto polido, rasgo de luz no forro, piscina iluminada e palmeiras, noite com luz acesa)",
+  "data": "2026-12-06",
+  "canva_media": "MAHc6U6Eapg",
+  "descricao": "Obra crua, mesma câmera do render: contrapiso, forro aberto com tubulação, bancada de concreto, caixilho da parede de vidro e palmeiras à noite; tirada da 4",
+  "sequencia": "homeoffice-piscina-2026-12-06",
+  "usos": [
+   "2026-12-06 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/homeoffice-piscina-2026-12-06/4-render.jpg",
+  "cenario": "área interna (home office minimalista de casa com piscina: carvalho claro, laca off-white, concreto polido, rasgo de luz no forro, piscina iluminada e palmeiras, noite com luz acesa)",
+  "data": "2026-12-06",
+  "canva_media": "MAHc6YhMvVY",
+  "descricao": "Home office minimalista à noite: mesa longa de carvalho, cadeira de couro caramelo, estante off-white, rasgo de luz no forro e piscina iluminada atrás do vidro",
+  "sequencia": "homeoffice-piscina-2026-12-06",
+  "usos": [
+   "2026-12-06 reel 20:40",
+   "2026-12-06 story 21:30"
+  ]
  }
 ]
