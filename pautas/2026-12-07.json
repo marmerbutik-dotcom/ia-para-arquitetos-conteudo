@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-07",
+ "obs": "Segunda, grade enxuta (19/11): reel 20:40 evolução de casa (dia ímpar) e story link às 21:30. Sem carrossel (não é quarta) e sem reel da Marmer (não é terça nem sexta). Nada agendado antes para o dia. Cenário: casa com piscina (8º do rodízio): sobrado contemporâneo de pedra moledo clara com volume superior em balanço revestido de ripas de cumaru, piscina de borda infinita de pedra verde voltada para o vale, ipê amarelo e agaves, entardecer. Combinação nova em 14 dias (a casa com piscina de 20/11 era térrea modernista com pátio e brises). Métricas 29/11 a 06/12: melhores reels com 117, 58 (1 salvamento, 4 comentários) e 35 de alcance; os outros entre 2 e 12. Aplicado: palavra-chave 'render com IA', a de maior alcance, e cena ao entardecer com luz acesa. Semrush sem unidades de API: palavra-chave pelo GUIA 4b. Pergunta do banco 4b ainda não usada em 7 dias, adaptada ao render da casa: 'Planta humanizada com IA é projeto?' → 'Render com IA é projeto?' (mesma resposta).",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render com IA",
+    "é projeto?"
+   ],
+   "rotulo": "CASA COM PISCINA",
+   "etapas": [
+    {
+     "img": "novas/piscina-2026-12-07/1-planta.jpg",
+     "nome": "Planta"
+    },
+    {
+     "img": "novas/piscina-2026-12-07/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "trans": "luz",
+     "prompt": "a partir desta planta: sobrado de pedra e cumaru, piscina de borda infinita"
+    },
+    {
+     "img": "novas/piscina-2026-12-07/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "trans": "ergue",
+     "prompt": "mesma câmera, mesma estrutura: ripas de cumaru, deck e a piscina ao entardecer"
+    }
+   ],
+   "frase": [
+    "O arquiteto decide.",
+    "A IA executa."
+   ],
+   "legenda": "Render com IA de casa com piscina: 3 imagens na mesma câmera aérea, da prancha a nanquim ao entardecer no vale.\n\nRender com IA é projeto? Não. É imagem de apresentação feita sobre o seu projeto, e a planta técnica continua sendo a referência das medidas.\n\nO reel mostra a sequência:\n\n1 · Planta: a prancha a nanquim com a perspectiva da casa, a planta baixa e o corte.\n2 · Estrutura: pilares, vigas e lajes de concreto cru, o balanço do pavimento superior e a piscina escavada.\n3 · Casa pronta: pedra clara no térreo, ripas de cumaru em cima, deck e a piscina de borda infinita voltada para o vale.\n\nO cuidado está no balanço. Compare a estrutura com o render: os pilares do térreo ficam no mesmo lugar e o volume de cima não passa da laje. Se a IA mudar um pilar de posição, refaça com a mesma câmera antes de mostrar ao cliente. O projeto e a assinatura continuam com você.\n\nNo manual IA para Arquitetos, o Workflow 01 leva do modelo 3D ao render de apresentação em cerca de 15 min por imagem (antes, cerca de 4 h). São 7 workflows e 60 prompts prontos.\n\nSalve para conferir o balanço no próximo render.\n\n#iaparaarquitetos #renderdefachada #casacompiscina #arquitetura",
+   "alt": "Render com IA de casa com piscina: prancha a nanquim, estrutura de concreto e casa pronta ao entardecer, mesma câmera aérea"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/piscina-2026-12-07/3-pronta.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 4 vídeo-aulas"
+  }
+ ]
+}
