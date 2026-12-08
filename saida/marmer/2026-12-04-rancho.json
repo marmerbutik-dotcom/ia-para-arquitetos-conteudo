@@ -1,6 +1,0 @@
-{"tipo": "evolucao", "gancho": ["Projeto com IA:", "o rancho no rio"], "rotulo": "MARMER BUTIK",
- "etapas": [
-  {"img": "novas/rancho-2026-12-04/1-planta.jpg", "nome": "Planta"},
-  {"img": "novas/rancho-2026-12-04/2-estrutura.jpg", "nome": "Estrutura", "trans": "luz", "prompt": "a partir desta prancha: tijolo maciço, pilares de madeira e tesouras sem telha"},
-  {"img": "novas/rancho-2026-12-04/3-pronta.jpg", "nome": "Casa pronta", "trans": "ergue", "prompt": "mesma câmera, mesmo píer: telha cerâmica, varandão aceso e ipês roxos"}],
- "frase": ["Do papel à", "apresentação."]}
