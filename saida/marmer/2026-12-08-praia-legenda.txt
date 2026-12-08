@@ -1,0 +1,17 @@
+Render com IA de casa na praia: 3 imagens na mesma câmera aérea, da prancha a nanquim à noite com a piscina acesa.
+
+Dá para apresentar a casa ao cliente antes da obra? Dá: gere a casa pronta a partir do seu projeto e tire dela a estrutura com a mesma câmera. É a lógica do Workflow 01.
+
+O vídeo mostra a sequência:
+
+1 · Planta: a prancha a nanquim com a perspectiva da casa, a planta baixa e o corte.
+2 · Estrutura: pilares, vigas e a laje plana de concreto cru, com a piscina escavada entre as dunas.
+3 · Casa pronta: concreto aparente, muxarabi de cumaru, deck de madeira e a piscina de raia iluminada.
+
+O ponto a conferir é a cobertura. Na estrutura e na casa pronta, a laje tem a mesma espessura e o mesmo beiral. Se a IA engrossar a laje ou mudar os pilares de lugar, refaça com a mesma câmera antes de mostrar ao cliente.
+
+O manual IA para Arquitetos é da Marmer Butik: 7 workflows, 4 vídeo-aulas, 60 prompts e 7 templates, com o render de apresentação em cerca de 15 min por imagem, contra cerca de 4 h antes.
+
+Conheça o manual em iaparaarquitetos.com.br e siga @ia.para.arquitetos.
+
+#iaparaarquitetos #marmerbutik #arquitetura #casadepraia #renderdefachada

@@ -1,0 +1,6 @@
+{"tipo": "evolucao", "gancho": ["Render com IA:", "a casa na praia"], "rotulo": "MARMER BUTIK",
+ "etapas": [
+  {"img": "novas/praia-2026-12-08/1-planta.jpg", "nome": "Planta"},
+  {"img": "novas/praia-2026-12-08/2-estrutura.jpg", "nome": "Estrutura", "trans": "luz", "prompt": "a partir desta prancha: pilares, vigas e laje plana de concreto cru nas dunas"},
+  {"img": "novas/praia-2026-12-08/3-pronta.jpg", "nome": "Casa pronta", "trans": "ergue", "prompt": "mesma câmera, mesma laje: muxarabi de cumaru e a piscina acesa à noite"}],
+ "frase": ["Apresente a casa", "antes da obra."]}

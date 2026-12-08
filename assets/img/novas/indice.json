@@ -2334,5 +2334,83 @@
    "2026-12-07 reel 20:40",
    "2026-12-07 story 21:30"
   ]
+ },
+ {
+  "arquivo": "novas/jantar-praia-2026-12-08/1-planta.jpg",
+  "cenario": "móveis em diferentes cenários (mesa de jantar de freijó maciço para 8 com cadeiras de palha natural e pendentes de fibra, na sala de jantar de casa de praia tropical moderna: cimento queimado, paredes caiadas, forro de madeira clara, portas de correr abertas para o deck e o mar, fim de tarde dourado)",
+  "data": "2026-12-08",
+  "canva_media": "MAHdGVSdJ6o",
+  "descricao": "Planta técnica 2D a traço preto: sala de jantar retangular com mesa para 8, aparador à esquerda, buffet à direita e porta de correr para a varanda com deck",
+  "sequencia": "jantar-praia-2026-12-08",
+  "usos": [
+   "2026-12-08 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/jantar-praia-2026-12-08/2-humanizada.jpg",
+  "cenario": "móveis em diferentes cenários (mesa de jantar de freijó maciço para 8 com cadeiras de palha natural e pendentes de fibra, na sala de jantar de casa de praia tropical moderna: cimento queimado, paredes caiadas, forro de madeira clara, portas de correr abertas para o deck e o mar, fim de tarde dourado)",
+  "data": "2026-12-08",
+  "canva_media": "MAHdGdC1O1I",
+  "descricao": "Mesma planta humanizada vista de cima: cimento queimado, mesa de freijó com cadeiras de palha, tapete de sisal, aparador, buffet e deck com plantas; tirada da 1",
+  "sequencia": "jantar-praia-2026-12-08",
+  "usos": [
+   "2026-12-08 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/jantar-praia-2026-12-08/3-obra.jpg",
+  "cenario": "móveis em diferentes cenários (mesa de jantar de freijó maciço para 8 com cadeiras de palha natural e pendentes de fibra, na sala de jantar de casa de praia tropical moderna: cimento queimado, paredes caiadas, forro de madeira clara, portas de correr abertas para o deck e o mar, fim de tarde dourado)",
+  "data": "2026-12-08",
+  "canva_media": "MAHdGYI_6Ak",
+  "descricao": "Obra crua, mesma câmera do render: reboco, contrapiso, tubulação aparente, lâmpada de obra e o vão da varanda sem caixilho com o mar ao pôr do sol; tirada da 4",
+  "sequencia": "jantar-praia-2026-12-08",
+  "usos": [
+   "2026-12-08 reel 20:40"
+  ]
+ },
+ {
+  "arquivo": "novas/jantar-praia-2026-12-08/4-render.jpg",
+  "cenario": "móveis em diferentes cenários (mesa de jantar de freijó maciço para 8 com cadeiras de palha natural e pendentes de fibra, na sala de jantar de casa de praia tropical moderna: cimento queimado, paredes caiadas, forro de madeira clara, portas de correr abertas para o deck e o mar, fim de tarde dourado)",
+  "data": "2026-12-08",
+  "canva_media": "MAHdGUAviX8",
+  "descricao": "Sala de jantar na altura do olho: mesa longa de freijó, cadeiras de palha, pendentes de fibra, aparador, forro de madeira e portas abertas para o deck e o mar ao pôr do sol",
+  "sequencia": "jantar-praia-2026-12-08",
+  "usos": [
+   "2026-12-08 reel 20:40",
+   "2026-12-08 story 21:30"
+  ]
+ },
+ {
+  "arquivo": "novas/praia-2026-12-08/1-planta.jpg",
+  "cenario": "casa na praia (térrea contemporânea de concreto aparente com cobertura plana fina, muxarabi de cumaru, deck e piscina de raia iluminada, dunas com restinga e coqueiros, noite com luzes acesas)",
+  "data": "2026-12-08",
+  "canva_media": "MAHdGUZRL78",
+  "descricao": "Prancha a nanquim sobre mesa de madeira clara: perspectiva da casa de praia com piscina de raia, planta baixa e corte, esquadros e lapiseira; tirada da 3",
+  "sequencia": "praia-2026-12-08",
+  "usos": [
+   "2026-12-08 reel Marmer 14:00"
+  ]
+ },
+ {
+  "arquivo": "novas/praia-2026-12-08/2-estrutura.jpg",
+  "cenario": "casa na praia (térrea contemporânea de concreto aparente com cobertura plana fina, muxarabi de cumaru, deck e piscina de raia iluminada, dunas com restinga e coqueiros, noite com luzes acesas)",
+  "data": "2026-12-08",
+  "canva_media": "MAHdGTAqb_Y",
+  "descricao": "Estrutura da mesma casa, mesma câmera aérea: pilares, vigas e laje plana de concreto cru, piscina escavada com escoras, dunas e mar ao entardecer; tirada da 3",
+  "sequencia": "praia-2026-12-08",
+  "usos": [
+   "2026-12-08 reel Marmer 14:00"
+  ]
+ },
+ {
+  "arquivo": "novas/praia-2026-12-08/3-pronta.jpg",
+  "cenario": "casa na praia (térrea contemporânea de concreto aparente com cobertura plana fina, muxarabi de cumaru, deck e piscina de raia iluminada, dunas com restinga e coqueiros, noite com luzes acesas)",
+  "data": "2026-12-08",
+  "canva_media": "MAHdGagvEKE",
+  "descricao": "Casa de praia térrea de concreto aparente com muxarabi de cumaru, deck e piscina de raia iluminada à noite, dunas com restinga, coqueiros e o mar, vista aérea 3/4",
+  "sequencia": "praia-2026-12-08",
+  "usos": [
+   "2026-12-08 reel Marmer 14:00"
+  ]
  }
 ]

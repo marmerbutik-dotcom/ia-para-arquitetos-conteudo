@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-08",
+ "obs": "Terça, grade enxuta (19/11): reel 20:40 evolução de interior (dia par) e story link às 21:30; sem carrossel (não é quarta). Terça: reel da Marmer às 14:00 com a sequência de casa (6b). Nada agendado antes para o dia nas duas marcas. Cenários: móveis em cenários (10) no interior — sala de jantar de casa de praia tropical moderna com mesa de freijó maciço para 8, cadeiras de palha, pendentes de fibra, cimento queimado e forro de madeira clara, fim de tarde dourado — e casa na praia (1) na casa — térrea de concreto aparente com cobertura plana fina, muxarabi de cumaru, piscina de raia, dunas e restinga, noite. Combinações novas em 14 dias (a praia de 29/11 era sobrado tropical de manhã). Métricas 30/11 a 07/12: reels com alcance de 132, 117, 58 e 35 nos melhores, os outros entre 4 e 28; salvamentos 1 no total. Aplicado: cena ao entardecer, pergunta-mito nova (A IA substitui o arquiteto?) e CTA de compartilhar. Semrush sem unidades de API: palavra-chave pelo GUIA 4b ('planta humanizada' na @ia.para.arquitetos, 'render com IA' na Marmer).",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Planta humanizada:",
+    "quem decide é você"
+   ],
+   "rotulo": "SALA DE JANTAR",
+   "etapas": [
+    {
+     "img": "novas/jantar-praia-2026-12-08/1-planta.jpg",
+     "nome": "Planta técnica"
+    },
+    {
+     "img": "novas/jantar-praia-2026-12-08/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "trans": "scan",
+     "prompt": "humanize esta planta: mesa de freijó, palha natural, sisal e deck com plantas"
+    },
+    {
+     "img": "novas/jantar-praia-2026-12-08/3-obra.jpg",
+     "nome": "Obra crua",
+     "trans": "mergulho",
+     "foco": [0.5, 0.45]
+    },
+    {
+     "img": "novas/jantar-praia-2026-12-08/4-render.jpg",
+     "nome": "Render final",
+     "trans": "linhas",
+     "prompt": "mesma câmera, mesmas aberturas: pendentes de fibra e o mar no fim de tarde"
+    }
+   ],
+   "frase": [
+    "A geometria fica.",
+    "O resto muda."
+   ],
+   "legenda": "Planta humanizada com IA: a sala de jantar da casa de praia em 4 imagens, da planta técnica ao pôr do sol no mar.\n\nA IA substitui o arquiteto? Não. Ela gera imagem; projeto, responsabilidade técnica e assinatura continuam com o arquiteto.\n\nO reel mostra quem decide o quê:\n\n1 · Planta técnica: você define a mesa para 8, o aparador, o buffet e o vão da varanda.\n2 · Planta humanizada: a IA veste a mesma planta com freijó, palha natural, sisal e o deck com plantas.\n3 · Obra crua: o mesmo ambiente em reboco e contrapiso, com a tubulação aparente e o vão ainda sem caixilho.\n4 · Render final: a mesa de freijó, os pendentes de fibra e o mar ao fundo no fim de tarde.\n\nRepare na mesa no eixo do vão da varanda: ela está na planta técnica, na humanizada e no render. Quem fixa essa posição é a planta técnica. Se a IA mudar uma parede ou uma abertura, volte para a planta e gere de novo.\n\nNo manual IA para Arquitetos, o Workflow 01 leva do modelo 3D ao render de apresentação em cerca de 15 min por imagem (antes, cerca de 4 h). São 7 workflows e 60 prompts prontos.\n\nMande para o colega que ainda acha que a IA projeta sozinha.\n\n#iaparaarquitetos #plantahumanizada #renderdeinteriores #saladejantar",
+   "alt": "Planta humanizada com IA: planta técnica, planta humanizada, obra crua e render da sala de jantar de casa de praia com vista para o mar"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/jantar-praia-2026-12-08/4-render.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "60 prompts · 7 templates"
+  }
+ ]
+}
