@@ -1,0 +1,108 @@
+{
+ "data": "2026-12-09",
+ "obs": "Quarta, grade enxuta (19/11): reel 20:40 evolução de casa (dia ímpar) em formato pergunta-mito/FAQ (cumpre o FAQ semanal do 4b), carrossel de etapas às 19:30 (interior) e story link às 21:30. Sem reel da Marmer (não é terça nem sexta). Nada agendado antes para o dia. Cenários: casa na montanha (2 volumes escalonados de concreto branco e vidro na encosta, cobertura jardim, araucárias, manhã de inverno com neblina) e área interna (banheiro da suíte da casa na montanha, cuba de pedra, parede de pedra rústica, ardósia, banheira junto à janela, entardecer com neblina e luz acesa); combinações novas em 14 dias. Semrush sem unidades de API: palavras-chave pelo GUIA 4b ('IA para arquitetos' no reel FAQ, 'render com IA' no carrossel). Métricas 01/12 a 08/12: alcance dos reels até 132 (4 acima de 50), salvamentos 1, comentários até 4. Aplicado: pergunta nova do banco 4b (foto do cliente) e CTA de compartilhar no reel; cena com luz acesa no carrossel.",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "IA para arquitetos:",
+    "e a foto do cliente?"
+   ],
+   "rotulo": "CASA NA MONTANHA",
+   "etapas": [
+    {
+     "img": "novas/montanha-2026-12-09/1-planta.jpg",
+     "nome": "Planta"
+    },
+    {
+     "img": "novas/montanha-2026-12-09/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "trans": "luz",
+     "prompt": "a partir desta prancha: 2 volumes na encosta, concreto branco e cobertura jardim"
+    },
+    {
+     "img": "novas/montanha-2026-12-09/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "trans": "ergue",
+     "prompt": "mesma câmera, mesma estrutura: vidro, deck e as araucárias na neblina"
+    }
+   ],
+   "frase": [
+    "Do papel à",
+    "apresentação."
+   ],
+   "legenda": "IA para arquitetos: posso usar a foto do cliente? A casa na montanha deste reel saiu só da prancha, em 3 etapas.\n\nPosso usar a foto do cliente na IA? Só com autorização dele. E nem sempre é preciso: dá para partir da sua prancha ou de um croqui.\n\n1 · Planta: a prancha a nanquim com a perspectiva, a planta baixa e o corte dos 2 volumes na encosta.\n2 · Estrutura: pilares, lajes e a escada de concreto, tirados da casa pronta com a mesma câmera aérea.\n3 · Casa pronta: concreto branco, vidro, cobertura jardim e o espelho d'água no deck, com as araucárias na neblina.\n\nQuando o ponto de partida for a foto do imóvel ou do terreno do cliente, peça a autorização antes de subir a imagem em qualquer ferramenta. A foto é dele, o projeto é seu.\n\nNo manual IA para Arquitetos, o antes e depois a partir da foto do imóvel é o Workflow 03, mantendo a arquitetura. O render de apresentação é o Workflow 01, em cerca de 15 min por imagem. São 7 workflows e 60 prompts prontos.\n\nCompartilhe com quem cuida das imagens no seu escritório.\n\n#iaparaarquitetos #arquitetura #casanamontanha #escritoriodearquitetura",
+   "alt": "IA para arquitetos: prancha a nanquim, estrutura de concreto e casa na montanha pronta na encosta com araucárias, mesma câmera aérea"
+  }
+ ],
+ "carrosseis": [
+  {
+   "horario": "19:30",
+   "ia": true,
+   "tema": "Banheiro com IA",
+   "slides": [
+    {
+     "tipo": "capa",
+     "img": "novas/banheiro-2026-12-09/4-render.jpg",
+     "eb": "Render com IA",
+     "titulo": "Da planta ao *banheiro pronto.*",
+     "sub": "4 etapas na mesma câmera. O cuidado que mais falha está no slide 6.",
+     "fs": 92
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/banheiro-2026-12-09/1-planta.jpg",
+     "nome": "Planta técnica",
+     "n": "01",
+     "prompt": "Use esta planta técnica como base: banheira, box, bancada longa e porta de giro."
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/banheiro-2026-12-09/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "n": "02",
+     "prompt": "Mesmas paredes, vista de cima: ardósia cinza, bancada de cedro e cuba de pedra."
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/banheiro-2026-12-09/3-obra.jpg",
+     "nome": "Obra crua",
+     "n": "03",
+     "prompt": "Mesma câmera do render: reboco cru, contrapiso e tubulação aparente."
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/banheiro-2026-12-09/4-render.jpg",
+     "nome": "Render final",
+     "n": "04",
+     "prompt": "Mesma obra: pedra rústica, banheira de imersão e luz quente acesa."
+    },
+    {
+     "eb": "O cuidado principal",
+     "titulo": "A medida vem *da planta.*",
+     "corpo": "A IA pode mudar a banheira ou a bancada de lugar no render. Compare com a planta técnica antes de enviar e refaça o que saiu do lugar."
+    },
+    {
+     "tipo": "cta",
+     "eb": "IA para arquitetos",
+     "titulo": "O manual de IA que faltava *no seu escritório.*",
+     "corpo": "7 workflows · 60 prompts · 7 templates"
+    }
+   ],
+   "legenda": "Render com IA de banheiro: 4 etapas na mesma câmera, da planta técnica à banheira de frente para as araucárias.\n\nComo fazer render de banheiro com IA sem perder a planta? Use a planta técnica como referência das medidas e tire a obra crua do render pronto, com a mesma câmera.\n\n1 · Planta técnica: banheira, box, bancada longa com cuba e porta de giro, a traço preto.\n2 · Planta humanizada: as mesmas paredes vistas de cima, com piso de ardósia, bancada de cedro e cuba de pedra.\n3 · Obra crua: reboco, contrapiso e tubulação aparente, na mesma câmera do render.\n4 · Render final: parede de pedra rústica, banheira de imersão e luz quente acesa, com a neblina lá fora.\n\nO render é imagem de apresentação. Se a IA mudar a banheira ou a bancada de lugar, quem manda é a planta técnica: compare as duas antes de enviar ao cliente e refaça o que saiu do lugar.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows, 60 prompts prontos e 7 templates em PDF e Word.\n\nArraste para copiar o prompt de cada etapa e salve para o próximo banheiro.\n\n#iaparaarquitetos #render #designdeinteriores #banheiro",
+   "alt": "Render com IA de banheiro: planta técnica, planta humanizada, obra crua e banheiro pronto com cuba de pedra e banheira, mesma câmera"
+  }
+ ],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/montanha-2026-12-09/3-pronta.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "4 vídeo-aulas · 60 prompts"
+  }
+ ]
+}

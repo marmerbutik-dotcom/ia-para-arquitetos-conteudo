@@ -2412,5 +2412,107 @@
   "usos": [
    "2026-12-08 reel Marmer 14:00"
   ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-09/1-planta.jpg",
+  "cenario": "casa na montanha (minimalista em 2 volumes escalonados de concreto branco e vidro na encosta, cobertura jardim, deck com espelho d'água, araucárias, manhã de inverno com neblina)",
+  "data": "2026-12-09",
+  "canva_media": "MAHdMY_Peuk",
+  "descricao": "Prancha a nanquim sobre mesa de madeira escura: perspectiva da casa na montanha, planta baixa e corte; régua e lapiseira",
+  "sequencia": "montanha-2026-12-09",
+  "usos": [
+   [
+    "2026-12-09",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-09/2-estrutura.jpg",
+  "cenario": "casa na montanha (minimalista em 2 volumes escalonados de concreto branco e vidro na encosta, cobertura jardim, deck com espelho d'água, araucárias, manhã de inverno com neblina)",
+  "data": "2026-12-09",
+  "canva_media": "MAHdMcfdG-c",
+  "descricao": "Estrutura da mesma casa, mesma câmera aérea: pilares, lajes e escada de concreto cru, terra exposta na encosta",
+  "sequencia": "montanha-2026-12-09",
+  "usos": [
+   [
+    "2026-12-09",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-09/3-pronta.jpg",
+  "cenario": "casa na montanha (minimalista em 2 volumes escalonados de concreto branco e vidro na encosta, cobertura jardim, deck com espelho d'água, araucárias, manhã de inverno com neblina)",
+  "data": "2026-12-09",
+  "canva_media": "MAHdMWOhpuE",
+  "descricao": "Casa na montanha em vista aérea 3/4: 2 volumes de concreto branco e vidro, cobertura jardim, deck com espelho d'água, araucárias e neblina",
+  "sequencia": "montanha-2026-12-09",
+  "usos": [
+   [
+    "2026-12-09",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-09",
+    "story 21:30"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/banheiro-2026-12-09/1-planta.jpg",
+  "cenario": "área interna (banheiro da suíte da casa na montanha: cuba esculpida em granito cinza, parede de pedra rústica, bancada de cedro, piso de ardósia, banheira junto à janela de canto, entardecer com neblina e luz quente acesa)",
+  "data": "2026-12-09",
+  "canva_media": "MAHdMSxOZO8",
+  "descricao": "Planta técnica 2D a traço preto, sem texto: banheira, box, bancada longa com cuba, vaso e porta de giro",
+  "sequencia": "banheiro-2026-12-09",
+  "usos": [
+   [
+    "2026-12-09",
+    "carrossel 19:30"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/banheiro-2026-12-09/2-humanizada.jpg",
+  "cenario": "área interna (banheiro da suíte da casa na montanha: cuba esculpida em granito cinza, parede de pedra rústica, bancada de cedro, piso de ardósia, banheira junto à janela de canto, entardecer com neblina e luz quente acesa)",
+  "data": "2026-12-09",
+  "canva_media": "MAHdMadIVw8",
+  "descricao": "Mesma planta humanizada vista de cima: ardósia cinza, banheira, box de pedra, bancada de cedro com cuba de pedra, tapete de linho",
+  "sequencia": "banheiro-2026-12-09",
+  "usos": [
+   [
+    "2026-12-09",
+    "carrossel 19:30"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/banheiro-2026-12-09/3-obra.jpg",
+  "cenario": "área interna (banheiro da suíte da casa na montanha: cuba esculpida em granito cinza, parede de pedra rústica, bancada de cedro, piso de ardósia, banheira junto à janela de canto, entardecer com neblina e luz quente acesa)",
+  "data": "2026-12-09",
+  "canva_media": "MAHdMUgrLIw",
+  "descricao": "Obra crua do banheiro, mesma câmera do render: reboco, contrapiso, tubulação aparente, janela de canto sem vidro, lâmpada de obra",
+  "sequencia": "banheiro-2026-12-09",
+  "usos": [
+   [
+    "2026-12-09",
+    "carrossel 19:30"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/banheiro-2026-12-09/4-render.jpg",
+  "cenario": "área interna (banheiro da suíte da casa na montanha: cuba esculpida em granito cinza, parede de pedra rústica, bancada de cedro, piso de ardósia, banheira junto à janela de canto, entardecer com neblina e luz quente acesa)",
+  "data": "2026-12-09",
+  "canva_media": "MAHdMar8UeQ",
+  "descricao": "Banheiro na altura do olho: cuba de granito sobre cedro, parede de pedra, espelho redondo iluminado, banheira junto ao vidro com araucárias na neblina",
+  "sequencia": "banheiro-2026-12-09",
+  "usos": [
+   [
+    "2026-12-09",
+    "carrossel 19:30 (capa e etapa 04)"
+   ]
+  ]
  }
 ]
