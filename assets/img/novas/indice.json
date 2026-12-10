@@ -2514,5 +2514,65 @@
     "carrossel 19:30 (capa e etapa 04)"
    ]
   ]
+ },
+ {
+  "arquivo": "novas/apto-2026-12-10/1-planta.jpg",
+  "cenario": "apartamento (sala de estar e jantar modernista brasileira integrada à varanda: tacos de peroba em espinha de peixe, estante de jacarandá, sofá de linho, poltrona de couro, parede de cobogó branco, plantas tropicais, prédios da cidade, manhã de sol)",
+  "data": "2026-12-10",
+  "canva_media": "MAHdSfun1Wk",
+  "descricao": "Planta técnica 2D a traço preto, sem texto: sofá, poltronas, mesa redonda para 4, estante, porta de correr e varanda com cobogó",
+  "sequencia": "apto-2026-12-10",
+  "usos": [
+   [
+    "2026-12-10",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/apto-2026-12-10/2-humanizada.jpg",
+  "cenario": "apartamento (sala de estar e jantar modernista brasileira integrada à varanda: tacos de peroba em espinha de peixe, estante de jacarandá, sofá de linho, poltrona de couro, parede de cobogó branco, plantas tropicais, prédios da cidade, manhã de sol)",
+  "data": "2026-12-10",
+  "canva_media": "MAHdSUaxG-Y",
+  "descricao": "Mesma planta humanizada vista de cima: tacos de peroba em espinha de peixe, sisal, poltronas de couro, estante, varanda com ladrilho hidráulico e cobogó; tirada da 1",
+  "sequencia": "apto-2026-12-10",
+  "usos": [
+   [
+    "2026-12-10",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/apto-2026-12-10/3-obra.jpg",
+  "cenario": "apartamento (sala de estar e jantar modernista brasileira integrada à varanda: tacos de peroba em espinha de peixe, estante de jacarandá, sofá de linho, poltrona de couro, parede de cobogó branco, plantas tropicais, prédios da cidade, manhã de sol)",
+  "data": "2026-12-10",
+  "canva_media": "MAHdSWGARI4",
+  "descricao": "Obra crua da sala, mesma câmera do render: reboco, contrapiso, eletrodutos aparentes, cobogó de concreto já assentado, sacos de argamassa e escada; tirada da 4",
+  "sequencia": "apto-2026-12-10",
+  "usos": [
+   [
+    "2026-12-10",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/apto-2026-12-10/4-render.jpg",
+  "cenario": "apartamento (sala de estar e jantar modernista brasileira integrada à varanda: tacos de peroba em espinha de peixe, estante de jacarandá, sofá de linho, poltrona de couro, parede de cobogó branco, plantas tropicais, prédios da cidade, manhã de sol)",
+  "data": "2026-12-10",
+  "canva_media": "MAHdSXKVeK0",
+  "descricao": "Sala na altura do olho: estante de jacarandá, sofá de linho, poltrona de couro, tacos de peroba, mesa redonda e cobogó com a cidade ao fundo, sol da manhã",
+  "sequencia": "apto-2026-12-10",
+  "usos": [
+   [
+    "2026-12-10",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-10",
+    "story 21:30"
+   ]
+  ]
  }
 ]

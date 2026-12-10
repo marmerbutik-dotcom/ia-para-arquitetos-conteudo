@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-10",
+ "obs": "Quinta, grade enxuta (19/11): reel 20:40 evolução de interior (dia par) e story link às 21:30; sem carrossel (não é quarta) e sem reel da Marmer (não é terça nem sexta). Nada agendado antes para o dia. Cenário: apartamento (3) — sala de estar e jantar modernista brasileira integrada à varanda, tacos de peroba em espinha de peixe, estante de jacarandá, cobogó branco, manhã de sol (o apartamento de 02/12 era minimalista à noite: combinação nova em 14 dias). Métricas 02/12 a 09/12: reels com alcance de 134, 130, 60 e 35 nos melhores, os outros entre 4 e 30; 1 salvamento e até 4 comentários num reel. Aplicado: cena de manhã com luz marcante, pergunta nova do banco 4b (apresentar antes da obra) e CTA de salvar. Semrush sem unidades de API: palavra-chave pelo GUIA 4b ('do projeto à obra com IA').",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Do projeto à obra",
+    "com IA"
+   ],
+   "rotulo": "SALA COM COBOGÓ",
+   "etapas": [
+    {
+     "img": "novas/apto-2026-12-10/1-planta.jpg",
+     "nome": "Planta técnica"
+    },
+    {
+     "img": "novas/apto-2026-12-10/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "trans": "scan",
+     "prompt": "humanize esta planta: tacos de peroba, sisal, couro e cobogó na varanda"
+    },
+    {
+     "img": "novas/apto-2026-12-10/3-obra.jpg",
+     "nome": "Obra crua",
+     "trans": "mergulho",
+     "foco": [0.5, 0.42]
+    },
+    {
+     "img": "novas/apto-2026-12-10/4-render.jpg",
+     "nome": "Render final",
+     "trans": "linhas",
+     "prompt": "mesma câmera, mesmas aberturas: estante de jacarandá e sol da manhã"
+    }
+   ],
+   "frase": [
+    "Mesma câmera.",
+    "Mesma arquitetura."
+   ],
+   "legenda": "Do projeto à obra com IA: a sala do apartamento em 4 imagens na mesma câmera, da planta técnica ao sol no cobogó.\n\nDá para apresentar o apartamento ao cliente antes da obra? Dá: gere a sala pronta a partir do seu projeto e tire dela a obra crua com a mesma câmera. É a lógica do Workflow 01.\n\nA sequência do reel:\n\n1 · Planta técnica: sofá, poltronas, mesa redonda para 4, estante e a porta de correr da varanda.\n2 · Planta humanizada: a mesma planta com tacos de peroba em espinha de peixe, sisal, couro e o cobogó.\n3 · Obra crua: o mesmo ambiente em reboco e contrapiso, com os eletrodutos aparentes e o cobogó já assentado.\n4 · Render final: a estante de jacarandá, a poltrona de couro e a luz da manhã desenhada pelo cobogó no piso.\n\nUm cuidado: gere o render primeiro e tire a obra crua dele, não o contrário. Assim a porta de correr e o cobogó ficam no mesmo lugar nas duas imagens. A medida continua vindo da planta técnica.\n\nNo manual IA para Arquitetos, o Workflow 01 leva do modelo 3D ao render de apresentação em cerca de 15 min por imagem (antes, cerca de 4 h). São 7 workflows, 4 vídeo-aulas e 60 prompts prontos.\n\nSalve para montar a próxima apresentação de apartamento.\n\n#iaparaarquitetos #renderdeinteriores #cobogo #arquitetura",
+   "alt": "Do projeto à obra com IA: planta técnica, planta humanizada, obra crua e render da sala de apartamento com cobogó, mesma câmera"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/apto-2026-12-10/4-render.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 7 templates"
+  }
+ ]
+}

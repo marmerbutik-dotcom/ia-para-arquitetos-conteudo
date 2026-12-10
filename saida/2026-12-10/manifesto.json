@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-10",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 17.9,
+   "legenda": "Do projeto à obra com IA: a sala do apartamento em 4 imagens na mesma câmera, da planta técnica ao sol no cobogó.\n\nDá para apresentar o apartamento ao cliente antes da obra? Dá: gere a sala pronta a partir do seu projeto e tire dela a obra crua com a mesma câmera. É a lógica do Workflow 01.\n\nA sequência do reel:\n\n1 · Planta técnica: sofá, poltronas, mesa redonda para 4, estante e a porta de correr da varanda.\n2 · Planta humanizada: a mesma planta com tacos de peroba em espinha de peixe, sisal, couro e o cobogó.\n3 · Obra crua: o mesmo ambiente em reboco e contrapiso, com os eletrodutos aparentes e o cobogó já assentado.\n4 · Render final: a estante de jacarandá, a poltrona de couro e a luz da manhã desenhada pelo cobogó no piso.\n\nUm cuidado: gere o render primeiro e tire a obra crua dele, não o contrário. Assim a porta de correr e o cobogó ficam no mesmo lugar nas duas imagens. A medida continua vindo da planta técnica.\n\nNo manual IA para Arquitetos, o Workflow 01 leva do modelo 3D ao render de apresentação em cerca de 15 min por imagem (antes, cerca de 4 h). São 7 workflows, 4 vídeo-aulas e 60 prompts prontos.\n\nSalve para montar a próxima apresentação de apartamento.\n\n#iaparaarquitetos #renderdeinteriores #cobogo #arquitetura",
+   "alt": "Do projeto à obra com IA: planta técnica, planta humanizada, obra crua e render da sala de apartamento com cobogó, mesma câmera",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}
