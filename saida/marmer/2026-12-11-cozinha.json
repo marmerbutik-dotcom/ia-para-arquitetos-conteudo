@@ -1,0 +1,39 @@
+{
+ "tipo": "evolucao",
+ "gancho": [
+  "Render com IA:",
+  "a cozinha antes da obra"
+ ],
+ "rotulo": "MARMER BUTIK",
+ "etapas": [
+  {
+   "img": "novas/cozinha-2026-12-11/1-planta.jpg",
+   "nome": "Planta técnica"
+  },
+  {
+   "img": "novas/cozinha-2026-12-11/2-humanizada.jpg",
+   "nome": "Planta humanizada",
+   "trans": "scan",
+   "prompt": "humanize esta planta: ladrilho hidráulico verde, ilha de madeira e mesa para 6"
+  },
+  {
+   "img": "novas/cozinha-2026-12-11/3-obra.jpg",
+   "nome": "Obra crua",
+   "trans": "mergulho",
+   "foco": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "img": "novas/cozinha-2026-12-11/4-render.jpg",
+   "nome": "Render final",
+   "trans": "linhas",
+   "prompt": "mesma câmera, mesma janela: marcenaria verde-oliva e luz do fim de tarde"
+  }
+ ],
+ "frase": [
+  "A geometria fica.",
+  "O resto muda."
+ ]
+}

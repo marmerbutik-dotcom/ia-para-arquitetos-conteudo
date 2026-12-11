@@ -2574,5 +2574,107 @@
     "story 21:30"
    ]
   ]
+ },
+ {
+  "arquivo": "novas/bairro-2026-12-11/1-planta.jpg",
+  "cenario": "casa de bairro (térrea colonial reinterpretada: telha cerâmica em 4 águas com beiral largo, paredes caiadas, esquadrias de madeira verde-musgo, varanda de ladrilho hidráulico, muro de cobogó, calçada de pedra portuguesa, palmeira e jabuticabeira, manhã de sol)",
+  "data": "2026-12-11",
+  "canva_media": "MAHdYRkczzY",
+  "descricao": "Planta baixa da casa térrea a nanquim sobre mesa de madeira clara, com régua paralela, esquadro e lápis",
+  "sequencia": "bairro-2026-12-11",
+  "usos": [
+   [
+    "2026-12-11",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/bairro-2026-12-11/2-estrutura.jpg",
+  "cenario": "casa de bairro (térrea colonial reinterpretada: telha cerâmica em 4 águas com beiral largo, paredes caiadas, esquadrias de madeira verde-musgo, varanda de ladrilho hidráulico, muro de cobogó, calçada de pedra portuguesa, palmeira e jabuticabeira, manhã de sol)",
+  "data": "2026-12-11",
+  "canva_media": "MAHdYVXnnNs",
+  "descricao": "Estrutura da mesma casa, mesma câmera aérea: pilares e vigas de concreto, tijolo sem reboco e tesoura do telhado sem telhas",
+  "sequencia": "bairro-2026-12-11",
+  "usos": [
+   [
+    "2026-12-11",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/bairro-2026-12-11/3-pronta.jpg",
+  "cenario": "casa de bairro (térrea colonial reinterpretada: telha cerâmica em 4 águas com beiral largo, paredes caiadas, esquadrias de madeira verde-musgo, varanda de ladrilho hidráulico, muro de cobogó, calçada de pedra portuguesa, palmeira e jabuticabeira, manhã de sol)",
+  "data": "2026-12-11",
+  "canva_media": "MAHdYRqSmwM",
+  "descricao": "Casa térrea de bairro em vista aérea 3/4: telhado cerâmico em 4 águas, cal branca, esquadrias verde-musgo, varanda e muro de cobogó",
+  "sequencia": "bairro-2026-12-11",
+  "usos": [
+   [
+    "2026-12-11",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-11",
+    "story 21:30"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/cozinha-2026-12-11/1-planta.jpg",
+  "cenario": "área interna (cozinha integrada à copa da casa de bairro: ladrilho hidráulico verde e branco, marcenaria verde-oliva com puxadores de latão, bancada de granito branco, ilha de madeira, mesa maciça com cadeiras de palhinha, pendentes âmbar, janela para o quintal com jabuticabeira, fim de tarde com luz dourada)",
+  "data": "2026-12-11",
+  "canva_media": "MAHdYUZD6L8",
+  "descricao": "Planta técnica 2D a traço preto da cozinha integrada à copa: bancada em U, ilha central, mesa para 6, sem texto",
+  "sequencia": "cozinha-2026-12-11",
+  "usos": [
+   [
+    "2026-12-11",
+    "reel Marmer 14:00"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/cozinha-2026-12-11/2-humanizada.jpg",
+  "cenario": "área interna (cozinha integrada à copa da casa de bairro: ladrilho hidráulico verde e branco, marcenaria verde-oliva com puxadores de latão, bancada de granito branco, ilha de madeira, mesa maciça com cadeiras de palhinha, pendentes âmbar, janela para o quintal com jabuticabeira, fim de tarde com luz dourada)",
+  "data": "2026-12-11",
+  "canva_media": "MAHdYVnKL8w",
+  "descricao": "Mesma planta humanizada vista de cima: ladrilho hidráulico verde e branco, ilha e mesa de madeira, plantas",
+  "sequencia": "cozinha-2026-12-11",
+  "usos": [
+   [
+    "2026-12-11",
+    "reel Marmer 14:00"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/cozinha-2026-12-11/3-obra.jpg",
+  "cenario": "área interna (cozinha integrada à copa da casa de bairro: ladrilho hidráulico verde e branco, marcenaria verde-oliva com puxadores de latão, bancada de granito branco, ilha de madeira, mesa maciça com cadeiras de palhinha, pendentes âmbar, janela para o quintal com jabuticabeira, fim de tarde com luz dourada)",
+  "data": "2026-12-11",
+  "canva_media": "MAHdYbdXanI",
+  "descricao": "Obra crua da cozinha, mesma câmera do render: reboco, contrapiso, tubulação aparente e vão da janela para a jabuticabeira",
+  "sequencia": "cozinha-2026-12-11",
+  "usos": [
+   [
+    "2026-12-11",
+    "reel Marmer 14:00"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/cozinha-2026-12-11/4-render.jpg",
+  "cenario": "área interna (cozinha integrada à copa da casa de bairro: ladrilho hidráulico verde e branco, marcenaria verde-oliva com puxadores de latão, bancada de granito branco, ilha de madeira, mesa maciça com cadeiras de palhinha, pendentes âmbar, janela para o quintal com jabuticabeira, fim de tarde com luz dourada)",
+  "data": "2026-12-11",
+  "canva_media": "MAHdYZFqp5s",
+  "descricao": "Cozinha na altura do olho: marcenaria verde-oliva, ladrilho hidráulico, mesa com cadeiras de palhinha e luz dourada do fim de tarde",
+  "sequencia": "cozinha-2026-12-11",
+  "usos": [
+   [
+    "2026-12-11",
+    "reel Marmer 14:00"
+   ]
+  ]
  }
 ]

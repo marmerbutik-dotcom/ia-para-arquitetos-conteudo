@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-11",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 15.8,
+   "legenda": "Render de fachada com IA: a casa de bairro em 3 imagens na mesma câmera, da prancha na mesa à manhã de sol.\n\nQuanto tempo a IA devolve por mês? Cerca de 40 h num escritório com 2 projetos por mês. Só no render, a conta é 8 × (4 h − 15 min) = 30 h.\n\nA sequência do reel:\n\n1 · Planta: a prancha a nanquim com a casa térrea, a varanda da frente e a garagem lateral.\n2 · Estrutura: pilares e vigas de concreto, tijolo sem reboco e a tesoura do telhado ainda sem telha.\n3 · Casa pronta: telhado de telha cerâmica em 4 águas, paredes caiadas, esquadrias verde-musgo e o muro de cobogó.\n\nDe onde saem as 30 h: com 2 projetos por mês, são cerca de 8 renders de apresentação. Cada um levava cerca de 4 h; com IA, leva cerca de 15 min.\n\nUm cuidado na fachada: compare o telhado da estrutura com o da casa pronta. Se a IA mudar o número de águas ou o tamanho do beiral, gere de novo com a mesma câmera antes de mostrar ao cliente.\n\nNo manual IA para Arquitetos, o Workflow 01 leva do modelo 3D ao render de apresentação em cerca de 15 min por imagem. O manual traz também 7 workflows, 60 prompts e uma planilha de ROI.\n\nComente quantos renders o seu escritório apresenta por mês.\n\n#iaparaarquitetos #renderdefachada #casaterrea #escritoriodearquitetura",
+   "alt": "Render de fachada com IA: planta da casa de bairro, estrutura com o telhado sem telhas e casa térrea pronta, mesma câmera aérea",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}

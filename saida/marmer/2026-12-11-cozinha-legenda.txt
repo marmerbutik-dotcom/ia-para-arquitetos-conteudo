@@ -1,0 +1,18 @@
+Render com IA de cozinha: 4 imagens na mesma câmera, da planta técnica à luz do fim de tarde no ladrilho hidráulico.
+
+Dá para mostrar a cozinha pronta ao cliente antes da obra? Dá: gere a cozinha pronta a partir do seu projeto e tire dela a obra crua com a mesma câmera. É a lógica do Workflow 01.
+
+O vídeo mostra a sequência:
+
+1 · Planta técnica: bancada em U, ilha central, mesa para 6 e as duas portas.
+2 · Planta humanizada: a mesma planta com ladrilho hidráulico verde e branco, ilha de madeira e vasos de plantas.
+3 · Obra crua: reboco, contrapiso e tubulação aparente, com o vão da janela aberto para a jabuticabeira.
+4 · Render final: marcenaria verde-oliva, bancada de granito branco, cadeiras de palhinha e pendentes de vidro âmbar.
+
+O ponto a conferir é a janela. Na obra crua e no render ela fica no mesmo lugar e com a mesma altura; se a IA mover o vão, gere de novo antes de mostrar ao cliente. A medida continua vindo da planta técnica.
+
+O manual IA para Arquitetos é da Marmer Butik: 7 workflows, 4 vídeo-aulas, 60 prompts e 7 templates, com o render de apresentação em cerca de 15 min por imagem, contra cerca de 4 h antes.
+
+Conheça o manual em iaparaarquitetos.com.br e siga @ia.para.arquitetos.
+
+#iaparaarquitetos #marmerbutik #arquitetura #cozinha #ladrilhohidraulico
