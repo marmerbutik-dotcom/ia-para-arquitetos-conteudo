@@ -278,7 +278,7 @@ Corrija na pauta e gere de novo antes de agendar. Uma legenda com erro é pior q
 
 ## 6. Agendar no Metricool
 
-- **Marca:** IA para Arquitetos, **blogId 7942089** (instagramData "ia.para.arquitetos"). Nunca use a Marmer Butik (6358659) nem a Alavanca Web (7942078).
+- **Marca:** IA para Arquitetos, **blogId 7942089** (instagramData "ia.para.arquitetos"). Nunca use a Marmer Butik (6358659) nem a Alavanca Web (7942078). Desde 12/12/2026 não há mais nenhuma peça desta rotina na Marmer Butik (6b suspensa).
 - **Mídia:** URL pública do arquivo no GitHub:
   `https://raw.githubusercontent.com/marmerbutik-dotcom/ia-para-arquitetos-conteudo/main/saida/AAAA-MM-DD/ARQUIVO`.
   Faça o push antes de agendar. O Metricool baixa e hospeda a mídia no momento do agendamento.
@@ -292,6 +292,8 @@ Corrija na pauta e gere de novo antes de agendar. Uma legenda com erro é pior q
 - **Erro:** se uma chamada der erro, corrija o JSON e tente de novo uma vez. Se falhar de novo, pule a peça e registre em `relatorios/AAAA-MM-DD.md`.
 
 ## 6b. Reel na @marmerbutik só terça e sexta (pedido do Marcos em 8/11/2026; reduzido em 19/11/2026)
+
+**SUSPENSO em 12/12/2026** (pedido do Marcos: "pare de postar reels da IA para arquitetos no perfil da @marmerbutik"). A rotina não prepara, não renderiza e não agenda mais nada na Marmer Butik (blogId 6358659), em nenhum dia. O texto abaixo fica só como histórico.
 
 A Marmer Butik vende o manual, então vai **1 reel de estilo evolução** para o Instagram @marmerbutik, mas **só às terças e sextas** (a partir de 20/11/2026). O Marcos pediu em 19/11 para diminuir o fluxo da @marmerbutik porque os posts não estavam engajando; a estratégia vai ser repensada. Nos outros dias (segunda, quarta, quinta, sábado e domingo) esta rotina NÃO agenda nada na Marmer. Nas terças e sextas este reel soma com o reel das 20:00 da rotina semanal da Marmer (grade dela desde 19/11: 1 reel às 20:00, 2 stories e carrossel só terça e sexta).
 - **Marca:** Marmer Butik, **blogId 6358659**, rede só `instagram` (sem TikTok, Facebook, YouTube ou outras redes). É a ÚNICA peça que esta rotina agenda nessa marca.
