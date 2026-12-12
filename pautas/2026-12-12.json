@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-12",
+ "obs": "Sábado, grade enxuta (19/11): reel 20:40 evolução de interior (dia par, 4 etapas) e story link às 21:30; sem carrossel (não é quarta) e sem reel da Marmer (não é terça nem sexta). Nada agendado antes para o dia. Cenário: chalé de montanha (5), área interna — quarto de casal com forro de pinho em duas águas, tesouras aparentes, parede de pedra, janela de canto para as araucárias na neblina, fim de tarde de inverno com abajures acesos (o interior de chalé de 09/11 era a sala com lareira de manhã: combinação nova em 14 dias). Métricas 04/12 a 11/12: reels com alcance de 136, 131 e 30 nos melhores, os outros entre 4 e 28; nenhum salvamento; até 1 comentário por reel. Aplicado: luz marcante (fim de tarde com luz acesa, como os 2 reels de maior alcance), pergunta do banco 4b ainda não usada em 7 dias (tempo de render) e CTA de compartilhar (comentar foi usado em 11/12 e salvar em 10/12). Semrush sem unidades de API: palavra-chave pelo GUIA 4b ('render com IA').",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render com IA",
+    "em cerca de 15 min"
+   ],
+   "rotulo": "QUARTO NO CHALÉ",
+   "etapas": [
+    {
+     "img": "novas/quarto-chale-2026-12-12/1-planta.jpg",
+     "nome": "Planta técnica"
+    },
+    {
+     "img": "novas/quarto-chale-2026-12-12/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "trans": "scan",
+     "prompt": "humanize esta planta: carvalho, linho cru, manta de lã e poltrona de couro"
+    },
+    {
+     "img": "novas/quarto-chale-2026-12-12/3-obra.jpg",
+     "nome": "Obra crua",
+     "trans": "mergulho",
+     "foco": [0.5, 0.34]
+    },
+    {
+     "img": "novas/quarto-chale-2026-12-12/4-render.jpg",
+     "nome": "Render final",
+     "trans": "linhas",
+     "prompt": "mesma câmera, mesmas aberturas: parede de pedra e abajures acesos"
+    }
+   ],
+   "frase": [
+    "O arquiteto decide.",
+    "A IA executa."
+   ],
+   "legenda": "Render com IA: o quarto do chalé em 4 imagens na mesma câmera, da planta técnica aos abajures acesos na neblina.\n\nQuanto tempo leva um render de apresentação com IA? Cerca de 15 min por imagem, contra cerca de 4 h antes. É o caminho do Workflow 01, do modelo 3D ao render.\n\nA sequência do reel:\n\n1 · Planta técnica: cama de casal, criados-mudos, poltrona junto à janela de canto e armário embutido.\n2 · Planta humanizada: a mesma planta com piso de carvalho, linho cru, manta de lã e tapete.\n3 · Obra crua: blocos de concreto ainda sem a pedra, contrapiso, caixas de tomada e a janela de canto sem vidro.\n4 · Render final: parede de pedra, abajures acesos e a poltrona de couro de frente para as araucárias.\n\nO cuidado neste quarto: a janela de canto precisa estar no mesmo lugar na obra e no render. Gere o render primeiro e tire a obra dele com a mesma câmera. A medida continua vindo da planta técnica.\n\nNo manual IA para Arquitetos são 7 workflows, 4 vídeo-aulas, 60 prompts e 7 templates em PDF e Word.\n\nEnvie para o colega que ainda gasta cerca de 4 h num render.\n\n#iaparaarquitetos #rendercomia #renderdeinteriores #designdeinteriores",
+   "alt": "Render com IA do quarto de chalé de montanha: planta técnica, planta humanizada, obra crua e render final na mesma câmera"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/quarto-chale-2026-12-12/4-render.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "4 vídeo-aulas · 7 templates"
+  }
+ ]
+}

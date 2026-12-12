@@ -2676,5 +2676,65 @@
     "reel Marmer 14:00"
    ]
   ]
+ },
+ {
+  "arquivo": "novas/quarto-chale-2026-12-12/1-planta.jpg",
+  "cenario": "área interna (quarto de casal do chalé de montanha: forro de pinho em duas águas com tesouras aparentes, parede de pedra rústica, cama baixa de madeira maciça, linho cru e manta de lã cinza, poltrona de couro caramelo, janela de canto em L para araucárias e serra com neblina, piso de carvalho, fim de tarde de inverno com abajures acesos)",
+  "data": "2026-12-12",
+  "canva_media": "MAHdeZMQCtQ",
+  "descricao": "Planta técnica 2D a traço preto do quarto, sem texto: cama de casal, criados-mudos, poltrona junto à janela de canto, armário embutido e porta",
+  "sequencia": "quarto-chale-2026-12-12",
+  "usos": [
+   [
+    "2026-12-12",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/quarto-chale-2026-12-12/2-humanizada.jpg",
+  "cenario": "área interna (quarto de casal do chalé de montanha: forro de pinho em duas águas com tesouras aparentes, parede de pedra rústica, cama baixa de madeira maciça, linho cru e manta de lã cinza, poltrona de couro caramelo, janela de canto em L para araucárias e serra com neblina, piso de carvalho, fim de tarde de inverno com abajures acesos)",
+  "data": "2026-12-12",
+  "canva_media": "MAHdeRm1e1M",
+  "descricao": "Mesma planta humanizada vista de cima: carvalho, linho, manta de lã cinza, tapete, poltrona com pele e planta; tirada da 1",
+  "sequencia": "quarto-chale-2026-12-12",
+  "usos": [
+   [
+    "2026-12-12",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/quarto-chale-2026-12-12/3-obra.jpg",
+  "cenario": "área interna (quarto de casal do chalé de montanha: forro de pinho em duas águas com tesouras aparentes, parede de pedra rústica, cama baixa de madeira maciça, linho cru e manta de lã cinza, poltrona de couro caramelo, janela de canto em L para araucárias e serra com neblina, piso de carvalho, fim de tarde de inverno com abajures acesos)",
+  "data": "2026-12-12",
+  "canva_media": "MAHdeddd0_E",
+  "descricao": "Obra crua do quarto, mesma câmera do render: blocos de concreto, contrapiso, caixas de tomada, tesouras de madeira e janela de canto sem vidro; tirada da 4",
+  "sequencia": "quarto-chale-2026-12-12",
+  "usos": [
+   [
+    "2026-12-12",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/quarto-chale-2026-12-12/4-render.jpg",
+  "cenario": "área interna (quarto de casal do chalé de montanha: forro de pinho em duas águas com tesouras aparentes, parede de pedra rústica, cama baixa de madeira maciça, linho cru e manta de lã cinza, poltrona de couro caramelo, janela de canto em L para araucárias e serra com neblina, piso de carvalho, fim de tarde de inverno com abajures acesos)",
+  "data": "2026-12-12",
+  "canva_media": "MAHdeYGdjeQ",
+  "descricao": "Quarto na altura do olho: parede de pedra, abajures acesos, cama de madeira, poltrona de couro e janela de canto para as araucárias na neblina",
+  "sequencia": "quarto-chale-2026-12-12",
+  "usos": [
+   [
+    "2026-12-12",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-12",
+    "story 21:30"
+   ]
+  ]
  }
 ]

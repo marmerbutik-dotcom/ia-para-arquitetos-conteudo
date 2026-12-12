@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-12",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 17.9,
+   "legenda": "Render com IA: o quarto do chalé em 4 imagens na mesma câmera, da planta técnica aos abajures acesos na neblina.\n\nQuanto tempo leva um render de apresentação com IA? Cerca de 15 min por imagem, contra cerca de 4 h antes. É o caminho do Workflow 01, do modelo 3D ao render.\n\nA sequência do reel:\n\n1 · Planta técnica: cama de casal, criados-mudos, poltrona junto à janela de canto e armário embutido.\n2 · Planta humanizada: a mesma planta com piso de carvalho, linho cru, manta de lã e tapete.\n3 · Obra crua: blocos de concreto ainda sem a pedra, contrapiso, caixas de tomada e a janela de canto sem vidro.\n4 · Render final: parede de pedra, abajures acesos e a poltrona de couro de frente para as araucárias.\n\nO cuidado neste quarto: a janela de canto precisa estar no mesmo lugar na obra e no render. Gere o render primeiro e tire a obra dele com a mesma câmera. A medida continua vindo da planta técnica.\n\nNo manual IA para Arquitetos são 7 workflows, 4 vídeo-aulas, 60 prompts e 7 templates em PDF e Word.\n\nEnvie para o colega que ainda gasta cerca de 4 h num render.\n\n#iaparaarquitetos #rendercomia #renderdeinteriores #designdeinteriores",
+   "alt": "Render com IA do quarto de chalé de montanha: planta técnica, planta humanizada, obra crua e render final na mesma câmera",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}
