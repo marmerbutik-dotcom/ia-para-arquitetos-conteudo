@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-13",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 15.8,
+   "legenda": "IA sem modelo 3D: o rancho na beira do rio saiu da prancha a nanquim em 3 imagens, na mesma câmera aérea.\n\nPreciso de modelo 3D para usar IA? Não: dá para partir de foto ou croqui. Quem usa Enscape, V-Ray ou Corona pode usar o Veras dentro do programa.\n\nA sequência do reel:\n\n1 · Planta: a prancha sobre a mesa, com a casa comprida, a varanda contínua e o píer.\n2 · Estrutura: pilotis, vigas e laje plana de concreto cru, a escada até o rio e o píer ainda em estacas.\n3 · Casa pronta: vidro, brises de cumaru e as luzes acesas refletindo no rio na hora azul.\n\nO cuidado neste rancho: gere a casa pronta primeiro e tire dela a estrutura com a mesma câmera. Assim os pilotis e o píer ficam no mesmo lugar nas duas imagens. A medida continua vindo da sua planta.\n\nNo manual IA para Arquitetos, o Workflow 01 vai do modelo 3D ao render e o Workflow 03 parte da foto do imóvel, mantendo a arquitetura. São 7 workflows e 60 prompts.\n\nSalve para o próximo cliente que pedir imagem antes do 3D.\n\n#iaparaarquitetos #renderizacao #inteligenciaartificial #arquitetura",
+   "alt": "IA sem modelo 3D: planta, estrutura de concreto e rancho na beira do rio pronto, na mesma câmera aérea",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}

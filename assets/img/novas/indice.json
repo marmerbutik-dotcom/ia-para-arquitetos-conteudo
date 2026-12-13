@@ -2736,5 +2736,51 @@
     "story 21:30"
    ]
   ]
+ },
+ {
+  "arquivo": "novas/rancho-2026-12-13/1-planta.jpg",
+  "cenario": "rancho na beira do rio (tropical moderno: volume térreo comprido sobre pilotis de concreto aparente, laje plana com beiral largo, vidro e brises verticais de cumaru, varanda contínua, escada até o píer de madeira, mata ciliar e bambus, hora azul com luzes internas acesas refletindo no rio)",
+  "data": "2026-12-13",
+  "canva_media": "MAHdkfhFfnc",
+  "descricao": "Planta baixa do rancho a nanquim sobre mesa de madeira escura, com régua paralela, escalímetro, lapiseira e luminária; varanda contínua e píer",
+  "sequencia": "rancho-2026-12-13",
+  "usos": [
+   [
+    "2026-12-13",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/rancho-2026-12-13/2-estrutura.jpg",
+  "cenario": "rancho na beira do rio (tropical moderno: volume térreo comprido sobre pilotis de concreto aparente, laje plana com beiral largo, vidro e brises verticais de cumaru, varanda contínua, escada até o píer de madeira, mata ciliar e bambus, hora azul com luzes internas acesas refletindo no rio)",
+  "data": "2026-12-13",
+  "canva_media": "MAHdkXz1ULM",
+  "descricao": "Estrutura do mesmo rancho, mesma câmera aérea: pilotis, vigas e laje de concreto cru, escada sem revestimento, píer em estacas e terreno de obra; tirada da 3",
+  "sequencia": "rancho-2026-12-13",
+  "usos": [
+   [
+    "2026-12-13",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/rancho-2026-12-13/3-pronta.jpg",
+  "cenario": "rancho na beira do rio (tropical moderno: volume térreo comprido sobre pilotis de concreto aparente, laje plana com beiral largo, vidro e brises verticais de cumaru, varanda contínua, escada até o píer de madeira, mata ciliar e bambus, hora azul com luzes internas acesas refletindo no rio)",
+  "data": "2026-12-13",
+  "canva_media": "MAHdkTnxR4E",
+  "descricao": "Rancho pronto em vista aérea 3/4 na hora azul: vidro, brises de cumaru, varanda, escada e píer, luzes acesas refletindo no rio",
+  "sequencia": "rancho-2026-12-13",
+  "usos": [
+   [
+    "2026-12-13",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-13",
+    "story 21:30"
+   ]
+  ]
  }
 ]
