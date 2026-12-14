@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-14",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 17.9,
+   "legenda": "Qual IA usar para render de interiores: a sala da casa no lago em 4 imagens, da planta técnica ao sol da tarde na água.\n\nQual IA usar para render? Para imagem: Veras, PromeAI, ChatGPT Images, Nano Banana (Gemini) e Midjourney. Quem já modela no Enscape, V-Ray ou Corona tem o Veras dentro do próprio programa.\n\nA sequência do reel:\n\n1 · Planta técnica: sala com sofá em L, duas poltronas, lareira suspensa, estante e o pano de vidro para o deck.\n2 · Planta humanizada: a mesma planta com piso de cumaru, tapete de lã, linho areia e couro caramelo.\n3 · Obra crua: contrapiso, blocos sem reboco, caixas de tomada aparentes e a lareira já pendurada.\n4 · Render final: a sala pronta, com o sol baixo da tarde e o píer refletindo no lago.\n\nO cuidado nesta sala: o pano de vidro é a referência das quatro imagens. Gere o render primeiro e tire a obra dele com a mesma câmera, para os montantes ficarem no mesmo lugar. A medida continua vindo da planta técnica.\n\nNo manual IA para Arquitetos, o Workflow 01 vai do modelo 3D ao render de apresentação em cerca de 15 min. São 7 workflows e 60 prompts.\n\nComente qual dessas ferramentas você já usa no escritório.\n\n#iaparaarquitetos #renderizacao #designdeinteriores #inteligenciaartificial",
+   "alt": "Qual IA usar para render de interiores: planta técnica, planta humanizada, obra crua e render da sala da casa no lago, mesma câmera",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}

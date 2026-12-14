@@ -2782,5 +2782,65 @@
     "story 21:30"
    ]
   ]
+ },
+ {
+  "arquivo": "novas/sala-lago-2026-12-14/1-planta.jpg",
+  "cenario": "área interna (sala de estar da casa em frente ao lago: pé-direito duplo com vigas de madeira laminada aparentes, parede inteira de vidro para o deck, o píer e o lago com montanhas, lareira suspensa preta, piso de cumaru, sofá em L de linho areia, poltronas de couro caramelo, mesa de centro de pedra, estante de concreto, tarde de outono com sol baixo refletindo na água)",
+  "data": "2026-12-14",
+  "canva_media": "MAHdqdJvUXM",
+  "descricao": "Planta técnica 2D a traço preto da sala, sem texto: sofá em L, duas poltronas, lareira suspensa, estante, pano de vidro e deck",
+  "sequencia": "sala-lago-2026-12-14",
+  "usos": [
+   [
+    "2026-12-14",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/sala-lago-2026-12-14/2-humanizada.jpg",
+  "cenario": "área interna (sala de estar da casa em frente ao lago: pé-direito duplo com vigas de madeira laminada aparentes, parede inteira de vidro para o deck, o píer e o lago com montanhas, lareira suspensa preta, piso de cumaru, sofá em L de linho areia, poltronas de couro caramelo, mesa de centro de pedra, estante de concreto, tarde de outono com sol baixo refletindo na água)",
+  "data": "2026-12-14",
+  "canva_media": "MAHdqQeUoOc",
+  "descricao": "Mesma planta humanizada vista de cima: cumaru, tapete de lã, linho areia, couro caramelo, lareira e deck; tirada da 1",
+  "sequencia": "sala-lago-2026-12-14",
+  "usos": [
+   [
+    "2026-12-14",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/sala-lago-2026-12-14/3-obra.jpg",
+  "cenario": "área interna (sala de estar da casa em frente ao lago: pé-direito duplo com vigas de madeira laminada aparentes, parede inteira de vidro para o deck, o píer e o lago com montanhas, lareira suspensa preta, piso de cumaru, sofá em L de linho areia, poltronas de couro caramelo, mesa de centro de pedra, estante de concreto, tarde de outono com sol baixo refletindo na água)",
+  "data": "2026-12-14",
+  "canva_media": "MAHdqeJopVo",
+  "descricao": "Obra crua da sala, mesma câmera do render: contrapiso, blocos sem reboco, caixas de tomada aparentes, vigas de madeira e lareira já pendurada; tirada da 4",
+  "sequencia": "sala-lago-2026-12-14",
+  "usos": [
+   [
+    "2026-12-14",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/sala-lago-2026-12-14/4-render.jpg",
+  "cenario": "área interna (sala de estar da casa em frente ao lago: pé-direito duplo com vigas de madeira laminada aparentes, parede inteira de vidro para o deck, o píer e o lago com montanhas, lareira suspensa preta, piso de cumaru, sofá em L de linho areia, poltronas de couro caramelo, mesa de centro de pedra, estante de concreto, tarde de outono com sol baixo refletindo na água)",
+  "data": "2026-12-14",
+  "canva_media": "MAHdqc70BtM",
+  "descricao": "Sala na altura do olho: pano de vidro para o lago e o píer, lareira suspensa, sofá de linho, poltronas de couro e sol baixo da tarde",
+  "sequencia": "sala-lago-2026-12-14",
+  "usos": [
+   [
+    "2026-12-14",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-14",
+    "story 21:30"
+   ]
+  ]
  }
 ]
