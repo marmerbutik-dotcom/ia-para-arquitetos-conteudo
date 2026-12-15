@@ -2842,5 +2842,51 @@
     "story 21:30"
    ]
   ]
+ },
+ {
+  "arquivo": "novas/piscina-2026-12-15/1-planta.jpg",
+  "cenario": "casa com piscina (térrea contemporânea de estrutura metálica preta e panos de vidro, cobertura plana fina, pedra ferro, deck de cumaru, piscina de raia de pedra verde no gramado, palmeiras e colinas, meio-dia de verão com sol alto)",
+  "data": "2026-12-15",
+  "canva_media": "MAHdwRuBLzw",
+  "descricao": "Planta a nanquim de casa térrea com piscina de raia sobre mesa de aço preto, escalímetro e lapiseira, luz do meio-dia",
+  "sequencia": "piscina-2026-12-15",
+  "usos": [
+   [
+    "2026-12-15",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/piscina-2026-12-15/2-estrutura.jpg",
+  "cenario": "casa com piscina (térrea contemporânea de estrutura metálica preta e panos de vidro, cobertura plana fina, pedra ferro, deck de cumaru, piscina de raia de pedra verde no gramado, palmeiras e colinas, meio-dia de verão com sol alto)",
+  "data": "2026-12-15",
+  "canva_media": "MAHdwehYZfI",
+  "descricao": "Mesma casa em estrutura de aço preto, cobertura sem acabamento, piscina escavada em concreto cru, terreno de obra; mesma câmera aérea (tirada da casa pronta)",
+  "sequencia": "piscina-2026-12-15",
+  "usos": [
+   [
+    "2026-12-15",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/piscina-2026-12-15/3-pronta.jpg",
+  "cenario": "casa com piscina (térrea contemporânea de estrutura metálica preta e panos de vidro, cobertura plana fina, pedra ferro, deck de cumaru, piscina de raia de pedra verde no gramado, palmeiras e colinas, meio-dia de verão com sol alto)",
+  "data": "2026-12-15",
+  "canva_media": "MAHdwdyE1YQ",
+  "descricao": "Casa térrea de aço preto, vidro e pedra ferro com deck de cumaru e piscina de raia de pedra verde no gramado, palmeiras e colinas, vista aérea ao meio-dia",
+  "sequencia": "piscina-2026-12-15",
+  "usos": [
+   [
+    "2026-12-15",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-15",
+    "story 21:30"
+   ]
+  ]
  }
 ]

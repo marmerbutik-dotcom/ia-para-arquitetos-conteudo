@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-15",
+ "obs": "Terça, grade enxuta (19/11): reel 20:40 evolução de casa (dia ímpar, 3 etapas) e story link às 21:30; sem carrossel (não é quarta). Nada na Marmer Butik (suspenso em 12/12). Nada agendado antes para o dia. Cenário: casa com piscina (8), térrea contemporânea de estrutura metálica preta e vidro, pedra ferro, deck de cumaru, piscina de raia de pedra verde, meio-dia de verão (a piscina de 07/12 era sobrado de pedra moledo ao entardecer: combinação nova em 14 dias). Métricas 07/12 a 14/12: um reel com alcance 135, os outros entre 3 e 19; nenhum salvamento; até 1 comentário. Pergunta do banco 4b fora dos últimos 7 dias (planta/imagem de IA é projeto?), adaptada para a casa; CTA compartilhar (comentar em 14/12, salvar em 13/12). Semrush sem unidades de API: palavra-chave pelo GUIA 4b ('render com IA').",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render com IA",
+    "é projeto?"
+   ],
+   "rotulo": "CASA COM PISCINA",
+   "etapas": [
+    {
+     "img": "novas/piscina-2026-12-15/1-planta.jpg",
+     "nome": "Planta"
+    },
+    {
+     "img": "novas/piscina-2026-12-15/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "trans": "luz",
+     "prompt": "a partir desta planta: casa térrea de aço e vidro, piscina de raia e gramado"
+    },
+    {
+     "img": "novas/piscina-2026-12-15/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "trans": "ergue",
+     "prompt": "mesma câmera: pedra ferro, deck de cumaru e sol do meio-dia"
+    }
+   ],
+   "frase": [
+    "O arquiteto decide.",
+    "A IA executa."
+   ],
+   "legenda": "Render com IA: a casa com piscina deste reel saiu da planta em 3 imagens, na mesma câmera aérea.\n\nRender com IA é projeto? Não. É imagem de apresentação feita sobre a sua planta técnica, que continua sendo a referência das medidas.\n\nA sequência do reel:\n\n1 · Planta: a casa térrea com a piscina de raia, a nanquim, sobre a mesa.\n2 · Estrutura: pilares e vigas de aço, cobertura sem acabamento e a piscina escavada em concreto cru.\n3 · Casa pronta: pedra ferro, vidro, deck de cumaru e a piscina de pedra verde no sol do meio-dia.\n\nO cuidado nesta casa: gere a casa pronta primeiro e tire a estrutura dela com a mesma câmera. Assim a piscina e os pilares ficam no mesmo lugar nas duas imagens. Projeto, responsabilidade técnica e assinatura continuam com você.\n\nNo manual IA para Arquitetos, o Workflow 01 vai do modelo 3D ao render de apresentação em cerca de 15 min, contra cerca de 4 h antes. São 7 workflows e 60 prompts.\n\nMande para o colega que ainda acha que a IA faz o projeto.\n\n#iaparaarquitetos #render #arquitetura #inteligenciaartificial #arquitetos",
+   "alt": "Render com IA: planta, estrutura de aço e casa térrea com piscina de raia pronta ao meio-dia, mesma câmera aérea"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/piscina-2026-12-15/3-pronta.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "60 prompts · 4 vídeo-aulas"
+  }
+ ]
+}
