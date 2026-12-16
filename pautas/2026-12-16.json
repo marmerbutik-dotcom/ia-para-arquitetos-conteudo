@@ -1,0 +1,110 @@
+{
+ "data": "2026-12-16",
+ "obs": "Quarta, grade enxuta (19/11): carrossel de etapas 19:30 (casa), reel 20:40 evolução de interior (dia par, 4 etapas) em formato pergunta-mito/FAQ (FAQ semanal do 4b) e story link 21:30. Nada na Marmer Butik (suspenso em 12/12). Nada agendado antes para o dia. Cenários: área interna (9) no interior — varanda gourmet da casa de praia caiçara contemporânea, forro de bambu, pendentes de palha, mesa maciça, hora azul com luz acesa — e casa na praia (1) na casa — 2 pavimentos, 2 telhados de quatro águas em taubilha, paredes caiadas, sacada, piscina de raia iluminada e passarela na restinga, hora azul. Combinações novas em 14 dias (praia de 08/12 era térrea de concreto à noite). Métricas por reel (IGRE02/03 identificam o post): evolução com mais alcance = cenas com luz acesa (quarto do chalé 137, varanda à noite 122, casa na serra à noite 117). Pergunta do banco 4b: a IA substitui o arquiteto? (última em 08/12). Semrush sem unidades: palavras-chave pelo 4b ('IA para arquitetos' no reel, 'prompt de render' no carrossel).",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "IA para arquitetos:",
+    "ela substitui você?"
+   ],
+   "rotulo": "CONTE AS CADEIRAS",
+   "etapas": [
+    {
+     "img": "novas/varanda-praia-2026-12-16/1-planta.jpg",
+     "nome": "Planta técnica"
+    },
+    {
+     "img": "novas/varanda-praia-2026-12-16/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "trans": "scan",
+     "prompt": "humanize esta planta: mesa para 8, pedra clara, linho e deck de madeira"
+    },
+    {
+     "img": "novas/varanda-praia-2026-12-16/3-obra.jpg",
+     "nome": "Obra crua",
+     "trans": "mergulho",
+     "foco": [
+      0.48,
+      0.5
+     ]
+    },
+    {
+     "img": "novas/varanda-praia-2026-12-16/4-render.jpg",
+     "nome": "Render final",
+     "trans": "linhas",
+     "prompt": "mesma câmera, mesmas aberturas: mesa para 8, palha e hora azul"
+    }
+   ],
+   "frase": [
+    "Do papel à",
+    "apresentação."
+   ],
+   "legenda": "IA para arquitetos: ela substitui você? Nesta varanda, o prompt pedia mesa para 8 e a planta humanizada saiu com 10 cadeiras.\n\nA IA substitui o arquiteto? Não. Ela gera imagem; projeto, responsabilidade técnica e assinatura continuam com o arquiteto.\n\nConfira na sequência do reel:\n\n1 · Planta técnica: mesa com 8 lugares, bancada com cuba e churrasqueira, sofá em L, deck e piscina.\n2 · Planta humanizada: pedra clara, madeira e linho no lugar certo, mas com 2 cadeiras a mais na mesa.\n3 · Obra crua: alvenaria sem acabamento, contrapiso, eletrodutos aparentes e a piscina ainda sem água.\n4 · Render final: 8 cadeiras de novo, pendentes de palha acesos e o mar na hora azul.\n\nA imagem com 10 cadeiras está bonita e passaria numa olhada rápida. Quem percebe é quem desenhou a planta. Antes de enviar ao cliente, conte os móveis e compare com a planta técnica, que continua sendo a referência das medidas.\n\nNo manual IA para Arquitetos, o Workflow 01 vai do modelo 3D ao render de apresentação em cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows e 60 prompts prontos.\n\nComente: o que a IA já mudou sem você pedir?\n\n#iaparaarquitetos #inteligenciaartificial #varandagourmet #designdeinteriores",
+   "alt": "IA para arquitetos: planta técnica, planta humanizada, obra crua e render de varanda gourmet na praia com mesa para 8, na hora azul"
+  }
+ ],
+ "carrosseis": [
+  {
+   "horario": "19:30",
+   "ia": true,
+   "tema": "Casa de praia com IA",
+   "slides": [
+    {
+     "tipo": "capa",
+     "img": "novas/praia-2026-12-16/3-pronta.jpg",
+     "eb": "Prompt de render",
+     "titulo": "Da prancha à *casa de praia.*",
+     "sub": "3 etapas com o prompt de cada uma. O que conferir antes de enviar está no slide 5.",
+     "fs": 92
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/praia-2026-12-16/1-planta.jpg",
+     "nome": "Planta",
+     "n": "01",
+     "prompt": "Use esta prancha como base: 2 telhados de 4 águas, sacada e piscina de raia."
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/praia-2026-12-16/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "n": "02",
+     "prompt": "Mesma casa, mesma câmera aérea: concreto cru, telhado só no madeiramento, piscina sem água."
+    },
+    {
+     "tipo": "etapa",
+     "img": "novas/praia-2026-12-16/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "n": "03",
+     "prompt": "Mesma câmera, mesmos telhados: paredes caiadas, deck de madeira, luz acesa e hora azul."
+    },
+    {
+     "eb": "O cuidado principal",
+     "titulo": "Compare *os telhados.*",
+     "corpo": "São 2, com 4 águas cada, na estrutura e na casa pronta. Se a IA mudar a inclinação ou o beiral, refaça com a mesma câmera."
+    },
+    {
+     "tipo": "cta",
+     "eb": "IA para arquitetos",
+     "titulo": "O manual de IA que faltava *no seu escritório.*",
+     "corpo": "7 workflows · 60 prompts · 4 vídeo-aulas"
+    }
+   ],
+   "legenda": "Prompt de render: a casa de praia em 3 etapas na mesma câmera, com um prompt para cada uma.\n\nComo escrever um prompt de render sem perder o projeto? Diga primeiro o que fica: câmera, volumes e aberturas. Depois diga o que muda: material, luz e hora do dia.\n\n1 · Planta: a prancha a nanquim com a perspectiva e a planta baixa, os 2 telhados, a sacada e a piscina de raia.\n2 · Estrutura: pilares e lajes de concreto cru, o madeiramento dos telhados e a piscina ainda sem água.\n3 · Casa pronta: paredes caiadas, telhado de madeira, deck, piscina iluminada e a hora azul sobre o mar.\n\nPara a câmera não mudar, gere a casa pronta primeiro e peça a estrutura a partir dela. Depois compare os telhados nas duas imagens: se a IA mudar o número de águas ou o beiral, refaça. A medida continua vindo da sua planta técnica.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows, 60 prompts prontos e 4 vídeo-aulas.\n\nSalve para copiar os prompts no próximo projeto.\n\n#iaparaarquitetos #render #casadepraia #renderizacao",
+   "alt": "Prompt de render: prancha a nanquim, estrutura de concreto e casa de praia pronta na hora azul, mesma câmera aérea"
+  }
+ ],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/varanda-praia-2026-12-16/4-render.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "60 prompts · 7 templates"
+  }
+ ]
+}

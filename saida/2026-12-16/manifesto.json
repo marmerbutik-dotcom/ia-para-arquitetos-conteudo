@@ -1,0 +1,45 @@
+{
+ "data": "2026-12-16",
+ "pecas": [
+  {
+   "tipo": "CARROSSEL",
+   "id": "carrossel-01",
+   "arquivos": [
+    "carrossel-01-01.jpg",
+    "carrossel-01-02.jpg",
+    "carrossel-01-03.jpg",
+    "carrossel-01-04.jpg",
+    "carrossel-01-05.jpg",
+    "carrossel-01-06.jpg"
+   ],
+   "legenda": "Prompt de render: a casa de praia em 3 etapas na mesma câmera, com um prompt para cada uma.\n\nComo escrever um prompt de render sem perder o projeto? Diga primeiro o que fica: câmera, volumes e aberturas. Depois diga o que muda: material, luz e hora do dia.\n\n1 · Planta: a prancha a nanquim com a perspectiva e a planta baixa, os 2 telhados, a sacada e a piscina de raia.\n2 · Estrutura: pilares e lajes de concreto cru, o madeiramento dos telhados e a piscina ainda sem água.\n3 · Casa pronta: paredes caiadas, telhado de madeira, deck, piscina iluminada e a hora azul sobre o mar.\n\nPara a câmera não mudar, gere a casa pronta primeiro e peça a estrutura a partir dela. Depois compare os telhados nas duas imagens: se a IA mudar o número de águas ou o beiral, refaça. A medida continua vindo da sua planta técnica.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows, 60 prompts prontos e 4 vídeo-aulas.\n\nSalve para copiar os prompts no próximo projeto.\n\n#iaparaarquitetos #render #casadepraia #renderizacao",
+   "alt": "Prompt de render: prancha a nanquim, estrutura de concreto e casa de praia pronta na hora azul, mesma câmera aérea",
+   "horario": "19:30",
+   "ia": true
+  },
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 17.9,
+   "legenda": "IA para arquitetos: ela substitui você? Nesta varanda, o prompt pedia mesa para 8 e a planta humanizada saiu com 10 cadeiras.\n\nA IA substitui o arquiteto? Não. Ela gera imagem; projeto, responsabilidade técnica e assinatura continuam com o arquiteto.\n\nConfira na sequência do reel:\n\n1 · Planta técnica: mesa com 8 lugares, bancada com cuba e churrasqueira, sofá em L, deck e piscina.\n2 · Planta humanizada: pedra clara, madeira e linho no lugar certo, mas com 2 cadeiras a mais na mesa.\n3 · Obra crua: alvenaria sem acabamento, contrapiso, eletrodutos aparentes e a piscina ainda sem água.\n4 · Render final: 8 cadeiras de novo, pendentes de palha acesos e o mar na hora azul.\n\nA imagem com 10 cadeiras está bonita e passaria numa olhada rápida. Quem percebe é quem desenhou a planta. Antes de enviar ao cliente, conte os móveis e compare com a planta técnica, que continua sendo a referência das medidas.\n\nNo manual IA para Arquitetos, o Workflow 01 vai do modelo 3D ao render de apresentação em cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows e 60 prompts prontos.\n\nComente: o que a IA já mudou sem você pedir?\n\n#iaparaarquitetos #inteligenciaartificial #varandagourmet #designdeinteriores",
+   "alt": "IA para arquitetos: planta técnica, planta humanizada, obra crua e render de varanda gourmet na praia com mesa para 8, na hora azul",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}

@@ -2888,5 +2888,107 @@
     "story 21:30"
    ]
   ]
+ },
+ {
+  "arquivo": "novas/varanda-praia-2026-12-16/1-planta.jpg",
+  "cenario": "área interna (varanda gourmet da casa de praia caiçara contemporânea: forro de bambu com vigas de madeira, parede caiada, bancada de pedra clara com churrasqueira, mesa maciça para 8, pendentes de palha, sofá de linho, piscina iluminada e mar, hora azul com luzes acesas)",
+  "data": "2026-12-16",
+  "canva_media": "MAHd2Qqr638",
+  "descricao": "Planta técnica 2D da varanda: mesa para 8, bancada com cuba e churrasqueira, sofá em L, piscina e deck",
+  "sequencia": "varanda-praia-2026-12-16",
+  "usos": [
+   [
+    "2026-12-16",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/varanda-praia-2026-12-16/2-humanizada.jpg",
+  "cenario": "área interna (varanda gourmet da casa de praia caiçara contemporânea: forro de bambu com vigas de madeira, parede caiada, bancada de pedra clara com churrasqueira, mesa maciça para 8, pendentes de palha, sofá de linho, piscina iluminada e mar, hora azul com luzes acesas)",
+  "data": "2026-12-16",
+  "canva_media": "MAHd2Snb0g8",
+  "descricao": "Mesma planta humanizada: pedra clara, madeira, linho e água turquesa (saiu com 10 cadeiras, erro usado como tema)",
+  "sequencia": "varanda-praia-2026-12-16",
+  "usos": [
+   [
+    "2026-12-16",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/varanda-praia-2026-12-16/3-obra.jpg",
+  "cenario": "área interna (varanda gourmet da casa de praia caiçara contemporânea: forro de bambu com vigas de madeira, parede caiada, bancada de pedra clara com churrasqueira, mesa maciça para 8, pendentes de palha, sofá de linho, piscina iluminada e mar, hora azul com luzes acesas)",
+  "data": "2026-12-16",
+  "canva_media": "MAHd2QAJE14",
+  "descricao": "Obra crua da varanda, mesma câmera do render: alvenaria sem acabamento, contrapiso, eletrodutos, piscina sem água (tirada da 4)",
+  "sequencia": "varanda-praia-2026-12-16",
+  "usos": [
+   [
+    "2026-12-16",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/varanda-praia-2026-12-16/4-render.jpg",
+  "cenario": "área interna (varanda gourmet da casa de praia caiçara contemporânea: forro de bambu com vigas de madeira, parede caiada, bancada de pedra clara com churrasqueira, mesa maciça para 8, pendentes de palha, sofá de linho, piscina iluminada e mar, hora azul com luzes acesas)",
+  "data": "2026-12-16",
+  "canva_media": "MAHd2Scosro",
+  "descricao": "Varanda gourmet na altura do olho: mesa maciça com 8 cadeiras de corda, pendentes de palha acesos, piscina e mar na hora azul",
+  "sequencia": "varanda-praia-2026-12-16",
+  "usos": [
+   [
+    "2026-12-16",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-16",
+    "story 21:30"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/praia-2026-12-16/1-planta.jpg",
+  "cenario": "casa na praia (caiçara contemporânea de 2 pavimentos: paredes caiadas, estrutura de madeira, 2 telhados de quatro águas em taubilha, sacada contínua, deck, piscina de raia iluminada, passarela na restinga, hora azul com luzes acesas)",
+  "data": "2026-12-16",
+  "canva_media": "MAHd2bglDds",
+  "descricao": "Prancha a nanquim com perspectiva e planta baixa sobre mesa de madeira, escalímetro, lápis e concha (tirada da 3)",
+  "sequencia": "praia-2026-12-16",
+  "usos": [
+   [
+    "2026-12-16",
+    "carrossel 19:30"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/praia-2026-12-16/2-estrutura.jpg",
+  "cenario": "casa na praia (caiçara contemporânea de 2 pavimentos: paredes caiadas, estrutura de madeira, 2 telhados de quatro águas em taubilha, sacada contínua, deck, piscina de raia iluminada, passarela na restinga, hora azul com luzes acesas)",
+  "data": "2026-12-16",
+  "canva_media": "MAHd2aXYyz0",
+  "descricao": "Estrutura de concreto com madeiramento dos 2 telhados e piscina sem água, mesma câmera aérea (tirada da 3)",
+  "sequencia": "praia-2026-12-16",
+  "usos": [
+   [
+    "2026-12-16",
+    "carrossel 19:30"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/praia-2026-12-16/3-pronta.jpg",
+  "cenario": "casa na praia (caiçara contemporânea de 2 pavimentos: paredes caiadas, estrutura de madeira, 2 telhados de quatro águas em taubilha, sacada contínua, deck, piscina de raia iluminada, passarela na restinga, hora azul com luzes acesas)",
+  "data": "2026-12-16",
+  "canva_media": "MAHd2XElrqA",
+  "descricao": "Casa de praia pronta na hora azul: 2 telhados, sacada, deck, piscina iluminada e passarela, vista aérea 3/4",
+  "sequencia": "praia-2026-12-16",
+  "usos": [
+   [
+    "2026-12-16",
+    "carrossel 19:30"
+   ]
+  ]
  }
 ]
