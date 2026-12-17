@@ -1,0 +1,51 @@
+{
+ "data": "2026-12-17",
+ "obs": "Quinta, grade enxuta (19/11): reel 20:40 evolução de casa (dia ímpar, 3 etapas) e story link às 21:30; sem carrossel (não é quarta). Nada na Marmer Butik (suspenso em 12/12). Nada agendado antes para o dia. Cenário: casa na montanha (2) — térrea comprida de taipa de pilão, telhado metálico de uma água, chaminé, terraço de pedra molhado, começo da noite depois da chuva de verão (a de 09/12 era concreto branco na neblina; a de 01/12, pedra e cumaru à noite, fora dos 14 dias): combinação nova. Métricas 09/12 a 15/12: 137 no quarto do chalé com abajures acesos, 25 no rancho de luz acesa, os outros entre 1 e 9; aplicado: luz interna acesa e capa com 'Render ... com IA'. Pergunta nova, fora do banco 4b: como fazer render noturno com IA. CTA salvar (comentar em 16/12, compartilhar em 15/12). Semrush sem unidades de API: palavra-chave 'render noturno com IA', derivada de 'render com IA' (4b).",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render noturno",
+    "com IA, luz por luz"
+   ],
+   "rotulo": "CASA DE TAIPA",
+   "etapas": [
+    {
+     "img": "novas/montanha-2026-12-17/1-planta.jpg",
+     "nome": "Planta"
+    },
+    {
+     "img": "novas/montanha-2026-12-17/2-estrutura.jpg",
+     "nome": "Estrutura",
+     "trans": "luz",
+     "prompt": "a partir desta planta: casa térrea de taipa, telhado de uma água e terraço"
+    },
+    {
+     "img": "novas/montanha-2026-12-17/3-pronta.jpg",
+     "nome": "Casa pronta",
+     "trans": "ergue",
+     "prompt": "mesma câmera: luz quente dentro, na parede e no caminho, céu azul"
+    }
+   ],
+   "frase": [
+    "Apresente a casa",
+    "antes da obra."
+   ],
+   "legenda": "Render noturno com IA: a casa de taipa na montanha em 3 imagens, na mesma câmera aérea, da prancha à luz acesa.\n\nComo fazer um render noturno com IA? Escreva no prompt de onde vem cada luz e peça o céu ainda azul, do começo da noite. Câmera e arquitetura não mudam: só a hora e a luz.\n\nA sequência do reel:\n\n1 · Planta: a prancha a nanquim com a perspectiva e a planta baixa da casa comprida, com telhado de uma água.\n2 · Estrutura: pilares de concreto, paredes de taipa, contrapiso e o terreno ainda em obra, num dia nublado.\n3 · Casa pronta: janelas acesas, luz rente à parede de taipa, balizadores no caminho e o terraço de pedra molhado de chuva.\n\nTrês luzes para escrever no prompt:\n\n· a de dentro, quente, saindo pelos vidros;\n· a da parede, de baixo para cima, que mostra as camadas da taipa;\n· a do caminho, baixa, marcando as lajes de pedra.\n\nO cuidado nesta casa: se você pede só \"à noite\", a IA escolhe onde pôr as luminárias. Compare com o seu projeto de iluminação antes de mostrar ao cliente e refaça o que não existe nele.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows e 60 prompts prontos.\n\nSalve para o próximo render noturno do escritório.\n\n#iaparaarquitetos #rendernoturno #casanamontanha #arquitetura",
+   "alt": "Render noturno com IA: planta a nanquim, estrutura e casa de taipa na montanha com as luzes acesas, mesma câmera aérea"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/montanha-2026-12-17/3-pronta.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "7 workflows · 60 prompts"
+  }
+ ]
+}

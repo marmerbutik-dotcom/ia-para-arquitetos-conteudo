@@ -2990,5 +2990,51 @@
     "carrossel 19:30"
    ]
   ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-17/1-planta.jpg",
+  "cenario": "casa na montanha (térrea comprida de taipa de pilão: telhado metálico grafite de uma água, chaminé, portas de vidro, terraço e caminho de pedra, começo da noite depois da chuva de verão, luzes acesas)",
+  "data": "2026-12-17",
+  "canva_media": "MAHd8aaY5zM",
+  "descricao": "Prancha a nanquim com perspectiva e planta baixa da casa comprida, escalímetro, lapiseira e granito (tirada da 3)",
+  "sequencia": "montanha-2026-12-17",
+  "usos": [
+   [
+    "2026-12-17",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-17/2-estrutura.jpg",
+  "cenario": "casa na montanha (térrea comprida de taipa de pilão: telhado metálico grafite de uma água, chaminé, portas de vidro, terraço e caminho de pedra, começo da noite depois da chuva de verão, luzes acesas)",
+  "data": "2026-12-17",
+  "canva_media": "MAHd8ZdQYc4",
+  "descricao": "Pilares de concreto, paredes de taipa, contrapiso e terreno de obra, dia nublado, mesma câmera aérea (tirada da 3)",
+  "sequencia": "montanha-2026-12-17",
+  "usos": [
+   [
+    "2026-12-17",
+    "reel 20:40"
+   ]
+  ]
+ },
+ {
+  "arquivo": "novas/montanha-2026-12-17/3-pronta.jpg",
+  "cenario": "casa na montanha (térrea comprida de taipa de pilão: telhado metálico grafite de uma água, chaminé, portas de vidro, terraço e caminho de pedra, começo da noite depois da chuva de verão, luzes acesas)",
+  "data": "2026-12-17",
+  "canva_media": "MAHd8Z6-7Mk",
+  "descricao": "Casa de taipa acesa no começo da noite, terraço de pedra molhado, balizadores no caminho e serra ao fundo, vista aérea 3/4",
+  "sequencia": "montanha-2026-12-17",
+  "usos": [
+   [
+    "2026-12-17",
+    "reel 20:40"
+   ],
+   [
+    "2026-12-17",
+    "story 21:30"
+   ]
+  ]
  }
 ]

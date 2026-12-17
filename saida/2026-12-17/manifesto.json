@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-17",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 15.8,
+   "legenda": "Render noturno com IA: a casa de taipa na montanha em 3 imagens, na mesma câmera aérea, da prancha à luz acesa.\n\nComo fazer um render noturno com IA? Escreva no prompt de onde vem cada luz e peça o céu ainda azul, do começo da noite. Câmera e arquitetura não mudam: só a hora e a luz.\n\nA sequência do reel:\n\n1 · Planta: a prancha a nanquim com a perspectiva e a planta baixa da casa comprida, com telhado de uma água.\n2 · Estrutura: pilares de concreto, paredes de taipa, contrapiso e o terreno ainda em obra, num dia nublado.\n3 · Casa pronta: janelas acesas, luz rente à parede de taipa, balizadores no caminho e o terraço de pedra molhado de chuva.\n\nTrês luzes para escrever no prompt:\n\n· a de dentro, quente, saindo pelos vidros;\n· a da parede, de baixo para cima, que mostra as camadas da taipa;\n· a do caminho, baixa, marcando as lajes de pedra.\n\nO cuidado nesta casa: se você pede só \"à noite\", a IA escolhe onde pôr as luminárias. Compare com o seu projeto de iluminação antes de mostrar ao cliente e refaça o que não existe nele.\n\nNo manual IA para Arquitetos, o render de apresentação é o Workflow 01: cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows e 60 prompts prontos.\n\nSalve para o próximo render noturno do escritório.\n\n#iaparaarquitetos #rendernoturno #casanamontanha #arquitetura",
+   "alt": "Render noturno com IA: planta a nanquim, estrutura e casa de taipa na montanha com as luzes acesas, mesma câmera aérea",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}
