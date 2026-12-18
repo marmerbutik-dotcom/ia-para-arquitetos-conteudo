@@ -1,0 +1,29 @@
+{
+ "data": "2026-12-18",
+ "pecas": [
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 17.9,
+   "legenda": "Render de cozinha com IA: a cozinha do apartamento em 4 imagens na mesma câmera, da planta técnica aos pendentes acesos.\n\nComo fazer render de cozinha com IA sem a IA mudar a marcenaria? Escreva no prompt primeiro o que fica (mesma câmera, mesmas paredes, mesma ilha e mesmos armários) e só depois o que muda: material, luz e hora. Antes de mostrar ao cliente, confira a marcenaria contra a planta técnica.\n\nA sequência do reel:\n\n1 · Planta técnica: a ilha com 3 banquetas, a bancada com cuba e cooktop na parede, a mesa de jantar e a janela do piso ao teto.\n2 · Planta humanizada: a mesma planta com armários verde-oliva, ilha de quartzito, banquetas de nogueira e tapete sob a mesa.\n3 · Obra crua: laje aparente, bloco sem reboco, a base da ilha em alvenaria e a tubulação à mostra.\n4 · Render final: laca verde-oliva, quartzito com veios dourados, pendentes âmbar acesos e a cidade à noite na janela.\n\nO cuidado nesta cozinha: se o prompt diz só \"cozinha moderna\", a IA redesenha a ilha e troca a marcenaria que você desenhou. Gere o render primeiro e tire dele a obra crua com a mesma câmera. A medida continua vindo da planta técnica.\n\nNo manual IA para Arquitetos, o Workflow 01 vai do modelo 3D ao render de apresentação em cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows e 60 prompts prontos.\n\nMande para quem está com um projeto de cozinha na prancheta.\n\n#iaparaarquitetos #rendercomia #projetodecozinha #designdeinteriores",
+   "alt": "Render de cozinha com IA: planta técnica, planta humanizada, obra crua e cozinha de apartamento pronta à noite, mesma câmera",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}

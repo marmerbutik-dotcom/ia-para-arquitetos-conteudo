@@ -1,0 +1,57 @@
+{
+ "data": "2026-12-18",
+ "obs": "Sexta, grade enxuta (19/11): reel 20:40 evolução de interior (dia par, 4 etapas) e story link às 21:30; sem carrossel (não é quarta). Nada na Marmer Butik (suspenso em 12/12). Nada agendado antes para o dia. Cenário: apartamento (3) — cozinha integrada ao jantar, contemporânea: marcenaria em laca verde-oliva, ilha de quartzito com veios dourados, banquetas de nogueira, pendentes de vidro âmbar, porcelanato cimentício claro, janela do piso ao teto com a cidade à noite (as de 02/12 e 10/12 eram salas; cozinha é combinação nova). Métricas 10/12 a 16/12: quarto do chalé com abajures acesos e gancho 'Render com IA / em cerca de 15 min' segue no topo (137); aplicado: luz acesa à noite e gancho no molde palavra-chave + número (IG1). Pergunta nova, fora do banco 4b: como fazer render de cozinha com IA sem a IA mudar a marcenaria. CTA compartilhar (salvar em 17/12, comentar em 16/12). Semrush sem unidades de API: palavra-chave 'render de cozinha com IA', derivada de 'render com IA' e 'render de interiores' (4b).",
+ "reels": [
+  {
+   "tipo": "evolucao",
+   "horario": "20:40",
+   "ia": true,
+   "gancho": [
+    "Render de cozinha",
+    "com IA em 4 etapas"
+   ],
+   "rotulo": "COZINHA DO APTO",
+   "etapas": [
+    {
+     "img": "novas/cozinha-apto-2026-12-18/1-planta.jpg",
+     "nome": "Planta técnica"
+    },
+    {
+     "img": "novas/cozinha-apto-2026-12-18/2-humanizada.jpg",
+     "nome": "Planta humanizada",
+     "trans": "scan",
+     "prompt": "humanize esta planta: laca verde-oliva, quartzito, nogueira e luz da noite"
+    },
+    {
+     "img": "novas/cozinha-apto-2026-12-18/3-obra.jpg",
+     "nome": "Obra crua",
+     "trans": "mergulho",
+     "foco": [0.42, 0.45]
+    },
+    {
+     "img": "novas/cozinha-apto-2026-12-18/4-render.jpg",
+     "nome": "Render final",
+     "trans": "linhas",
+     "prompt": "mesma câmera, mesma marcenaria: ilha de quartzito e pendentes acesos"
+    }
+   ],
+   "frase": [
+    "A geometria fica.",
+    "O resto muda."
+   ],
+   "legenda": "Render de cozinha com IA: a cozinha do apartamento em 4 imagens na mesma câmera, da planta técnica aos pendentes acesos.\n\nComo fazer render de cozinha com IA sem a IA mudar a marcenaria? Escreva no prompt primeiro o que fica (mesma câmera, mesmas paredes, mesma ilha e mesmos armários) e só depois o que muda: material, luz e hora. Antes de mostrar ao cliente, confira a marcenaria contra a planta técnica.\n\nA sequência do reel:\n\n1 · Planta técnica: a ilha com 3 banquetas, a bancada com cuba e cooktop na parede, a mesa de jantar e a janela do piso ao teto.\n2 · Planta humanizada: a mesma planta com armários verde-oliva, ilha de quartzito, banquetas de nogueira e tapete sob a mesa.\n3 · Obra crua: laje aparente, bloco sem reboco, a base da ilha em alvenaria e a tubulação à mostra.\n4 · Render final: laca verde-oliva, quartzito com veios dourados, pendentes âmbar acesos e a cidade à noite na janela.\n\nO cuidado nesta cozinha: se o prompt diz só \"cozinha moderna\", a IA redesenha a ilha e troca a marcenaria que você desenhou. Gere o render primeiro e tire dele a obra crua com a mesma câmera. A medida continua vindo da planta técnica.\n\nNo manual IA para Arquitetos, o Workflow 01 vai do modelo 3D ao render de apresentação em cerca de 15 min por imagem, contra cerca de 4 h antes. São 7 workflows e 60 prompts prontos.\n\nMande para quem está com um projeto de cozinha na prancheta.\n\n#iaparaarquitetos #rendercomia #projetodecozinha #designdeinteriores",
+   "alt": "Render de cozinha com IA: planta técnica, planta humanizada, obra crua e cozinha de apartamento pronta à noite, mesma câmera"
+  }
+ ],
+ "carrosseis": [],
+ "stories": [
+  {
+   "tipo": "link",
+   "horario": "21:30",
+   "img": "novas/cozinha-apto-2026-12-18/4-render.jpg",
+   "eb": "IA para arquitetos",
+   "titulo": "O manual de IA que faltava *no seu escritório.*",
+   "sub": "60 prompts · 7 templates"
+  }
+ ]
+}
