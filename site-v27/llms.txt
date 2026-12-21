@@ -1,0 +1,29 @@
+# IA para Arquitetos
+
+> Guia prático da Marmer Butik para arquitetos e designers de interiores usarem inteligência artificial no escritório: e-book de 36 páginas com 7 workflows, 4 vídeo-aulas, 60 prompts prontos, 7 templates em PDF e Word e planilha de ROI. Oferta: 50% off, de R$ 97 por R$ 48,50 (ou 12x de R$ 5,02), acesso imediato e garantia de 7 dias. Edição Novembro 2026.
+
+- Vídeo de 53 segundos (apresentadora gerada com IA) mostrando um modelo 3D virar render de apresentação em 17,6 segundos no Gemini: https://iaparaarquitetos.com.br/#vsl
+- Página oficial: https://iaparaarquitetos.com.br/
+- Compra (Kiwify): https://pay.kiwify.com.br/jh2XQmE
+- Instagram: https://www.instagram.com/ia.para.arquitetos/ (@ia.para.arquitetos)
+- Autor: Marcos Bovo, fundador da Marmer Butik (marca de decoração premium de Londrina, PR, desde 2013, com mais de 5 mil clientes, boa parte arquitetos e designers de interiores)
+- Público: arquitetos, designers de interiores e escritórios pequenos de arquitetura no Brasil
+- Idioma: português do Brasil
+
+## Os 7 workflows
+
+1. Do modelo 3D ao render: render de apresentação em cerca de 15 minutos, respeitando a geometria do projeto (antes, cerca de 4 horas).
+2. Da foto da peça ao ambiente: a poltrona, a luminária ou o revestimento especificado inserido num ambiente com qualidade de revista.
+3. Da foto do imóvel ao antes e depois: simulação de redecoração que mantém a arquitetura, para a primeira reunião.
+4. Briefing e moodboard: anotações viram programa de necessidades e três conceitos em cerca de 1 hora.
+5. Proposta em 24 horas: arquivo-mestre, modelo de proposta e follow-ups.
+6. Marketing em 2 horas por semana: rotina, 12 pautas e prompts de legenda.
+7. Documentos e obra: atas, memoriais, cronogramas e manual do morador.
+
+## Ferramentas citadas no guia
+
+Veras (no Enscape, V-Ray e Corona), PromeAI, ChatGPT Images 2.5, Nano Banana (Gemini), Midjourney V8.1, ChatGPT, Claude e Gemini para texto.
+
+## Mais detalhes
+
+- [Versão completa para IAs, com perguntas frequentes](https://iaparaarquitetos.com.br/llms-full.txt)

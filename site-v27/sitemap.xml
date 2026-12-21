@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://iaparaarquitetos.com.br/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image><image:loc>https://iaparaarquitetos.com.br/img/ia-arq-casa.jpg</image:loc><image:title>Casa moderna pronta ao entardecer, do terreno à entrega</image:title></image:image>
+    <image:image><image:loc>https://iaparaarquitetos.com.br/img/ia-arq-poster.jpg</image:loc><image:title>Terreno vazio ao entardecer, início da obra</image:title></image:image>
+    <image:image><image:loc>https://iaparaarquitetos.com.br/img/w1-antes.jpg</image:loc><image:title>Modelo 3D branco de uma sala de estar, antes do render com IA</image:title></image:image>
+    <image:image><image:loc>https://iaparaarquitetos.com.br/img/w1-depois.jpg</image:loc><image:title>Render fotorrealista da mesma sala gerado com IA a partir do modelo 3D</image:title></image:image>
+    <image:image><image:loc>https://iaparaarquitetos.com.br/img/w2-depois-1.jpg</image:loc><image:title>Poltrona inserida num ambiente com IA a partir da foto da peça</image:title></image:image>
+    <image:image><image:loc>https://iaparaarquitetos.com.br/img/w3-depois.jpg</image:loc><image:title>Imóvel vazio mobiliado com IA, antes e depois</image:title></image:image>
+    <video:video><video:thumbnail_loc>https://iaparaarquitetos.com.br/img/ugc-arquiteta-capa-v2.jpg</video:thumbnail_loc><video:title>Do modelo 3D ao render de apresentação em 17 segundos</video:title><video:description>Apresentadora gerada com IA mostra no Gemini um modelo 3D virando render de apresentação em 17,6 segundos, um dos 7 workflows do guia IA para Arquitetos.</video:description><video:content_loc>https://iaparaarquitetos.com.br/media/ugc-arquiteta-sketchup-autocad.mp4</video:content_loc><video:duration>53</video:duration><video:publication_date>2026-12-03</video:publication_date></video:video>
+  </url>
+</urlset>

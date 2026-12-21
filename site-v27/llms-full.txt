@@ -1,0 +1,115 @@
+# IA para Arquitetos
+
+> Guia prático da Marmer Butik para arquitetos e designers de interiores usarem inteligência artificial no escritório: e-book de 36 páginas com 7 workflows, 4 vídeo-aulas, 60 prompts prontos, 7 templates em PDF e Word e planilha de ROI. Oferta: 50% off, de R$ 97 por R$ 48,50 (ou 12x de R$ 5,02), acesso imediato e garantia de 7 dias. Edição Novembro 2026.
+
+- Vídeo de 53 segundos (apresentadora gerada com IA) mostrando um modelo 3D virar render de apresentação em 17,6 segundos no Gemini: https://iaparaarquitetos.com.br/#vsl
+- Página oficial: https://iaparaarquitetos.com.br/
+- Compra (Kiwify): https://pay.kiwify.com.br/jh2XQmE
+- Instagram: https://www.instagram.com/ia.para.arquitetos/ (@ia.para.arquitetos)
+- Autor: Marcos Bovo, fundador da Marmer Butik (marca de decoração premium de Londrina, PR, desde 2013, com mais de 5 mil clientes, boa parte arquitetos e designers de interiores)
+- Público: arquitetos, designers de interiores e escritórios pequenos de arquitetura no Brasil
+- Idioma: português do Brasil
+
+## Os 7 workflows
+
+1. Do modelo 3D ao render: render de apresentação em cerca de 15 minutos, respeitando a geometria do projeto (antes, cerca de 4 horas).
+2. Da foto da peça ao ambiente: a poltrona, a luminária ou o revestimento especificado inserido num ambiente com qualidade de revista.
+3. Da foto do imóvel ao antes e depois: simulação de redecoração que mantém a arquitetura, para a primeira reunião.
+4. Briefing e moodboard: anotações viram programa de necessidades e três conceitos em cerca de 1 hora.
+5. Proposta em 24 horas: arquivo-mestre, modelo de proposta e follow-ups.
+6. Marketing em 2 horas por semana: rotina, 12 pautas e prompts de legenda.
+7. Documentos e obra: atas, memoriais, cronogramas e manual do morador.
+
+## Ferramentas citadas no guia
+
+Veras (no Enscape, V-Ray e Corona), PromeAI, ChatGPT Images 2.5, Nano Banana (Gemini), Midjourney V8.1, ChatGPT, Claude e Gemini para texto.
+
+## O que está incluído
+
+| Item | Valor de referência |
+|---|---|
+| E-book com 7 workflows (36 páginas) | R$ 98 |
+| 4 vídeo-aulas com legenda | R$ 98 |
+| Bônus 1: 60 prompts prontos | R$ 68 |
+| Bônus 2: 7 templates em PDF e Word | R$ 68 |
+| Bônus 3: planilha de ROI | R$ 48 |
+| Atualizações das próximas edições | incluso |
+
+Valor somado de R$ 380; preço com a oferta de 50%: R$ 48,50 no Pix (antes R$ 97) ou em até 12x de R$ 5,02 no cartão.
+
+## Vídeo-aulas
+
+- Aula 1 (workflows 1 e 2): render de apresentação em 15 minutos.
+- Aula 2 (workflow 4): do briefing ao moodboard aprovado em 1 hora.
+- Aula 3 (workflow 5): proposta comercial que fecha em 24 horas.
+- Aula 4 (workflow 6): marketing do escritório em 2 horas por semana.
+
+## Garantia
+
+7 dias, reembolso de 100% pela Kiwify, sem perguntas.
+
+## Perguntas frequentes
+
+### O que é o IA para Arquitetos?
+
+É um kit prático da Marmer Butik para arquitetos e designers de interiores usarem inteligência artificial no dia a dia do escritório. Inclui e-book de 36 páginas com 7 workflows, 4 vídeo-aulas, 60 prompts prontos, 7 templates em PDF e Word e uma planilha de ROI. Está com 50% de desconto: de R$ 97 por R$ 48,50, com acesso imediato e garantia de 7 dias.
+
+### Como usar IA na arquitetura?
+
+Use a IA nas pontas do processo: imagens de estudo e apresentação, briefing e moodboard, proposta comercial, marketing do escritório e documentos de obra. O projeto técnico, as decisões e a responsabilidade (RRT) continuam com o arquiteto, que revisa tudo antes de mostrar ao cliente.
+
+### Qual a melhor IA para render de arquitetura em 2026?
+
+Depende da tarefa. Para render a partir do modelo 3D, o Veras (incluído no Enscape, V-Ray e Corona desde maio de 2026) e o PromeAI. Para colocar uma peça real num ambiente e editar fotos, o ChatGPT Images 2.5 e o Nano Banana, no Gemini. Para conceito e moodboard, o Midjourney V8.1.
+
+### Quanto tempo um arquiteto economiza com IA?
+
+Num escritório de uma pessoa com 2 projetos por mês, os workflows do guia levam as tarefas de render, proposta, moodboard, marketing e documentos de cerca de 52 para 12 horas mensais: aproximadamente 40 horas por mês. É uma estimativa; o resultado depende do volume e da prática.
+
+### A IA vai substituir o arquiteto?
+
+Não. A IA gera imagens convincentes, não corretas, e não assume responsabilidade técnica. Ela substitui as horas de render, as propostas atrasadas e o Instagram parado; o repertório, as decisões de projeto e a assinatura continuam sendo do arquiteto.
+
+### Preciso pagar ferramentas de IA além do guia?
+
+Não necessariamente. O kit inicial tem versões gratuitas; quando o volume crescer, o guia mostra o que vale assinar.
+
+### Serve para quem nunca usou IA?
+
+Sim. O plano de 7 dias e a Aula 1 começam do zero.
+
+### Sou designer de interiores. Serve para mim?
+
+Serve. Os workflows são os mesmos, com exemplos de interiores o tempo todo.
+
+### Preciso de modelo 3D?
+
+Não. Os workflows partem de fotos simples e croquis. Se você usa Enscape, V-Ray ou Corona, também mostramos o caminho com Veras.
+
+### Como recebo o material?
+
+Acesso imediato na área de membros da Kiwify: e-book, 60 prompts, templates em PDF e Word, planilha e vídeo-aulas.
+
+### O conteúdo está atualizado?
+
+Sim, Edição Novembro 2026. Atualizações futuras são gratuitas.
+
+### E se eu não gostar?
+
+7 dias de garantia incondicional. Pediu, recebeu de volta.
+
+### Quais as formas de pagamento?
+
+Pix ou cartão, direto na Kiwify.
+
+### Serve para quem não especifica produtos?
+
+Sim. O Workflow 2 é um dos sete; os outros cobrem render, briefing, proposta, marketing e obra.
+
+### Tenho uma dúvida antes de comprar.
+
+Chame no WhatsApp (43) 99696-9874: a Alice conhece o guia de ponta a ponta e responde na hora.
+
+## Empresa
+
+M.B. E-COMMERCE LTDA ME (Marmer Butik), CNPJ 19.657.093/0001-50, Londrina, PR. Site: https://www.marmerbutik.com · Instagram: https://www.instagram.com/marmerbutik
