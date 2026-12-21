@@ -159,12 +159,18 @@ def slide(s, n, total, tema):
         inner += (f'<div style="display:grid;gap:14px"><div class="ba" style="height:300px"><img src="{A}{a}"><span class="tag">{la}</span></div>'
                   f'<div class="ba" style="height:300px"><img src="{A}{b}"><span class="tag">{lb}</span></div></div>')
     if t == 'cta':
-        inner += ('<div style="display:flex;align-items:flex-end;gap:34px;margin-top:10px"><div class="big" style="font-size:160px">'
-                  '<span style="font-size:54px;vertical-align:top;margin-right:6px">R$</span>97</div>'
-                  f'<div class="tech" style="font-size:22px;line-height:1.7;padding-bottom:6px;opacity:.85">ou 12x de R$ 10,03<br>garantia de 7 dias</div></div>'
+        inner += ('<div style="display:flex;align-items:flex-end;gap:34px;margin-top:10px">' + preco_big(160, 54) +
+                  f'<div class="tech" style="font-size:22px;line-height:1.7;padding-bottom:6px;opacity:.85">ou 12x de R$ 5,02<br>garantia de 7 dias</div></div>'
                   f'<p class="tech" style="font-size:28px;color:{acc}">Link na bio · iaparaarquitetos.com.br</p>')
     return page(W, Hh, f'<div class="cv {cls}">{SHEET}<div style="{box}">{inner}</div>{ft}</div>')
 
+
+
+# ------------------------------------------------------------------ preço (oferta 50% off desde 21/12/2026)
+def preco_big(size, rs=52):
+    return ('<div style="display:flex;flex-direction:column;gap:8px">'
+            f'<span class="tech" style="font-size:{max(22, size // 6)}px;letter-spacing:.1em;white-space:nowrap;color:var(--bzl)">50% OFF · DE <s style="opacity:.8">R$ 97</s></span>'
+            f'<div class="big" style="font-size:{size}px"><span style="font-size:{rs}px;vertical-align:top;margin-right:6px">R$</span>48<span style="font-size:.45em">,50</span></div></div>')
 
 # ------------------------------------------------------------------ STORY 1080x1920 (topo e base livres)
 def story(s):
@@ -180,7 +186,7 @@ def story(s):
         low = ''
         if t == 'link':
             low = ('<div style="position:absolute;left:84px;right:84px;top:1250px;display:flex;align-items:flex-end;gap:30px">'
-                   '<div class="big" style="font-size:150px"><span style="font-size:52px;vertical-align:top;margin-right:6px">R$</span>97</div>'
+                   + preco_big(150) +
                    f'<div class="tech" style="font-size:24px;line-height:1.7;padding-bottom:6px">{md(s.get("sub", "7 workflows · 60 prompts"))}<br>Link na bio · iaparaarquitetos.com.br</div></div>')
         sh = 'rgba(14,11,9,.78) 0,rgba(14,11,9,.42) 34%,rgba(14,11,9,.12) 50%,rgba(14,11,9,.55) 62%,rgba(14,11,9,.9) 100%'
         return page(W, Hh, f'<div class="cv on">{fundo_foto(img, sh)}{SHEET}{top}{low}</div>')
@@ -227,8 +233,7 @@ def reel_cena(c, i, n):
             f'<div class="li"><span class="n">{k:02d}</span><span class="t" style="font-size:56px">{md(it)}</span></div>'
             for k, it in enumerate(c['itens'], 1)) + '</div>'
     if c.get('preco'):
-        inner += ('<div style="display:flex;align-items:flex-end;gap:30px"><div class="big" style="font-size:150px">'
-                  '<span style="font-size:52px;vertical-align:top;margin-right:6px">R$</span>97</div>'
+        inner += ('<div style="display:flex;align-items:flex-end;gap:30px">' + preco_big(150) +
                   '<div class="tech" style="font-size:24px;line-height:1.7;padding-bottom:6px">Link na bio<br>garantia de 7 dias</div></div>')
     tops = {'topo': 'top:250px', 'meio': 'top:250px;bottom:420px;justify-content:center', 'baixo': 'bottom:420px'}
     blk = f'<div style="position:absolute;left:84px;right:150px;{tops.get(pos, tops["meio"])};display:flex;flex-direction:column;gap:30px">{inner}</div>'

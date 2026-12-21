@@ -1,0 +1,92 @@
+{
+ "data": "oferta-2026-12-21",
+ "pecas": [
+  {
+   "tipo": "STORY",
+   "id": "story-01",
+   "arquivos": [
+    "story-01.jpg"
+   ],
+   "horario": "09:00",
+   "link": "",
+   "nota": "",
+   "ia": true
+  },
+  {
+   "tipo": "REEL",
+   "id": "reel-02",
+   "arquivos": [
+    "reel-02.mp4"
+   ],
+   "capa": "reel-02-capa.jpg",
+   "duracao": 14.4,
+   "legenda": "Manual IA para Arquitetos com 50% off: de R$ 97 por R$ 48,50.\n\nQuanto custa o manual IA para Arquitetos? Com a oferta, R$ 48,50 no Pix ou 12x de R$ 5,02 no cartão, com acesso imediato e garantia de 7 dias.\n\nO que vem:\n\n1 · 7 workflows: render, peça em ambiente, antes e depois, briefing, proposta, Instagram e documentos de obra.\n2 · 4 vídeo-aulas.\n3 · 60 prompts prontos.\n4 · 7 templates em PDF e Word e uma planilha de ROI.\n\nA conta: num escritório com 2 projetos por mês, são 8 renders × (4 h − 15 min) = 30 h de volta, só no render (Workflow 01).\n\nLink na bio: iaparaarquitetos.com.br\n\n#iaparaarquitetos #arquitetura #designdeinteriores #inteligenciaartificial",
+   "alt": "Manual IA para Arquitetos com 50% off: render de sala no lago, render de cozinha e o preço de R$ 97 por R$ 48,50",
+   "horario": "12:00",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-02",
+   "arquivos": [
+    "story-02.jpg"
+   ],
+   "horario": "13:00",
+   "link": "",
+   "nota": "",
+   "ia": false
+  },
+  {
+   "tipo": "CARROSSEL",
+   "id": "carrossel-01",
+   "arquivos": [
+    "carrossel-01-01.jpg",
+    "carrossel-01-02.jpg",
+    "carrossel-01-03.jpg",
+    "carrossel-01-04.jpg",
+    "carrossel-01-05.jpg"
+   ],
+   "legenda": "IA para arquitetos com 50% off: o manual IA para Arquitetos está de R$ 97 por R$ 48,50.\n\nVale a pena um manual de IA para escritório de arquitetura? Faça a conta: 8 renders por mês × (4 h − 15 min) = 30 h de volta, só no render (Workflow 01).\n\nO que vem:\n\n1 · 7 workflows prontos.\n2 · 4 vídeo-aulas.\n3 · 60 prompts.\n4 · 7 templates em PDF e Word e uma planilha de ROI.\n\nR$ 48,50 no Pix ou 12x de R$ 5,02, acesso imediato e 7 dias de garantia.\n\nLink na bio: iaparaarquitetos.com.br\n\n#iaparaarquitetos #arquitetura #escritoriodearquitetura #designdeinteriores",
+   "alt": "IA para arquitetos com 50% off: casa de praia pronta, lista do que vem no manual, conta de 30 horas e preço de R$ 48,50",
+   "horario": "19:30",
+   "ia": true
+  },
+  {
+   "tipo": "REEL",
+   "id": "reel-01",
+   "arquivos": [
+    "reel-01.mp4"
+   ],
+   "capa": "reel-01-capa.jpg",
+   "duracao": 15.8,
+   "legenda": "IA para arquitetos com 50% off: o manual IA para Arquitetos saiu de R$ 97 para R$ 48,50.\n\nO que vem no manual IA para Arquitetos? 7 workflows, 4 vídeo-aulas, 60 prompts prontos, 7 templates em PDF e Word e uma planilha de ROI. Agora por R$ 48,50 ou 12x de R$ 5,02, com acesso imediato e 7 dias de garantia.\n\nA casa do reel em 3 etapas, na mesma câmera:\n\n1 · Planta: a prancha da casa de praia sobre a mesa.\n2 · Estrutura: concreto cru, telhado só no madeiramento.\n3 · Casa pronta: paredes caiadas, deck de madeira e luz acesa.\n\nÉ a lógica do Workflow 01: render de apresentação em cerca de 15 min por imagem, contra cerca de 4 h antes.\n\nLink na bio: iaparaarquitetos.com.br\n\n#iaparaarquitetos #rendercomia #arquitetura #escritoriodearquitetura",
+   "alt": "IA para arquitetos com 50% off: planta, estrutura de concreto e casa de praia pronta na mesma câmera aérea",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "REEL",
+   "id": "reel-03",
+   "arquivos": [
+    "reel-03.mp4"
+   ],
+   "capa": "reel-03-capa.jpg",
+   "duracao": 17.9,
+   "legenda": "Render com IA pela metade do preço: o manual IA para Arquitetos está com 50% off, de R$ 97 por R$ 48,50.\n\nDá para apresentar o ambiente ao cliente antes da obra? Dá: gere o render a partir do seu projeto e tire dele a obra crua com a mesma câmera. É a lógica do Workflow 01.\n\nA sequência do reel:\n\n1 · Planta técnica.\n2 · Planta humanizada, com as mesmas paredes.\n3 · Obra crua, na mesma câmera do render.\n4 · Render final da sala com vista para o lago.\n\nNo manual IA para Arquitetos: 7 workflows, 4 vídeo-aulas, 60 prompts e 7 templates. R$ 48,50 ou 12x de R$ 5,02, com 7 dias de garantia.\n\nLink na bio: iaparaarquitetos.com.br\n\n#iaparaarquitetos #rendercomia #renderdeinteriores #arquitetura",
+   "alt": "Render com IA pela metade do preço: planta técnica, planta humanizada, obra crua e render de sala com vista para o lago, mesma câmera",
+   "horario": "20:40",
+   "ia": true
+  },
+  {
+   "tipo": "STORY",
+   "id": "story-03",
+   "arquivos": [
+    "story-03.jpg"
+   ],
+   "horario": "21:30",
+   "link": "",
+   "nota": "",
+   "ia": true
+  }
+ ]
+}
