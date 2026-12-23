@@ -1,0 +1,1257 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300..600&family=IBM+Plex+Mono:wght@400;500&display=swap"><style>#iaq{
+  --osso:#FAF7F2; --card:#FFFFFF; --ink:#1F1D1A; --muted:#6B645B; --soft:#F2ECE3;
+  --bronze:#A8814F; --line:#E6DED2; --grid:rgba(168,129,79,.07); --gridB:rgba(168,129,79,.13);
+  --f-disp:"Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
+  --f-body:"Manrope", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --f-tech:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+#iaq, #iaq *{box-sizing:border-box}
+#iaq{-webkit-text-size-adjust:100%}
+#iaq{margin:0;background:var(--osso);color:var(--ink);font-family:var(--f-body);font-weight:300;font-size:17px;line-height:1.65;position:relative;overflow-x:hidden}
+#iaq h1,#iaq h2,#iaq h3{font-family:var(--f-disp);font-weight:500;line-height:1.06;margin:0;text-wrap:balance;letter-spacing:-.005em}
+#iaq p{margin:0}
+#iaq a{color:inherit}
+#iaq img{max-width:100%}
+#iaq .gut{padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px))}
+#iaq .eyebrow{font-family:var(--f-body);font-size:11.84px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--bronze)}
+#iaq .tech{font-family:var(--f-tech);font-size:11.2px;font-weight:400;letter-spacing:.08em;text-transform:uppercase}
+#iaq .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#iaq .mlogo{position:fixed;z-index:20;top:calc(14px + env(safe-area-inset-top, 0px));right:calc(18px + env(safe-area-inset-right, 0px));width:92px;height:92px;display:block;filter:drop-shadow(0 1px 6px rgba(0,0,0,.35));transition:opacity .5s ease, visibility .5s}
+#iaq .mlogo .lm{position:relative;display:block;width:100%;height:100%;-webkit-mask:url(https://iaparaarquitetos.com.br/img/logo-marmer.png) center/contain no-repeat;mask:url(https://iaparaarquitetos.com.br/img/logo-marmer.png) center/contain no-repeat;background:#FAF7F2;overflow:hidden;transform:translateZ(0)}
+#iaq .mlogo .lm::after{content:"";position:absolute;top:-15%;bottom:-15%;left:0;width:90%;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,0) 0%,#7A5A36 25%,#E8C98A 46%,#FFF4DC 50%,#E8C98A 54%,#7A5A36 75%,rgba(255,255,255,0) 100%);transform:translate3d(-100%,0,0);animation:mbSweep 4.5s linear infinite}
+@keyframes mbSweep{0%{transform:translate3d(-100%,0,0)}100%{transform:translate3d(144%,0,0)}}
+#iaq .mlogo.gone{opacity:0;visibility:hidden;pointer-events:none}
+#iaq .ialogo{position:fixed;z-index:20;top:calc(14px + env(safe-area-inset-top, 0px));left:calc(18px + env(safe-area-inset-left, 0px));display:block;width:124px;filter:drop-shadow(0 1px 6px rgba(0,0,0,.4));transition:opacity .5s ease, visibility .5s}
+#iaq .ialogo img{display:block;width:100%;height:auto}
+#iaq .ialogo.gone{opacity:0;visibility:hidden;pointer-events:none}
+@media (max-width:720px){#iaq .ialogo{width:88px}}
+@media (max-width:720px){#iaq .mlogo{width:66px;height:66px}}
+#iaq .snd{position:fixed;z-index:20;right:calc(18px + env(safe-area-inset-right, 0px));bottom:calc(18px + env(safe-area-inset-bottom, 0px));display:inline-flex;align-items:center;gap:10px;padding:11px 16px 11px 13px;border:1px solid rgba(255,255,255,.45);background:rgba(20,17,14,.35);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:500 11.52px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:opacity .5s, visibility .5s, background .25s}
+#iaq .snd:hover{background:rgba(20,17,14,.55)}
+#iaq .snd:focus-visible{outline:2px solid #EBD3A6;outline-offset:3px}
+#iaq .snd .w1,#iaq .snd .w2{display:none}
+#iaq .snd[aria-pressed="true"] .w1,#iaq .snd[aria-pressed="true"] .w2{display:inline}
+#iaq .snd[aria-pressed="true"] .x{display:none}
+#iaq .snd.gone{opacity:0;visibility:hidden;pointer-events:none}
+#iaq .buy{position:fixed;z-index:20;right:calc(18px + env(safe-area-inset-right, 0px));bottom:calc(18px + env(safe-area-inset-bottom, 0px));display:inline-flex;align-items:center;gap:14px;padding:13px 20px;background:var(--ink);color:var(--osso);text-decoration:none;font:500 11.84px/1 var(--f-body);letter-spacing:.16em;text-transform:uppercase;box-shadow:0 14px 30px -16px rgba(0,0,0,.5);transition:opacity .5s, visibility .5s, transform .5s}
+#iaq .buy b{font-family:var(--f-tech);font-weight:500;letter-spacing:.04em;color:var(--bronze)}
+#iaq .buy.gone{opacity:0;visibility:hidden;transform:translateY(10px);pointer-events:none}
+#iaq .top{position:fixed;top:0;left:0;right:0;z-index:21;display:flex;justify-content:flex-end;align-items:center;pointer-events:none;padding-top:calc(118px + env(safe-area-inset-top, 0px))}
+#iaq .top{padding-right:max(18px, calc(env(safe-area-inset-right, 0px) + 18px))}
+#iaq .top .ghost{pointer-events:auto;display:inline-block;font-size:14.4px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.55);text-decoration:none;border-bottom:1px solid currentColor;padding:6px 0 4px;transition:opacity .5s, visibility .5s, color .25s}
+#iaq .top .ghost:hover{color:#EBD3A6}
+#iaq .top.gone .ghost{opacity:0;visibility:hidden}
+#iaq .story{position:relative}
+#iaq .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#2a2420;touch-action:pan-y}
+#iaq .stage video{display:block;width:100%;height:100%;object-fit:cover;background:#2a2420 url(https://iaparaarquitetos.com.br/img/ia-arq-poster.jpg) center/cover}
+#iaq .vign{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg, rgba(12,10,8,.55) 0%, rgba(12,10,8,.18) 48%, rgba(0,0,0,0) 70%), radial-gradient(120% 90% at 50% 45%, rgba(0,0,0,0) 55%, rgba(10,8,6,.4) 100%), linear-gradient(180deg, rgba(10,8,6,.25), rgba(0,0,0,0) 22%, rgba(0,0,0,0) 74%, rgba(10,8,6,.4))}
+#iaq .grain{position:absolute;inset:-50%;pointer-events:none;opacity:.06;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");animation:gr 1s steps(4) infinite}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+#iaq .sheet{position:absolute;inset:clamp(10px, 1.6vw, 22px);pointer-events:none;border:1px solid rgba(255,255,255,.28)}
+#iaq .sheet i{position:absolute;width:18px;height:18px;border-color:rgba(255,255,255,.75);border-style:solid;border-width:0}
+#iaq .sheet i:nth-child(1){top:-1px;left:-1px;border-top-width:1px;border-left-width:1px}
+#iaq .sheet i:nth-child(2){top:-1px;right:-1px;border-top-width:1px;border-right-width:1px}
+#iaq .sheet i:nth-child(3){bottom:-1px;left:-1px;border-bottom-width:1px;border-left-width:1px}
+#iaq .sheet i:nth-child(4){bottom:-1px;right:-1px;border-bottom-width:1px;border-right-width:1px}
+#iaq .stamp{position:absolute;left:clamp(26px, 3vw, 46px);bottom:clamp(24px, 3vw, 44px);display:flex;align-items:flex-end;gap:22px;color:rgba(255,255,255,.88);text-shadow:0 1px 4px rgba(0,0,0,.5);pointer-events:none;z-index:2}
+#iaq .scale{display:flex;flex-direction:column;gap:5px}
+#iaq .scale .bar{display:flex;height:6px;border:1px solid rgba(255,255,255,.85)}
+#iaq .scale .bar span{width:22px}
+#iaq .scale .bar span:nth-child(odd){background:rgba(255,255,255,.85)}
+#iaq .scale .bar span:last-child{width:44px}
+#iaq .scale .lb{display:flex;justify-content:space-between;width:132px}
+#iaq .stamp .tb{display:grid;grid-template-columns:auto auto;gap:2px 14px;padding-left:18px;border-left:1px solid rgba(255,255,255,.5)}
+#iaq .stamp .tb span:nth-child(odd){color:rgba(255,255,255,.6)}
+#iaq .stamp .tb b{font-weight:500;color:#fff}
+#iaq .steps{position:absolute;right:max(34px, calc(env(safe-area-inset-right, 0px) + 18px));top:50%;transform:translateY(-50%);list-style:none;margin:0;padding:0 16px 0 0;display:flex;flex-direction:column;gap:20px;z-index:2;filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
+#iaq .steps::before{content:"";position:absolute;right:0;top:6px;bottom:6px;width:1px;background:rgba(255,255,255,.4)}
+#iaq .steps .fill{position:absolute;right:-1px;top:6px;width:3px;height:0;background:#EBD3A6;transition:height .2s linear}
+#iaq .steps li{position:relative;display:flex;align-items:center;justify-content:flex-end;gap:10px;font-family:var(--f-tech);font-size:10.56px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.0);transition:color .4s}
+#iaq .steps li::after{content:"";position:absolute;right:-22px;width:12px;height:1px;background:rgba(255,255,255,.85)}
+#iaq .steps li em{font-style:normal;color:rgba(255,255,255,.55)}
+#iaq .steps li.on{color:#fff}
+#iaq .steps li.on em{color:#EBD3A6}
+#iaq .steps li.done{color:rgba(255,255,255,.55)}
+#iaq .chapters{position:relative;margin-top:-100vh;margin-top:-100svh;z-index:3;padding-bottom:28vh}
+#iaq .ch{min-height:62vh;min-height:62svh;display:flex;align-items:center;justify-content:flex-start;padding-block:3vh}
+#iaq .ch:first-child{min-height:100vh;min-height:100svh;align-items:flex-end;padding-block:0 calc(10vh + 130px)}
+#iaq .chapters .card{will-change:opacity}
+#iaq .card{width:100%;max-width:1180px;padding:0 clamp(0px, 4vw, 64px);display:flex;flex-direction:column;align-items:flex-start;gap:18px;text-align:left;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.55), 0 1px 3px rgba(0,0,0,.45)}
+#iaq .card .eyebrow{color:#EBD3A6}
+#iaq .card h1 .eyebrow{display:block;line-height:1.4;margin-bottom:16px;max-width:none;text-wrap:wrap}
+#iaq .card .pr{display:flex;align-items:center;gap:12px;color:rgba(255,255,255,.8)}
+#iaq .card .pr::before{content:"";width:26px;height:1px;background:#EBD3A6}
+#iaq .card h1{font-size:clamp(41.6px, min(7.6vw, 10.5vh), 102.4px);font-weight:500;max-width:13ch}
+#iaq .card h1 em,#iaq .card h2 em{font-style:italic;color:#EBD3A6}
+#iaq .card h2{font-size:clamp(33.6px, 4.4vw, 54.4px)}
+#iaq .card h1,#iaq .card h2{color:#fff}
+#iaq .card p{color:rgba(255,255,255,.95);font-size:clamp(16.8px, 1.55vw, 20px);font-weight:400;line-height:1.6;max-width:44ch}
+#iaq .card p strong{color:#fff;font-weight:500}
+#iaq .hint{font-size:12.48px;letter-spacing:.14em;text-transform:uppercase;color:#fff;display:flex;align-items:center;gap:10px;margin-top:6px}
+#iaq .hint::before{content:"";width:28px;height:1px;background:#EBD3A6}
+#iaq .meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:rgba(255,255,255,.85)}
+#iaq .meta span{display:inline-flex;align-items:center;gap:8px}
+#iaq .meta span + span::before{content:"";width:4px;height:4px;border:1px solid #EBD3A6;transform:rotate(45deg)}
+#iaq .cota{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:center;width:min(100%, 420px);margin-top:6px;font-family:var(--f-tech);font-size:11.52px;letter-spacing:.08em;text-transform:uppercase}
+#iaq .cota .k{grid-row:span 2;color:rgba(255,255,255,.75);padding-right:16px;border-right:1px solid rgba(255,255,255,.35);align-self:stretch;display:flex;align-items:center}
+#iaq .dl{position:relative;height:22px;display:flex;align-items:flex-start;justify-content:center;color:#fff}
+#iaq .dl::before{content:"";position:absolute;left:0;right:0;bottom:4px;height:1px;background:currentColor}
+#iaq .dl::after{content:"";position:absolute;left:0;right:0;bottom:0;height:9px;border-left:1px solid currentColor;border-right:1px solid currentColor}
+#iaq .dl b{font-weight:500;line-height:1;white-space:nowrap}
+#iaq .dl.a{color:rgba(255,255,255,.7);transition:opacity .8s .2s}
+#iaq .dl.b{color:#EBD3A6;width:0;overflow:visible;justify-self:start;transition:width 1.4s cubic-bezier(.2,.7,.1,1) .5s}
+#iaq .dl.b b{opacity:0;transition:opacity .4s 1.5s;font-size:14.4px}
+#iaq .card.in .dl.a{opacity:.55}
+#iaq .card.in .dl.a b{text-decoration:line-through;text-decoration-thickness:1px}
+#iaq .card.in .dl.b{width:24%}
+#iaq .card.in .dl.b b{opacity:1}
+#iaq .cota.one .dl{justify-content:flex-start}
+#iaq .cota.one .dl::before,#iaq .cota.one .dl::after{display:none}
+#iaq .cota.one .dl b{font-size:14.4px;color:#EBD3A6}
+#iaq.no-js .dl.b,#iaq.rm .dl.b{width:24%}
+#iaq.no-js .dl.b b,#iaq.rm .dl.b b{opacity:1}
+#iaq.js-ty .card .c{opacity:0}
+#iaq.js-ty .card .c.v{opacity:1}
+#iaq .card .wd{white-space:nowrap}
+#iaq .card .c{position:relative}
+#iaq.js-ty .card .c.cur::after{content:"";position:absolute;right:-3px;top:.08em;bottom:.02em;width:2px;background:#EBD3A6;box-shadow:0 0 8px rgba(235,211,166,.8);animation:blink .75s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (min-width:721px){#iaq .card{max-width:calc(54vw - max(16px, env(safe-area-inset-left, 0px)))}}
+@media (max-aspect-ratio: 4/5), (max-width: 720px){#iaq{--band:min(100vw, 52svh)}
+#iaq .stage{background:#16120f}
+#iaq .stage video{position:absolute;top:0;left:0;width:100%;height:var(--band);object-fit:cover;object-position:50% 55%;background-image:url(https://iaparaarquitetos.com.br/img/ia-arq-poster.jpg)}
+#iaq .grain{animation:none;opacity:.04}
+#iaq .vign{background:linear-gradient(180deg, rgba(10,8,6,.38) 0, rgba(10,8,6,0) 22%, rgba(22,18,15,0) calc(var(--band) - 150px), rgba(22,18,15,.85) calc(var(--band) - 40px), #16120f var(--band))}
+#iaq .ch{align-items:flex-start;min-height:0;padding-block:4svh}
+#iaq .ch:first-child{min-height:0;align-items:flex-start;padding-top:calc(var(--band) + 24px);padding-bottom:4svh}
+#iaq .steps,#iaq .stamp .tb{display:none}
+#iaq .stamp{bottom:calc(30px + env(safe-area-inset-bottom, 0px))}
+#iaq .card{padding:0}
+#iaq .top{padding-top:calc(90px + env(safe-area-inset-top, 0px))}
+#iaq .top .ghost{font-size:11.52px}}
+#iaq section.band{padding-block:clamp(56px, 7.5vw, 100px);position:relative}
+#iaq #memorial{padding-bottom:clamp(36px, 4.5vw, 60px)}
+#iaq #prova{padding-top:clamp(44px, 5.5vw, 76px)}
+#iaq .wrap{max-width:1160px;margin:0 auto;position:relative}
+#iaq .blue{background-color:var(--osso);background-image:linear-gradient(var(--gridB) 1px, transparent 1px),linear-gradient(90deg, var(--gridB) 1px, transparent 1px),linear-gradient(var(--grid) 1px, transparent 1px),linear-gradient(90deg, var(--grid) 1px, transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px}
+#iaq .soft{background:var(--soft)}
+#iaq .head{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(24px, 6vw, 80px);align-items:end;margin-bottom:clamp(40px, 6vw, 64px)}
+#iaq .head > *{min-width:0}
+#iaq .head .t{display:flex;flex-direction:column;gap:16px}
+#iaq .head h2{font-size:clamp(36.8px, 5vw, 59.2px)}
+#iaq .head h2 em{font-style:italic;color:var(--bronze)}
+#iaq .head p{color:var(--muted);max-width:56ch}
+#iaq .ref{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:12px;margin-bottom:clamp(30px, 4vw, 44px);border-bottom:1px solid var(--ink);color:var(--muted)}
+#iaq .ref b{color:var(--ink);font-weight:500}
+#iaq .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:17px 30px;background:var(--ink);color:var(--osso);text-decoration:none;font-size:12.8px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--ink);transition:background .25s,color .25s;cursor:pointer}
+#iaq .btn:hover{background:transparent;color:var(--ink)}
+#iaq .btn.line{background:transparent;color:var(--ink)}
+#iaq .btn.line:hover{background:var(--ink);color:var(--osso)}
+#iaq .btn.bz{background:var(--bronze);border-color:var(--bronze);color:#fff}
+#iaq .btn.bz:hover{background:transparent;color:var(--bronze)}
+#iaq summary:focus-visible,#iaq .btn:focus-visible,#iaq a:focus-visible,#iaq button:focus-visible,#iaq input:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+#iaq .small{font-size:13.76px;color:var(--muted)}
+#iaq .memo{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px, 6vw, 80px);align-items:start}
+#iaq .memo > *{min-width:0}
+#iaq .memo h2{font-size:clamp(38.4px, 5.2vw, 64px)}
+#iaq .memo h2 em{font-style:italic;color:var(--bronze)}
+#iaq .memo .r{display:flex;flex-direction:column;gap:22px;padding-top:8px}
+#iaq .memo .r p{color:var(--muted)}
+#iaq .memo .r p strong{color:var(--ink);font-weight:500}
+#iaq .memo .act{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+#iaq .facts{display:grid;grid-template-columns:repeat(5, 1fr);margin-top:clamp(48px, 7vw, 80px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:color-mix(in srgb, var(--osso) 80%, transparent)}
+#iaq .fact{padding:26px 22px;display:flex;flex-direction:column;gap:8px;min-width:0;position:relative}
+#iaq .fact + .fact{border-left:1px solid var(--line)}
+#iaq .fact b{font-family:var(--f-disp);font-weight:500;font-size:41.6px;line-height:1;font-variant-numeric:tabular-nums}
+#iaq .fact span{font-size:14.08px;color:var(--muted)}
+#iaq .tabs{display:flex;flex-wrap:wrap;gap:0;border:1px solid var(--line);width:max-content;max-width:100%;margin-bottom:22px;background:var(--card)}
+#iaq .tabs button{appearance:none;border:0;background:transparent;color:var(--muted);padding:13px 18px;font:500 11.84px/1.2 var(--f-body);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;text-align:left}
+#iaq .tabs button + button{border-left:1px solid var(--line)}
+#iaq .tabs button[aria-selected="true"]{background:var(--ink);color:var(--osso)}
+#iaq .tabs button span{font-family:var(--f-tech);font-weight:400;margin-right:8px;color:var(--bronze)}
+#iaq .proofs{position:relative}
+#iaq .proof{display:grid;grid-template-columns:2.2fr 1fr;gap:clamp(20px, 3vw, 40px);align-items:end}
+#iaq .proof > *{min-width:0}
+#iaq .proof[hidden]{display:none!important}
+#iaq .wipe{position:relative;overflow:hidden;background:var(--soft);aspect-ratio:16/9;max-width:100%;user-select:none;touch-action:pan-y;cursor:ew-resize}
+#iaq .wipe.r43{aspect-ratio:4/3}
+#iaq .wipe img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
+#iaq .wipe .after{clip-path:inset(0 0 0 var(--x, 50%))}
+#iaq .wipe .hd{position:absolute;top:0;bottom:0;left:var(--x, 50%);width:1px;background:#fff;box-shadow:0 0 0 .5px rgba(0,0,0,.2);pointer-events:none}
+#iaq .wipe .hd::after{content:"";position:absolute;top:50%;left:50%;width:46px;height:46px;transform:translate(-50%,-50%);border-radius:50%;background:rgba(255,255,255,.95) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6' fill='none' stroke='%231F1D1A' stroke-width='1.5'/%3E%3C/svg%3E") center/20px no-repeat;box-shadow:0 8px 22px -10px rgba(0,0,0,.45)}
+#iaq .wipe .tg{position:absolute;top:14px;padding:6px 10px;background:rgba(255,255,255,.92);color:#1F1D1A;pointer-events:none}
+#iaq .wipe .tg.l{left:14px}
+#iaq .wipe .tg.r{right:14px}
+#iaq .wipe input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}
+#iaq .dip{display:grid;grid-template-columns:1fr 1.25fr;gap:14px;align-items:end}
+#iaq .dip figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+#iaq .dip img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:var(--soft)}
+#iaq .dip figure:first-child img{aspect-ratio:1}
+#iaq .dip figcaption{color:var(--muted)}
+#iaq .proof .txt{display:flex;flex-direction:column;gap:14px;padding-bottom:6px}
+#iaq .proof .txt h3{font-size:clamp(27.2px, 2.6vw, 35.2px)}
+#iaq .proof .txt p{color:var(--muted)}
+#iaq .proof .txt .tech{color:var(--bronze)}
+#iaq .pain{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(28px, 6vw, 90px);align-items:start}
+#iaq .pain > *{min-width:0}
+#iaq .pain h2{font-size:clamp(36.8px, 5vw, 59.2px)}
+#iaq .pain ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+#iaq .pain li{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:22px 0;border-bottom:1px solid var(--line);font-size:17.28px;color:var(--ink)}
+#iaq .pain li .tech{color:var(--bronze);padding-top:5px;white-space:nowrap}
+#iaq .verdict{margin-top:clamp(48px, 7vw, 80px);display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center}
+#iaq .verdict::before{content:"";width:clamp(40px, 8vw, 120px);height:1px;background:var(--bronze)}
+#iaq .verdict p{font-family:var(--f-disp);font-size:clamp(32px, 4.4vw, 54.4px);line-height:1.1;text-wrap:balance}
+#iaq .verdict em{color:var(--bronze)}
+#iaq .list{border-top:1px solid var(--ink)}
+#iaq .row{display:grid;grid-template-columns:96px 1.1fr 1.3fr 1.2fr;gap:24px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:background .3s}
+#iaq .row > *{min-width:0}
+#iaq .row:hover{background:color-mix(in srgb, var(--bronze) 6%, transparent)}
+#iaq .row .n{font-family:var(--f-tech);font-size:12.8px;color:var(--bronze);letter-spacing:.06em}
+#iaq .row h3{font-size:27.2px;line-height:1.12}
+#iaq .row p{color:var(--muted);font-size:15.68px}
+#iaq .row .lev{font-size:14.72px;color:var(--ink);padding-left:16px;border-left:1px solid var(--line)}
+#iaq .row .lev .tech{display:none;color:var(--muted);margin-bottom:4px;font-size:10.24px}
+#iaq .lhead{display:grid;grid-template-columns:96px 1.1fr 1.3fr 1.2fr;gap:24px;padding:0 0 10px;color:var(--muted)}
+#iaq .calc{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px, 6vw, 80px);align-items:center}
+#iaq .calc > *{min-width:0}
+#iaq .ctrl{display:flex;flex-direction:column;gap:30px}
+#iaq .fld{display:flex;flex-direction:column;gap:12px}
+#iaq .fld label{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+#iaq .fld label span{font-size:15.2px;color:var(--muted)}
+#iaq .fld output{font-family:var(--f-tech);font-size:16.8px;color:var(--ink);font-variant-numeric:tabular-nums}
+#iaq input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:24px;background:transparent;margin:0}
+#iaq input[type=range]::-webkit-slider-runnable-track{height:1px;background:var(--ink)}
+#iaq input[type=range]::-moz-range-track{height:1px;background:var(--ink)}
+#iaq input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--osso);border:1px solid var(--ink);box-shadow:inset 0 0 0 4px var(--osso), inset 0 0 0 9px var(--bronze)}
+#iaq input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;background:var(--bronze);border:1px solid var(--ink)}
+#iaq .ticks{display:flex;justify-content:space-between;color:var(--muted)}
+#iaq .res{background:var(--card);border:1px solid var(--line);padding:clamp(24px, 4vw, 44px);display:flex;flex-direction:column;gap:26px}
+#iaq .res .big{display:flex;flex-direction:column;gap:6px}
+#iaq .res .big b{font-family:var(--f-disp);font-weight:500;font-size:clamp(48px, 7vw, 80px);line-height:.95;font-variant-numeric:tabular-nums}
+#iaq .res .big span{color:var(--muted)}
+#iaq .res .two{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding-top:22px;border-top:1px solid var(--line)}
+#iaq .res .two div{display:flex;flex-direction:column;gap:4px}
+#iaq .res .two b{font-family:var(--f-disp);font-size:32px;font-weight:500;line-height:1;font-variant-numeric:tabular-nums}
+#iaq .res .two span{font-size:13.76px;color:var(--muted)}
+#iaq .res .dl2{position:relative;height:18px;color:var(--bronze)}
+#iaq .res .dl2 i{position:absolute;left:0;bottom:0;height:9px;border-left:1px solid currentColor;border-right:1px solid currentColor;transition:width .6s cubic-bezier(.2,.7,.1,1)}
+#iaq .res .dl2 i::before{content:"";position:absolute;left:0;right:0;bottom:4px;height:1px;background:currentColor}
+#iaq .aulas{display:grid;grid-template-columns:repeat(4, 1fr);gap:18px}
+#iaq .aula{display:flex;flex-direction:column;gap:14px;text-decoration:none;color:inherit;min-width:0}
+#iaq .aula .th{position:relative;aspect-ratio:16/9;max-width:100%;overflow:hidden;background:#1a1714}
+#iaq .aula .th img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.1,1)}
+#iaq .aula:hover .th img{transform:scale(1.04)}
+#iaq .aula .th::after{content:"";position:absolute;right:14px;bottom:14px;width:38px;height:38px;border-radius:50%;background:rgba(250,247,242,.94) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l9 5-9 5z' fill='%231F1D1A'/%3E%3C/svg%3E") 55% 50%/18px no-repeat}
+#iaq .aula .tech{color:var(--bronze)}
+#iaq .aula h3{font-size:23.2px;line-height:1.15}
+#iaq .aula p{font-size:14.4px;color:var(--muted)}
+#iaq .offer{display:grid;grid-template-columns:1.25fr 1fr;gap:0;border:1px solid var(--ink);background:var(--card)}
+#iaq .offer > *{min-width:0}
+#iaq .qa{padding:clamp(22px, 3.4vw, 40px)}
+#iaq .qa table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+#iaq .qa caption{text-align:left;padding-bottom:14px;color:var(--muted)}
+#iaq .qa th,#iaq .qa td{text-align:left;padding:14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+#iaq .qa thead th{font-family:var(--f-tech);font-size:10.56px;font-weight:400;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--ink)}
+#iaq .qa td:first-child{font-weight:500;padding-right:14px}
+#iaq .qa td small{display:block;font-size:13.6px;color:var(--muted);font-weight:300;margin-top:2px}
+#iaq .qa td:last-child,#iaq .qa th:last-child{text-align:right;font-family:var(--f-tech);font-size:14.08px;white-space:nowrap;padding-left:14px}
+#iaq .qa tfoot td{border-bottom:0;padding-top:18px;font-weight:500}
+#iaq .qa tfoot td:last-child s{color:var(--muted)}
+#iaq .carimbo{border-left:1px solid var(--ink);display:grid;grid-template-rows:auto 1fr auto auto}
+#iaq .carimbo > div{padding:18px clamp(20px, 3vw, 32px);border-bottom:1px solid var(--ink)}
+#iaq .carimbo > div:last-child{border-bottom:0}
+#iaq .carimbo .k{display:block;color:var(--muted);margin-bottom:6px}
+#iaq .carimbo .pz{display:flex;flex-direction:column;justify-content:center;gap:10px;padding-block:28px}
+#iaq .carimbo .pz b{font-family:var(--f-disp);font-size:clamp(64px, 8vw, 96px);font-weight:500;line-height:.9;font-variant-numeric:tabular-nums}
+#iaq .carimbo .pz b sup{font-size:.36em;vertical-align:.95em;margin-right:6px;font-weight:500}
+#iaq .carimbo .pz span{color:var(--muted);font-size:14.72px}
+#iaq .carimbo .btn{width:100%}
+#iaq .carimbo .g{display:grid;grid-template-columns:1fr 1fr}
+#iaq .carimbo .g > span{padding-right:10px}
+#iaq .carimbo .g b{font-weight:500;font-size:15.2px}
+#iaq .guar{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px, 3vw, 34px);align-items:center;margin-top:28px;padding:24px clamp(20px, 3vw, 32px);border:1px dashed var(--bronze)}
+#iaq .seal{width:84px;height:84px;border-radius:50%;border:1px solid var(--bronze);display:grid;place-items:center;text-align:center;color:var(--bronze);font-family:var(--f-tech);font-size:9.6px;letter-spacing:.1em;line-height:1.3;text-transform:uppercase}
+#iaq .seal > span{display:flex;flex-direction:column;align-items:center;gap:4px}
+#iaq .seal b{display:block;font-family:var(--f-disp);font-size:32px;font-weight:500;letter-spacing:0;line-height:1}
+#iaq .guar h3{font-size:27.2px;margin-bottom:6px}
+#iaq .guar p{color:var(--muted)}
+#iaq .author{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px, 5vw, 64px);align-items:start}
+#iaq .author > *{min-width:0}
+#iaq .author .mk{width:clamp(70px, 9vw, 110px);aspect-ratio:1;-webkit-mask:url(https://iaparaarquitetos.com.br/img/logo-marmer.png) center/contain no-repeat;mask:url(https://iaparaarquitetos.com.br/img/logo-marmer.png) center/contain no-repeat;background:var(--bronze)}
+#iaq .author blockquote{margin:0;display:flex;flex-direction:column;gap:22px}
+#iaq .author blockquote p{font-family:var(--f-disp);font-size:clamp(24px, 2.8vw, 35.2px);line-height:1.3;font-weight:400}
+#iaq .author cite{font-style:normal;display:flex;flex-direction:column;gap:2px}
+#iaq .author cite b{font-weight:500}
+#iaq .author cite span{color:var(--muted);font-size:14.4px}
+#iaq .faq{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(28px, 6vw, 80px)}
+#iaq .faq > *{min-width:0}
+#iaq .faq h2{font-size:clamp(35.2px, 4.6vw, 52.8px)}
+#iaq .faq .side{display:flex;flex-direction:column;gap:18px;align-self:start;position:sticky;top:40px}
+#iaq .faq .side p{color:var(--muted)}
+#iaq .grp + .grp{margin-top:44px}
+#iaq .grp > .tech{display:block;color:var(--muted);padding-bottom:10px}
+#iaq details{border-top:1px solid var(--line);padding-block:18px}
+#iaq details:last-child{border-bottom:1px solid var(--line)}
+#iaq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:var(--f-disp);font-size:22.08px;font-weight:500;line-height:1.25}
+#iaq summary::-webkit-details-marker{display:none}
+#iaq summary::after{content:"+";font-family:var(--f-body);font-weight:300;color:var(--bronze);font-size:22.4px;line-height:1}
+#iaq details[open] summary::after{content:"–"}
+#iaq details p{color:var(--muted);margin-top:10px;max-width:62ch}
+#iaq .tel{font-family:var(--f-tech);font-size:14.72px;user-select:all;color:var(--ink)}
+#iaq .end{background:var(--card);border-top:1px solid var(--line);overflow:hidden}
+#iaq .end::before{content:"";position:absolute;top:0;bottom:0;right:0;left:52%;background:url(https://iaparaarquitetos.com.br/img/ia-arq-casa.jpg) 50% 50%/cover no-repeat}
+#iaq .end .wrap{display:flex;flex-direction:column;align-items:flex-start;gap:22px}
+#iaq .end h2{font-size:clamp(38.4px, 5.2vw, 62.4px);max-width:15ch}
+#iaq .end p{color:var(--muted);max-width:46ch}
+#iaq .end .ps{font-size:15.2px;padding-top:16px;border-top:1px solid var(--line)}
+#iaq .end .act{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+#iaq .end .loc{position:absolute;z-index:1;right:max(16px, env(safe-area-inset-right, 0px));bottom:16px;color:#fff;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+@media (min-width:821px){#iaq .end .wrap > *{max-width:calc(52vw - max(16px, (100vw - 1160px) / 2) - 40px)}}
+#iaq footer{padding-block:34px;font-size:13.12px;color:var(--muted);border-top:1px solid var(--line)}
+#iaq footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px}
+#iaq footer .note{max-width:70ch}
+#iaq footer .cred a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+#iaq footer .cred a:hover{color:var(--bronze)}
+@media (max-width:980px){#iaq .facts{grid-template-columns:repeat(3, 1fr)}
+#iaq .fact:nth-child(4){border-left:0}
+#iaq .fact:nth-child(n+4){border-top:1px solid var(--line)}
+#iaq .row,#iaq .lhead{grid-template-columns:70px 1fr 1fr}
+#iaq .row .lev{grid-column:2 / -1}
+#iaq .lhead span:last-child{display:none}
+#iaq .aulas{grid-template-columns:repeat(2, 1fr)}
+#iaq .offer{grid-template-columns:1fr}
+#iaq .carimbo{border-left:0;border-top:1px solid var(--ink)}}
+@media (max-width:820px){#iaq .head,#iaq .memo,#iaq .pain,#iaq .calc,#iaq .faq,#iaq .proof{grid-template-columns:1fr}
+#iaq .faq .side{position:static}
+#iaq .end{display:flex;flex-direction:column;padding-bottom:0}
+#iaq .end::before{position:relative;order:2;display:block;inset:auto;height:auto;aspect-ratio:4/5;margin:40px calc(-1 * max(16px, env(safe-area-inset-right, 0px))) 0 calc(-1 * max(16px, env(safe-area-inset-left, 0px)));background-position:50% 55%}
+#iaq .end .loc{bottom:16px}}
+@media (max-width:620px){#iaq .facts{grid-template-columns:1fr 1fr}
+#iaq .fact:nth-child(n){border-left:0;border-top:1px solid var(--line)}
+#iaq .fact:nth-child(even){border-left:1px solid var(--line)}
+#iaq .fact:first-child,#iaq .fact:nth-child(2){border-top:0}
+#iaq .fact:last-child{grid-column:1 / -1;border-left:0}
+#iaq .row,#iaq .lhead{grid-template-columns:1fr}
+#iaq .lhead{display:none}
+#iaq .row{gap:8px}
+#iaq .row .lev{grid-column:auto;margin-top:6px}
+#iaq .row .lev .tech{display:block}
+#iaq .aulas{grid-template-columns:1fr}
+#iaq .ref span:last-child{display:none}
+#iaq .tabs{width:100%}
+#iaq .tabs button{flex:1 1 100%}
+#iaq .tabs button + button{border-left:0;border-top:1px solid var(--line)}
+#iaq .verdict{grid-template-columns:1fr;gap:18px}
+#iaq .author{grid-template-columns:1fr}
+#iaq .guar{grid-template-columns:1fr}
+#iaq .dip{grid-template-columns:1fr 1fr}
+#iaq .buy{left:max(16px, env(safe-area-inset-left, 0px));right:max(16px, env(safe-area-inset-right, 0px));justify-content:space-between}}
+@media (max-width:600px){#iaq .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;background-image:url(https://iaparaarquitetos.com.br/img/ia-arq-poster-m.jpg)}
+#iaq .vign{background:linear-gradient(rgba(10,8,6,.3), rgba(10,8,6,.3)), linear-gradient(180deg, rgba(10,8,6,.3), rgba(0,0,0,0) 26%, rgba(0,0,0,0) 46%, rgba(10,8,6,.62))}
+#iaq .ch{align-items:center;min-height:62svh;padding-block:3svh}
+#iaq .ch:first-child{min-height:100svh;align-items:flex-end;padding-top:0;padding-bottom:calc(8svh + 100px)}}
+@media (max-width:720px) and (max-height:700px){#iaq{--band:min(100vw, 44svh)}
+#iaq .card p{font-size:15.52px;line-height:1.5}
+#iaq .card h2{font-size:28.8px}
+#iaq .card{gap:12px}}
+#iaq .mov{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px, 5vw, 72px);align-items:end;margin-top:clamp(56px, 7vw, 96px);padding-top:clamp(40px, 5vw, 64px);border-top:1px solid var(--line)}
+#iaq .mov-t{display:flex;flex-direction:column;gap:14px;max-width:44ch}
+#iaq .mov-t .tech{color:var(--bronze)}
+#iaq .mov-t h3{font-size:clamp(30.4px, 3.2vw, 41.6px)}
+#iaq .mov-t h3 em{font-style:italic;color:var(--bronze)}
+#iaq .mov-t p{color:var(--muted)}
+#iaq .mov-v{display:grid;grid-template-columns:repeat(2, clamp(220px, 23vw, 290px));gap:14px}
+#iaq .mov-v figure{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+#iaq .mov-v video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:var(--ink)}
+#iaq .mov-v figcaption{color:var(--muted)}
+@media (max-width:860px){#iaq .mov{grid-template-columns:1fr}
+#iaq .mov-t{max-width:none}}
+@media (max-width:720px){#iaq .mov-v{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(72vw, 300px);overflow-x:auto;scroll-snap-type:x mandatory;
+  margin-right:calc(-1 * max(16px, env(safe-area-inset-right, 0px)));padding-right:max(16px, env(safe-area-inset-right, 0px));scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#iaq .mov-v::-webkit-scrollbar{display:none}
+#iaq .mov-v figure{scroll-snap-align:start}}
+@media (prefers-reduced-motion: reduce){#iaq, #iaq *{transition:none!important}
+#iaq .mlogo .lm::after,#iaq .grain{animation:none;opacity:0}}
+#iaq #vsl .vsl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,6vw,88px);align-items:center}
+#iaq #vsl .vsl-t{display:flex;flex-direction:column;gap:16px;max-width:46ch}
+#iaq #vsl .vsl-t h2{font-size:clamp(36.8px,5vw,59.2px)}
+#iaq #vsl .vsl-t h2 em{font-style:italic;color:var(--bronze)}
+#iaq #vsl .vsl-t p{color:var(--muted)}
+#iaq #vsl .vsl-t ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+#iaq #vsl .vsl-t li{display:flex;gap:12px;align-items:baseline}
+#iaq #vsl .vsl-t li .tech{color:var(--bronze);flex:0 0 7.2em}
+#iaq #vsl .vsl-v{width:clamp(270px,26vw,340px);display:flex;flex-direction:column;gap:12px}
+#iaq #vsl .vsl-f{position:relative;margin:0;aspect-ratio:9/16;background:var(--ink);overflow:hidden;border:1px solid var(--line)}
+#iaq #vsl .vsl-f video{display:block;width:100%;height:100%;object-fit:cover}
+#iaq #vsl .vsl-play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;padding:0 0 7%;border:0;background:transparent;cursor:pointer;color:#fff}
+#iaq #vsl .vsl-play .c{width:76px;height:76px;border-radius:50%;background:rgba(31,29,26,.82);display:flex;align-items:center;justify-content:center;transition:transform .25s}
+#iaq #vsl .vsl-play:hover .c{transform:scale(1.06)}
+#iaq #vsl .vsl-play .c::before{content:"";margin-left:6px;border-left:22px solid #FAF7F2;border-top:14px solid transparent;border-bottom:14px solid transparent}
+#iaq #vsl .vsl-play .l{font-family:var(--f-tech);font-size:11.52px;letter-spacing:.14em;text-transform:uppercase;background:rgba(31,29,26,.82);padding:6px 10px}
+#iaq #vsl .vsl-f.on .vsl-play{display:none}
+#iaq #vsl .vsl-v .btn{width:100%}
+#iaq #vsl .vsl-v .small{color:var(--muted);text-align:center}
+#iaq #vsl .vsl-ia{color:var(--muted);font-size:12.48px;line-height:1.45}
+@media (max-width:860px){#iaq #vsl .vsl{grid-template-columns:1fr}
+#iaq #vsl .vsl-t{max-width:none}
+#iaq #vsl .vsl-v{width:min(100%,380px);margin:0 auto}}
+#iaq .story{min-height:100vh;min-height:100svh;overflow:hidden}
+#iaq .story .chapters{padding-bottom:0}
+#iaq .story .hint{text-decoration:none}
+#iaq .story .hint::after{content:"";width:9px;height:9px;border-right:1px solid #EBD3A6;border-bottom:1px solid #EBD3A6;transform:rotate(45deg) translateY(-3px);margin-left:4px;animation:hintB 1.8s ease-in-out infinite}
+@keyframes hintB{0%,100%{translate:0 0}50%{translate:0 4px}}
+#iaq.rm .story .hint::after{animation:none}
+#iaq #pranchas .pl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+#iaq #pranchas .ch{min-height:0;padding:0;display:block}
+#iaq #pranchas .card{max-width:none;height:100%;padding:clamp(22px,2.4vw,32px);background:var(--card);border:1px solid var(--line);color:var(--ink);text-shadow:none;gap:14px;opacity:1;-webkit-mask-image:none;mask-image:none}
+#iaq #pranchas .card .pr{color:var(--muted)}
+#iaq #pranchas .card .pr::before{background:var(--bronze)}
+#iaq #pranchas .card h2{color:var(--ink);font-size:clamp(24.8px,2.3vw,32px)}
+#iaq #pranchas .card h2 em{color:var(--bronze)}
+#iaq #pranchas .card p{color:var(--muted);font-size:16px;line-height:1.6;max-width:none}
+#iaq #pranchas .card p strong{color:var(--ink)}
+#iaq #pranchas .cota{margin-top:auto;padding-top:6px}
+#iaq #pranchas .cota .k{color:var(--muted);border-right-color:var(--line)}
+#iaq #pranchas .dl{color:var(--ink)}
+#iaq #pranchas .dl.a{color:var(--muted)}
+#iaq #pranchas .dl.b,#iaq #pranchas .dl b,#iaq #pranchas .cota.one .dl b{color:var(--bronze)}
+#iaq #pranchas .card .c.cur::after{background:var(--bronze);box-shadow:none}
+#iaq .ialogo,#iaq .mlogo,#iaq .top,#iaq .snd{display:none!important}
+#iaq #inicio{padding-top:clamp(18px,2.4vw,28px);padding-bottom:clamp(48px,6vw,80px)}
+#iaq #inicio .hd{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:clamp(22px,3.4vw,40px)}
+#iaq #inicio .hd-ia img{display:block;width:clamp(78px,7vw,104px);height:auto}
+#iaq #inicio .hd-mb{color:var(--muted);text-decoration:none;font-size:11.52px;letter-spacing:.12em;text-transform:uppercase}
+#iaq #inicio .hd-mb b{color:var(--ink);font-weight:500}
+@media (max-width:600px){#iaq #inicio .hd-mb .ds{display:none}}
+#iaq #inicio .hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,80px);align-items:center}
+#iaq #inicio .hero-t{display:flex;flex-direction:column;gap:22px;max-width:640px}
+#iaq #inicio h1{font-size:clamp(40px,5.4vw,73.6px);line-height:1.02;max-width:14ch}
+#iaq #inicio h1 .eyebrow{display:block;margin-bottom:18px;font-size:11.84px;line-height:1.5;letter-spacing:.2em}
+#iaq #inicio h1 em{font-style:italic;color:var(--bronze)}
+#iaq #inicio .lead{font-size:clamp(16.8px,1.45vw,19.52px);line-height:1.6;color:var(--muted);max-width:46ch}
+#iaq #inicio .lead strong{color:var(--ink);font-weight:500}
+#iaq #inicio .ganho{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:544px}
+#iaq #inicio .ganho li{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:12px 14px;background:var(--card);border:1px solid var(--line)}
+#iaq #inicio .ganho .k{flex-basis:100%;font-size:10.56px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#iaq #inicio .ganho s{color:var(--muted);text-decoration-color:var(--bronze);font-size:15.2px}
+#iaq #inicio .ganho b{font-family:var(--f-disp);font-weight:500;font-size:24px;line-height:1.1;color:var(--bronze)}
+#iaq #inicio .assist{color:var(--muted);font-size:11.2px;letter-spacing:.14em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+#iaq #inicio .assist::before{content:"";width:28px;height:1px;background:var(--bronze)}
+#iaq #inicio .vsl-v{width:min(380px,calc((100svh - 230px) * .5625));min-width:270px;display:flex;flex-direction:column;gap:12px}
+#iaq #vsl .vsl-f{position:relative;margin:0;aspect-ratio:9/16;background:var(--ink);overflow:hidden;border:1px solid var(--line)}
+#iaq #vsl .vsl-f video{display:block;width:100%;height:100%;object-fit:cover}
+#iaq #vsl .vsl-play{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:flex-start;padding:14px;border:0;background:transparent;cursor:pointer;color:#fff}
+#iaq #vsl .vsl-play .c{width:72px;height:72px;border-radius:50%;background:rgba(31,29,26,.82);display:flex;align-items:center;justify-content:center;transition:transform .25s}
+#iaq #vsl .vsl-play:hover .c{transform:scale(1.06)}
+#iaq #vsl .vsl-play .c::before{content:"";margin-left:6px;border-left:22px solid #FAF7F2;border-top:14px solid transparent;border-bottom:14px solid transparent}
+#iaq #vsl .vsl-play .l{display:inline-flex;align-items:center;gap:8px;font-family:var(--f-tech);font-size:11.84px;letter-spacing:.12em;text-transform:uppercase;background:#1F1D1A;color:#FAF7F2;padding:9px 12px;animation:vslPulse 2.4s ease-in-out infinite}
+@keyframes vslPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+#iaq.rm #vsl .vsl-play .l{animation:none}
+#iaq #vsl .vsl-f.on .vsl-play{display:none}
+#iaq #vsl .btn{width:100%}
+#iaq #vsl .small{color:var(--muted);text-align:center}
+#iaq #vsl .vsl-ia{color:var(--muted);font-size:12.16px;line-height:1.45}
+@media (max-width:860px){#iaq #inicio .hero{grid-template-columns:1fr}
+#iaq #inicio .hero-t{max-width:none}
+#iaq #inicio .vsl-v{width:min(100%,400px);min-width:0;margin:0 auto;order:2}
+#iaq #inicio .ganho{order:3}
+#iaq #inicio .assist{display:none}}
+@media (max-width:860px){#iaq #inicio .hero-t{display:contents}
+#iaq #inicio h1{order:0}
+#iaq #inicio .lead{order:1}
+#iaq #inicio .ganho{order:3;max-width:none}}
+#iaq #pranchas .obra-w{margin:0 0 clamp(28px,4vw,48px)}
+#iaq #pranchas .obra{position:relative;margin:0;aspect-ratio:16/9;overflow:hidden;background:#16120f;border:1px solid var(--line)}
+#iaq #pranchas .obra .stage{position:absolute;inset:0;height:100%;background:#16120f}
+#iaq #pranchas .obra .stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;background:#16120f url(https://iaparaarquitetos.com.br/img/obra-poster.jpg) center/cover}
+#iaq #pranchas .obra-r{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding:14px 2px 0;color:var(--muted);font-size:11.2px;letter-spacing:.1em;text-transform:uppercase}
+#iaq #pranchas .obra-r .tb{display:grid;grid-template-columns:auto auto auto auto;gap:4px 12px;align-items:baseline}
+#iaq #pranchas .obra-r .tb b{color:var(--ink);font-weight:500}
+#iaq #pranchas .ob-steps{list-style:none;margin:0;padding:0;display:flex;gap:14px;flex-wrap:wrap}
+#iaq #pranchas .ob-steps .fill{display:none}
+#iaq #pranchas .ob-steps li{color:var(--muted);opacity:.55;transition:opacity .3s,color .3s}
+#iaq #pranchas .ob-steps li em{font-style:normal;margin-right:4px}
+#iaq #pranchas .ob-steps li.done{opacity:.85}
+#iaq #pranchas .ob-steps li.on{opacity:1;color:var(--bronze)}
+@media (max-width:600px){#iaq #pranchas .obra{aspect-ratio:9/16;width:min(100%,calc(76svh * .5625));margin:0 auto}
+#iaq #pranchas .obra .stage video{background-image:url(https://iaparaarquitetos.com.br/img/obra-poster-m.jpg)}
+#iaq #pranchas .ob-steps{display:none}
+#iaq #pranchas .obra-r{justify-content:center}}
+#iaq{
+  --osso:#F3F2EE; --card:#FBFBF9; --ink:#171716; --muted:#5F5D58; --soft:#EAE8E2;
+  --bronze:#B0482A; --line:#D7D4CC; --grid:rgba(23,23,22,.035); --gridB:rgba(23,23,22,.07);
+  --f-disp:"Jost", "Futura", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+  --f-body:"Jost", "Futura", "Century Gothic", "Helvetica Neue", Arial, sans-serif;
+  --f-tech:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --hair:rgba(23,23,22,.22);
+}
+#iaq{font-weight:400;font-size:17px;line-height:1.62}
+#iaq h1,#iaq h2,#iaq h3{font-family:var(--f-disp);font-weight:400;letter-spacing:-.02em;line-height:1.05}
+#iaq h1 em,#iaq h2 em,#iaq h3 em,#iaq .verdict em,#iaq .card h1 em,#iaq .card h2 em,#iaq .head h2 em,#iaq .memo h2 em,#iaq #pranchas .card h2 em,#iaq #vsl .vsl-t h2 em,#iaq .mov-t h3 em{font-style:normal;color:var(--muted);font-weight:400}
+#iaq strong,#iaq b{font-weight:500}
+#iaq .blue{background-color:var(--osso);background-image:linear-gradient(var(--gridB) 1px,transparent 1px),linear-gradient(90deg,var(--gridB) 1px,transparent 1px),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:80px 80px,80px 80px,16px 16px,16px 16px}
+#iaq .soft{background:var(--soft)}
+#iaq .band{position:relative;border-top:1px solid var(--line)}
+#iaq #inicio.band{border-top:0}
+#iaq .band > .wrap::before,#iaq .band > .wrap::after{content:"";position:absolute;top:calc(-1 * clamp(34px,6vw,72px));width:14px;height:14px;pointer-events:none;border-color:var(--hair);border-style:solid;border-width:0}
+#iaq .band > .wrap::before{left:-1px;border-left-width:1px;border-top-width:1px}
+#iaq .band > .wrap::after{right:-1px;border-right-width:1px;border-top-width:1px}
+#iaq #inicio > .wrap::before,#iaq #inicio > .wrap::after,#iaq #fim > .wrap::before,#iaq #fim > .wrap::after{display:none}
+#iaq .eyebrow{font-family:var(--f-tech);font-size:11.2px;font-weight:500;letter-spacing:.14em;color:var(--ink)}
+#iaq .dtl{display:inline-flex;align-items:center;gap:12px;max-width:100%}
+#iaq .dtl b{flex:0 0 auto;display:inline-grid;place-items:center;width:34px;height:34px;border:1px solid var(--ink);border-radius:50%;font-weight:500;font-size:10.88px;letter-spacing:.04em;color:var(--ink)}
+#iaq .dtl span{padding-bottom:4px;border-bottom:1.5px solid var(--ink);line-height:1.2}
+#iaq .dtl i{font-style:normal;color:var(--bronze);font-size:10.24px;letter-spacing:.1em;white-space:nowrap}
+#iaq .card h1 .eyebrow.dtl,#iaq #inicio h1 .dtl{display:flex;margin-bottom:26px}
+#iaq #autor .dtl{margin-bottom:6px}
+#iaq .ref.tech b{color:var(--ink)}
+#iaq .btn{border-radius:0;font-family:var(--f-tech);font-weight:500;font-size:11.84px;letter-spacing:.12em}
+#iaq .btn::after{content:"→";font-family:var(--f-body);letter-spacing:0;font-size:16px;line-height:1;transition:transform .25s}
+#iaq .btn:hover::after{transform:translateX(4px)}
+#iaq .btn.bz{background:var(--bronze);border-color:var(--bronze)}
+#iaq .btn.bz:hover{color:var(--bronze)}
+#iaq #inicio{overflow:hidden}
+#iaq .eixos{position:absolute;inset:0 0 auto 0;height:100%;pointer-events:none;display:grid;grid-template-columns:repeat(5,1fr);max-width:1160px;margin:0 auto;left:0;right:0}
+#iaq .eixos span{position:relative;font-family:var(--f-tech);font-size:9.92px;color:var(--muted);opacity:.85}
+#iaq .eixos span::before{content:"";position:absolute;left:0;top:30px;bottom:0;width:1px;background:repeating-linear-gradient(180deg,var(--hair) 0 14px,transparent 14px 18px,var(--hair) 18px 20px,transparent 20px 24px);opacity:.55}
+#iaq .eixos span{display:block;padding-top:8px;text-indent:-4px;line-height:1}
+#iaq .eixos span:first-child::before{display:none}
+#iaq .eixos{display:none}
+@media (min-width:1100px){#iaq .eixos{display:grid}}
+#iaq #inicio .wrap{position:relative;z-index:1}
+#iaq #inicio .hero h1 em{font-style:normal;color:var(--muted);font-weight:400}
+#iaq #inicio h1{font-size:clamp(43.2px,5.4vw,76.8px);letter-spacing:-.025em}
+#iaq #inicio .lead{font-size:16.96px;max-width:46ch}
+#iaq #inicio .lead strong{font-weight:600}
+#iaq #inicio .ganho{gap:0;border:1px solid var(--ink);background:var(--card)}
+#iaq #inicio .ganho li{border:0 !important;border-radius:0 !important;background:transparent !important;box-shadow:none !important;padding:14px 16px !important;position:relative}
+#iaq #inicio .ganho li:nth-child(odd){border-right:1px solid var(--hair) !important}
+#iaq #inicio .ganho li:nth-child(-n+2){border-bottom:1px solid var(--hair) !important}
+#iaq #inicio .ganho .k{color:var(--muted)}
+#iaq #inicio .ganho s{font-family:var(--f-tech);font-size:12.8px;color:var(--muted)}
+#iaq #inicio .ganho b{font-family:var(--f-disp);font-weight:400;font-size:21.6px;letter-spacing:-.02em;color:var(--ink)}
+#iaq #inicio .ganho b::before{content:"";display:inline-block;width:22px;height:7px;margin:0 8px 2px 0;border-left:1px solid var(--bronze);border-right:1px solid var(--bronze);background:linear-gradient(var(--bronze),var(--bronze)) 0 50%/100% 1px no-repeat}
+#iaq #inicio .assist{color:var(--muted)}
+#iaq #inicio .assist::before{background:var(--bronze)}
+#iaq #inicio .vsl-v{position:relative}
+#iaq #inicio .vsl-f{border:1px solid var(--ink)}
+@media (min-width:861px){#iaq #inicio .vsl-v::before{content:"";position:absolute;left:-20px;top:0;width:9px;height:0;padding-bottom:177.78%;border-top:1px solid var(--muted);border-bottom:1px solid var(--muted);background:linear-gradient(var(--muted),var(--muted)) 50% 0/1px 100% no-repeat}
+#iaq #inicio .vsl-v::after{content:"9 : 16";position:absolute;left:-30px;top:0;height:0;padding-bottom:177.78%;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--f-tech);font-size:9.6px;letter-spacing:.16em;color:var(--muted);display:flex;align-items:center;justify-content:center;width:auto}}
+#iaq #vsl .vsl-play .l{border-radius:0}
+#iaq #inicio .btn{white-space:nowrap;letter-spacing:.08em;padding-left:18px;padding-right:18px}
+#iaq .selo{margin-top:clamp(36px,5vw,56px);display:grid;grid-template-columns:1.3fr 2fr 1.2fr .8fr .8fr .5fr;border:1px solid var(--ink);background:var(--card);color:var(--ink)}
+#iaq .selo > div{display:flex;flex-direction:column;gap:4px;padding:10px 14px;border-right:1px solid var(--hair);min-width:0}
+#iaq .selo > div:last-child{border-right:0}
+#iaq .selo span{color:var(--muted);font-size:9.28px;letter-spacing:.14em}
+#iaq .selo b{font-weight:500;font-size:11.52px;letter-spacing:.06em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:860px){#iaq .selo{grid-template-columns:1fr 1fr;gap:1px;background:var(--hair)}
+#iaq .selo > div{border-right:0;background:var(--card)}
+#iaq .selo > div:nth-child(2),#iaq .selo > div:nth-child(6){display:none}}
+#iaq .pain ul{border-top:1px solid var(--ink)}
+#iaq .pain li .tech{color:var(--bronze)}
+#iaq .verdict::before{background:var(--ink);height:1px}
+#iaq .verdict p{font-weight:400;letter-spacing:-.02em}
+#iaq #pranchas .card,#iaq .offer,#iaq .qa,#iaq .calc .out,#iaq .calc > div:last-child{border-radius:0 !important;box-shadow:none !important}
+#iaq #pranchas .card{border:1px solid var(--hair);background:var(--card)}
+#iaq #pranchas .card h2{letter-spacing:-.025em}
+#iaq .offer{border-color:var(--ink)}
+#iaq .aula .th{border:1px solid var(--hair)}
+#iaq .aula .th::after{border-radius:0}
+#iaq .aula h3{font-size:19.2px;letter-spacing:-.015em}
+#iaq #autor blockquote p{font-family:var(--f-disp);font-weight:300;letter-spacing:-.02em;line-height:1.3}
+#iaq .faq summary,#iaq .faq h3{font-family:var(--f-disp);letter-spacing:-.015em}
+#iaq .end h2{letter-spacing:-.025em}
+#iaq .casos{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--ink);background:var(--card);margin-top:clamp(28px,4vw,44px)}
+#iaq .caso{display:flex;flex-direction:column;padding:22px 22px 0;border-right:1px solid var(--hair);min-width:0}
+#iaq .caso:last-child{border-right:0}
+#iaq .caso header{display:flex;justify-content:space-between;gap:12px;font-size:9.92px;letter-spacing:.14em;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--hair)}
+#iaq .caso header span:last-child{color:var(--bronze)}
+#iaq .caso h3{font-size:21.6px;margin:18px 0 10px;letter-spacing:-.015em}
+#iaq .caso .sit{color:var(--muted);font-size:15.36px;margin:0 0 14px}
+#iaq .caso ol{margin:0 0 18px;padding:0;list-style:none;counter-reset:p}
+#iaq .caso li{counter-increment:p;position:relative;padding:9px 0 9px 34px;border-top:1px dashed var(--hair);font-size:15.2px;line-height:1.5}
+#iaq .caso li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:10px;font-family:var(--f-tech);font-size:10.56px;color:var(--bronze);letter-spacing:.08em}
+#iaq .caso footer{margin-top:auto;display:flex;flex-direction:column;gap:4px;padding:12px 0 16px;border-top:1px solid var(--ink)}
+#iaq .caso footer span{font-size:9.28px;letter-spacing:.14em;color:var(--muted)}
+#iaq .caso footer b{font-weight:500;font-size:11.84px;letter-spacing:.06em}
+#iaq .casos-nota{margin-top:14px;font-size:9.6px;letter-spacing:.12em;color:var(--muted)}
+@media (max-width:860px){#iaq .casos{grid-template-columns:1fr}
+#iaq .caso{border-right:0;border-bottom:1px solid var(--hair)}
+#iaq .caso:last-child{border-bottom:0}}
+#iaq .oferta{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:4px 10px;font-size:12.48px;letter-spacing:.06em}
+#iaq .oferta b{font-weight:500;color:var(--bronze);text-transform:uppercase;letter-spacing:.14em}
+#iaq .oferta s,#iaq .carimbo .pz s,#iaq .act .small s{opacity:.7}
+#iaq .carimbo .pz .de{font-size:16px;color:var(--muted)}
+#iaq .carimbo .pz b small{font-size:.42em;font-weight:500;margin-left:2px}
+#iaq .dtl b[data-n]::before,#iaq .dtl i[data-n]::before{content:attr(data-n)}
+#iaq #rotina .ugcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,24px)}
+#iaq .ugc{margin:0;display:flex;flex-direction:column;gap:12px;min-width:0}
+#iaq .ugc .fr{position:relative;aspect-ratio:9/16;border:1px solid var(--line);background:var(--card);overflow:hidden}
+#iaq .ugc video{width:100%;height:100%;object-fit:cover;display:block;background:var(--soft)}
+#iaq .ugc .pl{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;justify-content:center;padding:0 0 16px;margin:0;border:0;border-radius:0;background:linear-gradient(180deg,rgba(20,18,16,0) 62%,rgba(20,18,16,.42));cursor:pointer}
+#iaq .ugc .pl span{display:inline-flex;align-items:center;gap:8px;background:rgba(250,247,242,.95);color:#1F1D1A;font:500 10.88px/1 var(--f-tech);letter-spacing:.12em;text-transform:uppercase;padding:11px 14px}
+#iaq .ugc .pl:focus-visible span{outline:2px solid var(--bronze);outline-offset:3px}
+#iaq .ugc.on .pl{display:none}
+#iaq .ugc figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-family:var(--f-tech);font-size:10.56px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+#iaq .ugc figcaption b{font-family:var(--f-body);font-size:13.76px;letter-spacing:0;text-transform:none;font-weight:600;color:var(--ink)}
+#iaq .ugc figcaption span{white-space:nowrap}
+#iaq .rot-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:clamp(28px,4vw,44px)}
+#iaq .rot-ia{margin-top:14px;font-size:13.44px;color:var(--muted);max-width:66ch}
+@media (max-width:1000px){#iaq #rotina .ugcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){#iaq #rotina .ugcs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-right:-16px;padding-right:16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#iaq #rotina .ugcs::-webkit-scrollbar{display:none}
+#iaq .ugc{flex:0 0 74%;scroll-snap-align:start}
+#iaq .rot-cta{flex-direction:column;align-items:stretch;text-align:center}
+#iaq .rot-cta .btn{justify-content:center}}
+#iaq .top,#iaq .ialogo,#iaq .mlogo{display:none!important}#MainContent .text-block[class*="__heading"]:has(h1),.main-page-title{display:none!important}#MainContent .section-content-wrapper:has(#iaq){padding-top:0!important;padding-bottom:0!important;max-width:none!important}.mb-wa{display:none!important}#iaq{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);width:100vw;max-width:100vw;position:relative;text-align:left}#iaq img{height:auto}#iaq .stage{top:var(--iaq-hh,0px);height:calc(100vh - var(--iaq-hh,0px));height:calc(100svh - var(--iaq-hh,0px))}#iaq .chapters{margin-top:calc(-100vh + var(--iaq-hh,0px));margin-top:calc(-100svh + var(--iaq-hh,0px))}#iaq .ch:first-child{min-height:calc(100svh - var(--iaq-hh,0px))}#iaq .story{min-height:calc(100svh - var(--iaq-hh,0px))}#iaq .faq .side{top:calc(40px + var(--iaq-hh,0px))}</style><div id="iaq" class="no-js"><a class="ialogo" id="ialogo" href="#inicio" aria-label="IA para Arquitectos, inicio de la página"><img src="https://iaparaarquitetos.com.br/img/logo-ia-claro.png" width="171" height="126" alt="IA para Arquitectos"></a>
+<a class="mlogo" id="mlogo" href="https://www.marmerbutik.com" target="_blank" rel="noopener" aria-label="Marmer Butik"><span class="lm"></span></a>
+<button class="snd gone" id="snd" type="button" aria-pressed="false" hidden></button>
+<a class="buy gone cta" id="buy" href="#" data-loc="flutuante">Quiero mi acceso <b>US$ 17</b></a>
+<audio id="au" src="https://iaparaarquitetos.com.br/media/ia-arq-som.mp3" preload="none" loop></audio>
+
+<header class="top gut">
+  <a class="ghost cta" href="#" data-loc="topo">Quiero la guía · US$ 17</a>
+</header>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<main id="conteudo">
+<section class="band gut" id="inicio" aria-labelledby="h1">
+  <div class="eixos" aria-hidden="true"><span>A</span><span>B</span><span>C</span><span>D</span><span>E</span></div>
+  <div class="wrap">
+    <div class="hd">
+      <a class="hd-ia" href="#inicio" aria-label="IA para Arquitectos, inicio de la página"><picture><source srcset="img/logo-ia-claro.png" media="(prefers-color-scheme: dark)"><img src="https://iaparaarquitetos.com.br/img/logo-ia.png" width="120" height="93" alt="IA para Arquitectos"></picture></a>
+      <a class="hd-mb tech" href="https://www.marmerbutik.com/?utm_source=iaparaarquitetos&amp;utm_medium=logo&amp;utm_campaign=ia-arquitetos" target="_blank" rel="noopener">una guía <b>Marmer Butik</b><span class="ds"> · desde 2013</span></a>
+    </div>
+    <div class="hero">
+      <div class="hero-t">
+        <h1 id="h1"><span class="eyebrow dtl"><b aria-hidden="true" data-n="01"></b><span>IA para arquitectos · Edición Noviembre 2026</span><i aria-hidden="true" data-n="A-01"></i></span> El manual de IA que le faltaba <em>a tu estudio.</em></h1>
+        <p class="lead">Ayudamos a arquitectos y diseñadores de interiores a <strong>entregar proyectos más rápido.</strong> Son 7 workflows listos para que dejes de perder noches con el render, respondas al cliente antes que la competencia y recuperes cerca de 40 horas al mes.*</p>
+        <ul class="ganho">
+          <li><span class="k tech">Render</span><s>4 h</s><b>15 min</b></li>
+          <li><span class="k tech">Briefing</span><s>1 semana</s><b>1 h</b></li>
+          <li><span class="k tech">Propuesta</span><s>5 días</s><b>24 h</b></li>
+          <li><span class="k tech">Instagram</span><s>parado</s><b>2 h por semana</b></li>
+        </ul>
+        <p class="assist tech">Mira en el video un modelo 3D convertirse en render en 17 segundos</p>
+      </div>
+      <div class="vsl-v" id="vsl">
+        <figure class="vsl-f" id="vslF">
+          <video id="vslV" muted playsinline webkit-playsinline preload="metadata" controlslist="nodownload" poster="https://iaparaarquitetos.com.br/img/vsl-es-capa.jpg" width="720" height="1280" aria-label="Video de unos 50 segundos: una presentadora generada con IA habla de las horas perdidas en SketchUp y AutoCAD, muestra en Gemini un modelo 3D convirtiéndose en render de presentación en 17,6 segundos y explica la guía IA para Arquitectos"><source src="https://iaparaarquitetos.com.br/media/vsl-es.mp4" type="video/mp4"></video>
+          <button class="vsl-play" id="vslP" type="button" aria-label="Ver el video desde el inicio, con sonido"><span class="l"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Toca para escuchar</span></button>
+        </figure>
+        <span class="oferta tech"><b>Guía completa</b><span>pago único · US$ 17</span></span>
+        <a class="btn cta" href="#" data-loc="vsl">Quiero la guía por US$ 17</a>
+        <span class="small">acceso inmediato · garantía de 7 días</span>
+        <p class="vsl-ia">Presentadora generada con IA, con las mismas herramientas que enseña la guía. No es clienta y no relata resultados personales.</p>
+      </div>
+    </div>
+    <div class="selo tech" aria-hidden="true">
+      <div><span>Proyecto</span><b>IA para Arquitectos</b></div>
+      <div><span>Contenido</span><b>7 workflows · 60 prompts · 4 clases</b></div>
+      <div><span>Autoría</span><b>Marmer Butik</b></div>
+      <div><span>Hoja</span><b>01 / 12</b></div>
+      <div><span>Fecha</span><b>Dic 2026</b></div>
+      <div><span>Rev.</span><b>24</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- problema -->
+<section class="band soft gut" id="problema">
+  <div class="wrap">
+    <div class="pain">
+      <div class="head" style="margin:0;display:flex;flex-direction:column;align-items:flex-start;gap:16px"><span class="eyebrow dtl"><b aria-hidden="true">02</b><span>El problema</span><i aria-hidden="true">A-02</i></span><h2>Si proyectas, ya viviste esto.</h2><p style="color:var(--muted);max-width:44ch;margin:0">El problema no es falta de talento. Es gastar tu tiempo en tareas que un proceso bien hecho resuelve en minutos.</p></div>
+      <ul>
+        <li><span class="tech">US$ 300</span><span>Perder la noche renderizando, o pagarle US$ 300 al renderista por una sola imagen.</span></li>
+        <li><span class="tech">5 d</span><span>Tardar 5 días en enviar la propuesta y descubrir que la competencia cerró en 1.</span></li>
+        <li><span class="tech">Post</span><span>Ver el post de un colega hecho con IA y pensar "debería aprender esto".</span></li>
+        <li><span class="tech">Chat</span><span>Abrir ChatGPT, ver un resultado genérico y rendirte.</span></li>
+        <li><span class="tech">2026</span><span>Sentir que la profesión está cambiando y tú te estás quedando atrás.</span></li>
+      </ul>
+    </div>
+    <div class="verdict"><p>La IA no reemplaza al arquitecto. <em>Reemplaza las madrugadas.</em></p></div>
+  </div>
+</section>
+
+<!-- conta -->
+<section class="band blue gut" id="conta">
+  <div class="wrap">
+    <div class="head">
+      <div class="t"><span class="eyebrow dtl"><b aria-hidden="true">03</b><span>Lo que ahorras</span><i aria-hidden="true">A-03</i></span><h2>Cuánto tiempo vuelve <em>a tu estudio.</em></h2></div>
+      <p>Los workflows devuelven cerca de 20 horas por proyecto en render, propuesta, moodboard, marketing y documentos.*</p>
+    </div>
+    <div class="calc">
+      <div class="ctrl">
+        <div class="fld"><label for="qp"><span>Proyectos por mes</span><output id="oqp" for="qp">2</output></label><input type="range" id="qp" min="1" max="10" step="1" value="2"><div class="ticks tech"><span>1</span><span>10</span></div></div>
+        <div class="fld"><label for="qh"><span>Valor de tu hora</span><output id="oqh" for="qh">US$ 50</output></label><input type="range" id="qh" min="20" max="200" step="5" value="50"><div class="ticks tech"><span>US$ 20</span><span>US$ 200</span></div></div>
+        <p class="small">La guía cuesta US$ 17, menos que una hora de render tercerizado.</p>
+      </div>
+      <div class="res" aria-live="polite">
+        <div class="big"><b id="rh">40 h</b><span>de vuelta en tu mes</span></div>
+        <div class="dl2"><i id="rbar" style="width:20%"></i></div>
+        <div class="two">
+          <div><b id="rm">US$ 2,000</b><span>en horas por mes</span></div>
+          <div><b id="ry">US$ 24,000</b><span>en horas por año</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- memorial -->
+<section class="band gut" id="memorial">
+  <div class="wrap">
+    <div class="ref tech"><span><b>La solución</b> · Qué es</span><span>Acceso inmediato · Garantía de 7 días · Tarjeta</span></div>
+    <div class="memo">
+      <h2>Siete workflows para <em>entregar más rápido.</em></h2>
+      <div class="r">
+        <p><strong>IA para Arquitectos es un kit de Marmer Butik para arquitectos y diseñadores de interiores:</strong> e-book de 36 páginas con 7 workflows, 4 videoclases, 60 prompts, 7 plantillas en PDF y Word y una planilla de ROI. Todo por US$ 17.</p>
+        <p>Render a partir de tu modelo, la pieza que especificas en un ambiente de revista, briefing en 1 hora, propuesta en 24 horas e Instagram en 2 horas por semana.</p>
+        <div class="act"><a class="btn cta" href="#" data-loc="memorial">Quiero mi acceso</a><span class="small">US$ 17 · pago único</span></div>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>36</b><span>páginas de e-book</span></div>
+      <div class="fact"><b>7</b><span>workflows con entrada y salida</span></div>
+      <div class="fact"><b>4</b><span>videoclases en pantalla</span></div>
+      <div class="fact"><b>60</b><span>prompts listos</span></div>
+      <div class="fact"><b>7</b><span>plantillas en PDF y Word</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- metodo -->
+<section class="band soft gut" id="metodo">
+  <div class="wrap">
+    <div class="head">
+      <div class="t"><span class="eyebrow dtl"><b aria-hidden="true">04</b><span>El método</span><i aria-hidden="true">A-04</i></span><h2>Siete workflows, <em>del briefing a la obra.</em></h2></div>
+      <p>Siete workflows, cada uno con lo que necesitas tener a mano, los pasos, el prompt y lo que sale al final.</p>
+    </div>
+    <div class="lhead tech"><span>Nº</span><span>Workflow</span><span>Para qué sirve</span><span>Te llevas</span></div>
+    <div class="list">
+      <div class="row"><span class="n">W01</span><h3>Del modelo 3D al render</h3><p>Render de presentación que respeta tu geometría.</p><p class="lev"><span class="tech">Te llevas</span>Prompt modelo y checklist de revisión.</p></div>
+      <div class="row"><span class="n">W02</span><h3>De la foto de la pieza al ambiente</h3><p>La pieza que especificas en una escena de revista, en tres variaciones.</p><p class="lev"><span class="tech">Te llevas</span>El método en 7 pasos y 10 prompts de edición.</p></div>
+      <div class="row"><span class="n">W03</span><h3>De la foto del inmueble al antes y después</h3><p>La imagen que cierra la primera reunión.</p><p class="lev"><span class="tech">Te llevas</span>Prompt de redecoración que mantiene la arquitectura.</p></div>
+      <div class="row"><span class="n">W04</span><h3>Briefing y moodboard</h3><p>Programa de necesidades y tres direcciones de concepto en una hora.</p><p class="lev"><span class="tech">Te llevas</span>Guion de briefing y ejemplo completo.</p></div>
+      <div class="row"><span class="n">W05</span><h3>Propuesta en 24 horas</h3><p>Quien responde primero, cierra primero.</p><p class="lev"><span class="tech">Te llevas</span>Archivo maestro, modelo de propuesta y follow-ups.</p></div>
+      <div class="row"><span class="n">W06</span><h3>Marketing en 2 h por semana</h3><p>La imagen que aprueba el proyecto alimenta el Instagram del estudio.</p><p class="lev"><span class="tech">Te llevas</span>Rutina, 12 pautas y prompts de pie de foto.</p></div>
+      <div class="row"><span class="n">W07</span><h3>Documentos y obra</h3><p>Actas, memorias, cronogramas y manual del propietario.</p><p class="lev"><span class="tech">Te llevas</span>Prompts listos para cada documento.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- pranchas -->
+<section class="band blue gut" id="pranchas" aria-labelledby="pr-h">
+  <div class="wrap">
+    <div class="head">
+      <div class="t"><span class="eyebrow dtl"><b aria-hidden="true">05</b><span>Del terreno a la entrega</span><i aria-hidden="true">A-05</i></span><h2 id="pr-h">Mira el proyecto avanzar, <em>lámina por lámina.</em></h2></div>
+      <p>La misma obra, del terreno a la casa lista. En cada etapa, lo que la guía te quita de encima y cuánto tiempo vuelve a ti.</p>
+    </div>
+    <div class="obra-w">
+      <figure class="obra" id="story" aria-label="Video: del terreno vacío a la casa lista, la obra que acompaña los 7 workflows">
+<div class="stage" aria-hidden="true">
+    <video id="vd" muted playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback x-webkit-airplay="deny"></video>
+    
+    <div class="sheet"><i></i><i></i><i></i><i></i></div>
+  </div>
+      </figure>
+      <div class="obra-r tech" aria-hidden="true">
+        <div class="tb"><span>Lámina</span><b id="tbN">00 / 07</b><span>Etapa</span><b id="tbE">Terreno</b></div>
+        <ol class="ob-steps" id="steps"><span class="fill" id="fill"></span>
+          <li><em>01</em> Briefing</li><li><em>02</em> Modelo</li><li><em>03</em> Método</li><li><em>04</em> Obra</li><li><em>05</em> Render</li><li><em>06</em> Piezas</li><li><em>07</em> Entrega</li>
+        </ol>
+      </div>
+    </div>
+    <div class="pl">
+    <article class="ch"><div class="card">
+      <span class="pr tech">Lámina 01 / 07 · Workflows 03 y 04</span>
+      <h2 class="ty">Todo empieza con lo que ya tienes.</h2>
+      <p class="ty">La foto del inmueble, un croquis y las notas de la primera reunión. Con el método, eso se convierte en <strong>programa de necesidades y tres direcciones de concepto en una hora.</strong></p>
+      <div class="cota"><span class="k">Briefing</span><span class="dl a"><b>1 semana</b></span><span class="dl b"><b>1 h</b></span></div>
+    </div></article>
+    <article class="ch"><div class="card">
+      <span class="pr tech">Lámina 02 / 07 · Workflow 01</span>
+      <h2 class="ty">Tu modelo, tal como está.</h2>
+      <p class="ty">Sin texturas, sin render farm. La IA lee tu geometría y <strong>respeta lo que modelaste.</strong></p>
+      <div class="cota one"><span class="k">Modelo</span><span class="dl"><b>Sin textura</b></span></div>
+    </div></article>
+    <article class="ch"><div class="card">
+      <span class="pr tech">Lámina 03 / 07 · El método</span>
+      <h2 class="ty">No es un curso de tecnología. <em>Es un manual de procesos.</em></h2>
+      <p class="ty">Siete workflows, cada uno con lo que necesitas tener a mano, los pasos, el prompt y lo que sale al final.</p>
+      <div class="cota one"><span class="k">Kit</span><span class="dl"><b>7 workflows · 60 prompts</b></span></div>
+    </div></article>
+    <article class="ch"><div class="card">
+      <span class="pr tech">Lámina 04 / 07 · Para el estudio pequeño</span>
+      <h2 class="ty">La IA ejecuta. <em>Tú diriges.</em></h2>
+      <p class="ty">Render a partir de tu modelo, la pieza que especificas en un ambiente de revista, briefing en 1 hora, propuesta en 24 horas e Instagram en 2 horas por semana. <strong>Sin volverte rehén de la tecnología y sin perder tu autoría.</strong></p>
+      <div class="cota"><span class="k">Plan</span><span class="dl a"><b>Semanas</b></span><span class="dl b"><b>7 días</b></span></div>
+    </div></article>
+    <article class="ch"><div class="card">
+      <span class="pr tech">Lámina 05 / 07 · Workflow 01</span>
+      <h2 class="ty">Render de presentación en 15 minutos.</h2>
+      <p class="ty">Concreto, madera, lino y la luz de las 17 h. <strong>Calidad editorial sin perder noches</strong> ni pagar por imagen.</p>
+      <div class="cota"><span class="k">Render</span><span class="dl a"><b>4 h</b></span><span class="dl b"><b>15 min</b></span></div>
+    </div></article>
+    <article class="ch"><div class="card">
+      <span class="pr tech">Lámina 06 / 07 · Workflow 02</span>
+      <h2 class="ty">La pieza que especificaste. <em>Tres propuestas.</em></h2>
+      <p class="ty">Una foto simple del sillón, la lámpara o el revestimiento se convierte en escena de revista. Muestra tres caminos con la misma pieza y <strong>decide en la primera reunión, no en la quinta revisión.</strong></p>
+      <div class="cota one"><span class="k">Variaciones</span><span class="dl"><b>3 en 20 min</b></span></div>
+    </div></article>
+    <article class="ch"><div class="card">
+      <span class="pr tech">Lámina 07 / 07 · Workflows 05 y 06</span>
+      <h2 class="ty">Propuesta en 24 horas. <em>Post el mismo día.</em></h2>
+      <p class="ty">Quien responde primero, cierra primero. La misma imagen que aprueba el proyecto alimenta el Instagram del estudio, <strong>sin que te vuelvas community manager.</strong></p>
+      <div class="cota"><span class="k">Propuesta</span><span class="dl a"><b>5 días</b></span><span class="dl b"><b>24 h</b></span></div>
+    </div></article>
+    </div>
+  </div>
+</section>
+
+<!-- prova -->
+<section class="band gut" id="prova">
+  <div class="wrap">
+    <div class="head">
+      <div class="t"><span class="eyebrow dtl"><b aria-hidden="true">06</b><span>La prueba</span><i aria-hidden="true">A-06</i></span><h2>Arrastra. Esa es la diferencia de un <em>prompt bien hecho.</em></h2></div>
+      <p>Tres workflows de la guía, con la entrada que ya tienes y la imagen que sale al final. Mismo archivo, misma geometría.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Ejemplos por workflow">
+      <button role="tab" id="t1" aria-controls="p1" aria-selected="true"><span>W01</span>Modelo a render</button>
+      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span>W02</span>Pieza en ambiente</button>
+      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span>W03</span>Inmueble antes y después</button>
+    </div>
+    <div class="proofs">
+      <div class="proof" id="p1" role="tabpanel" aria-labelledby="t1">
+        <div class="wipe" style="--x:50%"><img src="https://iaparaarquitetos.com.br/img/w1-antes.jpg" alt="Modelo 3D sin textura" width="1024" height="572" loading="lazy"><img class="after" src="https://iaparaarquitetos.com.br/img/w1-depois.jpg" alt="Render de presentación generado con IA a partir del modelo" width="1024" height="572" loading="lazy"><span class="hd"></span><span class="tg l tech">Modelo</span><span class="tg r tech">Render</span><input type="range" min="0" max="100" value="50" aria-label="Comparar modelo y render" id="r1"></div>
+        <div class="txt"><span class="tech">Render · 4 h → 15 min</span><h3>Del modelo 3D al render</h3><p>Render de presentación que respeta tu geometría. Te llevas el prompt modelo y el checklist de revisión.</p></div>
+      </div>
+      <div class="proof" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+        <div class="dip"><figure><img src="https://iaparaarquitetos.com.br/img/w2-antes.jpg" alt="Foto simple del sillón especificado" width="1600" height="1600" loading="lazy"><figcaption class="tech">Entrada · foto de la pieza</figcaption></figure><figure><img src="https://iaparaarquitetos.com.br/img/w2-depois-1.jpg" alt="El mismo sillón en un ambiente editorial generado con IA" width="825" height="1024" loading="lazy"><figcaption class="tech">Salida · escena de revista</figcaption></figure></div>
+        <div class="txt"><span class="tech">Variaciones · 3 en 20 min</span><h3>De la foto de la pieza al ambiente</h3><p>Una foto simple del sillón se convierte en escena de revista. Te llevas el método en 7 pasos y 10 prompts de edición.</p></div>
+      </div>
+      <div class="proof" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+        <div class="wipe r43" style="--x:50%"><img src="https://iaparaarquitetos.com.br/img/w3-antes.jpg" alt="Foto del inmueble antes" width="1024" height="765" loading="lazy"><img class="after" src="https://iaparaarquitetos.com.br/img/w3-depois.jpg" alt="El mismo inmueble redecorado con IA, manteniendo la arquitectura" width="1024" height="765" loading="lazy"><span class="hd"></span><span class="tg l tech">Antes</span><span class="tg r tech">Después</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después" id="r3"></div>
+        <div class="txt"><span class="tech">Primera reunión</span><h3>De la foto del inmueble al antes y después</h3><p>La imagen que cierra la primera reunión. Te llevas el prompt de redecoración que mantiene la arquitectura.</p></div>
+      </div>
+    </div>
+    <div class="mov" id="movimento">
+      <div class="mov-t">
+        <span class="tech">En movimiento</span>
+        <h3>Del plano a la obra lista, <em>sin perder la geometría.</em></h3>
+        <p>El plano técnico se convierte en plano humanizado. La obra en bruto se convierte en el render de la sala. El plano de la casa se convierte en estructura y, después, en la casa lista. En todas las etapas la cámara y la arquitectura quedan donde estaban: eso es lo que sostiene un prompt bien hecho.</p>
+      </div>
+      <div class="mov-v">
+        <figure><video muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture poster="https://iaparaarquitetos.com.br/img/mov-planta-apartamento.jpg" data-src="https://iaparaarquitetos.com.br/media/mov-planta-apartamento.mp4" width="540" height="960" aria-label="Animación: el plano técnico de un departamento se convierte en plano humanizado, luego en obra en bruto y por último en el render de la sala lista, hechos con IA"></video><figcaption class="tech">Plan · humanizado · obra · render</figcaption></figure>
+        <figure><video muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture poster="https://iaparaarquitetos.com.br/img/mov-projeto-casa.jpg" data-src="https://iaparaarquitetos.com.br/media/mov-projeto-casa.mp4" width="540" height="960" aria-label="Animación: el plano de una casa se convierte en estructura de hormigón y luego en la casa lista con piscina, hechas con IA"></video><figcaption class="tech">Plan · estructura · casa lista</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- casos de uso (ilustrativos) -->
+<section class="band blue gut" id="casos">
+  <div class="wrap">
+    <div class="head">
+      <div class="t"><span class="eyebrow dtl"><b aria-hidden="true">07</b><span>Ejemplos de uso</span><i aria-hidden="true">A-07</i></span><h2>Tres semanas comunes de estudio, <em>con la guía abierta.</em></h2></div>
+      <p>Escenarios ilustrativos armados con los workflows de la guía, para que veas dónde entra cada uno en tu rutina. No son testimonios: los relatos de las arquitectas que están probando la guía se sumarán aquí apenas lleguen.</p>
+    </div>
+    <div class="casos">
+      <article class="caso">
+        <header class="tech"><span>Caso 01 / 03</span><span>W04 · W05</span></header>
+        <h3>Casa de playa, primera reunión.</h3>
+        <p class="sit">El cliente mandó fotos del terreno y dos referencias de Pinterest. Quiere ver una dirección antes de cerrar el contrato.</p>
+        <ol>
+          <li>En la reunión, el guion del W04 se convierte en programa de necesidades y tres direcciones de concepto.</li>
+          <li>Al día siguiente, el archivo maestro del W05 arma la propuesta con el concepto elegido.</li>
+          <li>El follow-up ya está escrito para enviar en 48 horas.</li>
+        </ol>
+        <footer class="tech"><span>Estimación de la guía</span><b>briefing 1 h · propuesta 24 h</b></footer>
+      </article>
+      <article class="caso">
+        <header class="tech"><span>Caso 02 / 03</span><span>W01 · W02</span></header>
+        <h3>Departamento de 90 m², presentación el viernes.</h3>
+        <p class="sit">El modelo de SketchUp está listo, pero no quedó presupuesto ni plazo para un render tercerizado.</p>
+        <ol>
+          <li>El W01 transforma el modelo blanco en render de presentación, manteniendo geometría y cámara.</li>
+          <li>Con el W02, el sillón y la lámpara especificados aparecen en escena de revista, en tres variaciones.</li>
+          <li>El checklist de revisión controla proporción, materiales y luz antes de enviar.</li>
+        </ol>
+        <footer class="tech"><span>Estimación de la guía</span><b>render de ~4 h a ~15 min</b></footer>
+      </article>
+      <article class="caso">
+        <header class="tech"><span>Caso 03 / 03</span><span>W06 · W07</span></header>
+        <h3>Estudio de dos personas, Instagram parado.</h3>
+        <p class="sit">El perfil no se actualiza hace meses y la obra en curso pide acta, memoria y cronograma cada semana.</p>
+        <ol>
+          <li>Las imágenes aprobadas se convierten en las 12 pautas y los textos de la rutina del W06.</li>
+          <li>Los prompts del W07 escriben actas y memorias a partir de tus notas.</li>
+          <li>Al final de la obra, el manual del propietario sale del mismo material.</li>
+        </ol>
+        <footer class="tech"><span>Estimación de la guía</span><b>Instagram en 2 h por semana</b></footer>
+      </article>
+    </div>
+    <p class="casos-nota tech">Escenarios ilustrativos · los tiempos son estimaciones de los workflows de la guía · el proyecto, la revisión y la firma siguen siendo tuyos</p>
+  </div>
+</section>
+
+<!-- aulas -->
+<section class="band soft gut" id="aulas">
+  <div class="wrap">
+    <div class="head">
+      <div class="t"><span class="eyebrow dtl"><b aria-hidden="true">08</b><span>Videoclases</span><i aria-hidden="true">A-08</i></span><h2>Los workflows hechos <em>en pantalla.</em></h2></div>
+      <p>Cuatro clases cortas, con subtítulos. Ves cada etapa sucediendo y la repites en tu proyecto.</p>
+    </div>
+    <div class="aulas">
+      <a class="aula" data-aula="1" href="https://youtu.be/6QGkspGzP-Q" target="_blank" rel="noopener"><span class="th"><img src="https://iaparaarquitetos.com.br/img/aula-es-1.jpg" alt="Miniatura de la clase 1 de la guía IA para Arquitectos" width="480" height="360" loading="lazy"></span><span class="tech">Clase 1 · Workflows 1 y 2</span><h3>Render de presentación en 15 minutos</h3></a>
+      <a class="aula" data-aula="2" href="https://youtu.be/SuNP7xbw-IA" target="_blank" rel="noopener"><span class="th"><img src="https://iaparaarquitetos.com.br/img/aula-es-2.jpg" alt="Miniatura de la clase 2 de la guía IA para Arquitectos" width="480" height="360" loading="lazy"></span><span class="tech">Clase 2 · Workflow 4</span><h3>Del briefing al moodboard aprobado en 1 hora</h3></a>
+      <a class="aula" data-aula="3" href="https://youtu.be/rXiZxB5fkKM" target="_blank" rel="noopener"><span class="th"><img src="https://iaparaarquitetos.com.br/img/aula-es-3.jpg" alt="Miniatura de la clase 3 de la guía IA para Arquitectos" width="480" height="360" loading="lazy"></span><span class="tech">Clase 3 · Workflow 5</span><h3>Propuesta comercial que cierra en 24 horas</h3></a>
+      <a class="aula" data-aula="4" href="https://youtu.be/W2mTd6PNrGE" target="_blank" rel="noopener"><span class="th"><img src="https://iaparaarquitetos.com.br/img/aula-es-4.jpg" alt="Miniatura de la clase 4 de la guía IA para Arquitectos" width="480" height="360" loading="lazy"></span><span class="tech">Clase 4 · Workflow 6</span><h3>Marketing del estudio en 2 h por semana</h3></a>
+    </div>
+  </div>
+</section>
+
+<!-- autor -->
+<section class="band gut" id="autor">
+  <div class="wrap">
+    <div class="ref tech"><span><b>Quién firma</b> · Responsable técnico</span><span>Marmer Butik · desde 2013</span></div>
+    <div class="author">
+      <span class="mk" aria-hidden="true"></span>
+      <blockquote>
+        <span class="eyebrow dtl"><b aria-hidden="true">09</b><span>Hecho por quien vive de la imagen hace más de una década.</span><i aria-hidden="true">A-09</i></span>
+        <p>"Marmer Butik es una marca de decoración premium que, desde 2013, ya atendió a más de 5 mil clientes en todo Brasil, gran parte de ellos arquitectos y diseñadores de interiores. Nuestro mayor cuello de botella siempre fue el mismo que el de tu estudio: imagen, texto y tiempo. Hoy la IA forma parte de cada etapa de nuestra operación. Esta guía organiza esos procesos para la realidad de quien proyecta."</p>
+        <cite><b>Marcos Bovo</b><span>Fundador de Marmer Butik</span></cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- na rotina (UGC da oferta) -->
+<section class="band soft gut" id="rotina">
+  <div class="wrap">
+    <div class="head">
+      <div class="t"><span class="eyebrow dtl"><b aria-hidden="true">10</b><span>En la práctica</span><i aria-hidden="true">A-10</i></span><h2>Cuatro escenas que todo estudio conoce, <em>10 segundos cada una.</em></h2></div>
+      <p>Renders caros, cambios de último minuto, falta de proceso y miedo a la tecnología. Toca un video para verlo con sonido.</p>
+    </div>
+    <div class="ugcs">
+      <figure class="ugc" data-ugc="renderista">
+        <div class="fr"><video playsinline webkit-playsinline preload="none" controlslist="nodownload" poster="https://iaparaarquitetos.com.br/img/ugc-es-renderista.jpg" width="720" height="1280" aria-label="Video de 10 segundos, dramatización con presentadora creada con IA: Una mujer cuenta que pagó más por un solo render 3D que lo que cuesta la guía entera; la guía completa cuesta US$ 17."><source src="https://iaparaarquitetos.com.br/media/ugc-es-renderista.mp4" type="video/mp4"></video>
+        <button class="pl" type="button" aria-label="Ver con sonido: Un render vs. la guía entera"><span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg>Ver · 0:10</span></button></div>
+        <figcaption><b>Un render vs. la guía entera</b><span>Escena 01/04</span></figcaption>
+      </figure>
+      <figure class="ugc" data-ugc="sexta">
+        <div class="fr"><video playsinline webkit-playsinline preload="none" controlslist="nodownload" poster="https://iaparaarquitetos.com.br/img/ugc-es-sexta.jpg" width="720" height="1280" aria-label="Video de 10 segundos, dramatización con presentadora creada con IA: Viernes, 6 de la tarde, el cliente pide otra versión para mañana; antes era pánico, ahora son 15 minutos."><source src="https://iaparaarquitetos.com.br/media/ugc-es-sexta.mp4" type="video/mp4"></video>
+        <button class="pl" type="button" aria-label="Ver con sonido: El cambio del viernes"><span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg>Ver · 0:10</span></button></div>
+        <figcaption><b>El cambio del viernes</b><span>Escena 02/04</span></figcaption>
+      </figure>
+      <figure class="ugc" data-ugc="processo">
+        <div class="fr"><video playsinline webkit-playsinline preload="none" controlslist="nodownload" poster="https://iaparaarquitetos.com.br/img/ugc-es-processo.jpg" width="720" height="1280" aria-label="Video de 10 segundos, dramatización con presentadora creada con IA: La colega que entrega todo rápido no tiene más talento: solo tiene el proceso."><source src="https://iaparaarquitetos.com.br/media/ugc-es-processo.mp4" type="video/mp4"></video>
+        <button class="pl" type="button" aria-label="Ver con sonido: No es talento, es proceso"><span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg>Ver · 0:10</span></button></div>
+        <figcaption><b>No es talento, es proceso</b><span>Escena 03/04</span></figcaption>
+      </figure>
+      <figure class="ugc" data-ugc="manual">
+        <div class="fr"><video playsinline webkit-playsinline preload="none" controlslist="nodownload" poster="https://iaparaarquitetos.com.br/img/ugc-es-manual.jpg" width="720" height="1280" aria-label="Video de 10 segundos, dramatización con presentadora creada con IA: La IA no es un curso de tecnología complicado: la guía es un manual de procesos con prompts listos, por US$ 17."><source src="https://iaparaarquitetos.com.br/media/ugc-es-manual.mp4" type="video/mp4"></video>
+        <button class="pl" type="button" aria-label="Ver con sonido: No es un curso, es un manual"><span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg>Ver · 0:10</span></button></div>
+        <figcaption><b>No es un curso, es un manual</b><span>Escena 04/04</span></figcaption>
+      </figure>
+    </div>
+    <div class="rot-cta">
+      <a class="btn cta" href="#" data-loc="rotina">Quiero la guía por US$ 17</a>
+      <span class="small">acceso inmediato · garantía de 7 días</span>
+    </div>
+    <p class="rot-ia">Dramatizaciones con presentadoras creadas con IA. No son clientas y no relatan resultados personales.</p>
+  </div>
+</section>
+
+<!-- oferta -->
+<section class="band blue gut" id="oferta">
+  <div class="wrap">
+    <div class="head">
+      <div class="t"><span class="eyebrow dtl"><b aria-hidden="true">11</b><span>Ficha técnica</span><i aria-hidden="true">A-11</i></span><h2>El kit completo, en <em>cuadro de áreas.</em></h2></div>
+      <p>Todo lo que incluye la guía, ítem por ítem, con el valor de cada parte y lo que pagas hoy.</p>
+    </div>
+    <div class="offer">
+      <div class="qa">
+        <table>
+          <caption class="tech">Cuadro de áreas · IA para Arquitectos · Ed. Nov 2026</caption>
+          <thead><tr><th scope="col">Ítem</th><th scope="col">Valor</th></tr></thead>
+          <tbody>
+            <tr><td>E-book<small>36 páginas, 15 capítulos, 7 workflows con ejemplo de entrada y salida, plan de 7 y de 30 días</small></td><td>US$ 49</td></tr>
+            <tr><td>4 videoclases<small>Los workflows hechos en pantalla, con subtítulos</small></td><td>US$ 49</td></tr>
+            <tr><td>Bono 01 · 60 prompts listos<small>Imagen, briefing, propuesta, obra, marketing y edición de fotos</small></td><td>US$ 29</td></tr>
+            <tr><td>Bono 02 · 7 plantillas<small>Archivo maestro, propuesta, guion de briefing, cláusula de IA para contrato y checklists, en PDF y Word</small></td><td>US$ 29</td></tr>
+            <tr><td>Bono 03 · Planilla de ROI<small>Horas y dinero ahorrados con tus números</small></td><td>US$ 19</td></tr>
+            <tr><td>Actualizaciones<small>Las próximas ediciones incluidas, sin costo</small></td><td>Incluido</td></tr>
+          </tbody>
+          <tfoot><tr><td>Valor sumado</td><td><s>US$ 175</s></td></tr></tfoot>
+        </table>
+      </div>
+      <div class="carimbo">
+        <div class="g tech"><span><span class="k">Proyecto</span><b>IA para Arquitectos</b></span><span><span class="k">Autor</span><b>Marmer Butik</b></span></div>
+        <div class="pz"><span class="k tech">Inversión</span><span class="de">pago único</span><b><sup>US$</sup>17</b><span>tarjeta · acceso inmediato</span></div>
+        <div><a class="btn bz cta" href="#" data-loc="quadro">Quiero mi acceso</a></div>
+        <div class="g tech"><span><span class="k">Acceso</span><b>Inmediato</b></span><span><span class="k">Garantía</span><b>7 días</b></span></div>
+      </div>
+    </div>
+    <div class="guar">
+      <div class="seal"><span><b>7</b>días de<br>garantía</span></div>
+      <div><h3>Riesgo cero por 7 días.</h3><p>Descárgala, mira la primera clase y genera tu primer render. Si no vale mucho más de lo que pagaste, reembolso del 100% por Kiwify, sin preguntas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- faq -->
+<section class="band soft gut" id="faq">
+  <div class="wrap faq">
+    <div class="side">
+      <span class="eyebrow dtl"><b aria-hidden="true">12</b><span>Dudas</span><i aria-hidden="true">A-12</i></span>
+      <h2>Antes de asegurar tu acceso.</h2>
+      <p>¿Te quedó alguna duda? Escríbenos por WhatsApp: Alice conoce la guía de punta a punta y responde al instante.</p>
+      <a class="btn line" id="wa" href="https://api.whatsapp.com/send?phone=5543996969874&amp;text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20guia%20IA%20para%20Arquitetos." target="_blank" rel="noopener">Hablar por WhatsApp</a>
+      <span class="tel">+55 43 99696-9874</span>
+    </div>
+    <div>
+      <div class="grp"><span class="tech">Lo que suele frenar</span>
+        <details><summary>"No tengo tiempo para aprender una cosa más."</summary><p>La guía existe porque no tienes tiempo: plan de 7 días, menos de 1 hora por día y clases cortas.</p></details>
+        <details><summary>"La IA va a volver mi trabajo genérico."</summary><p>Lo genérico viene de un prompt pobre. El método pone tu repertorio en el proceso: la IA ejecuta, tú diriges.</p></details>
+        <details><summary>"Ya probé ChatGPT y el resultado fue malo."</summary><p>La diferencia está en el contexto del prompt. La guía enseña la fórmula de 8 capas, y los 60 prompts ya vienen con ese contexto.</p></details>
+        <details><summary>"Las herramientas cambian todo el tiempo."</summary><p>Por eso la guía está viva: las próximas ediciones llegan sin costo para quien ya compró.</p></details>
+        <details><summary>"Demasiado barato para ser bueno."</summary><p>Tienes 7 días para probarla. Si no vale la pena, te devolvemos todo.</p></details>
+      </div>
+      <div class="grp"><span class="tech">Preguntas frecuentes</span>
+        <details><summary>¿Qué es IA para Arquitectos?</summary><p>Es un kit práctico de Marmer Butik para que arquitectos y diseñadores de interiores usen inteligencia artificial en el día a día del estudio. Incluye e-book de 36 páginas con 7 workflows, 4 videoclases, 60 prompts listos, 7 plantillas en PDF y Word y una planilla de ROI. Cuesta US$ 17, con acceso inmediato y garantía de 7 días.</p></details>
+        <details><summary>¿Cuánto cuesta IA para Arquitectos?</summary><p>US$ 17, pago único con tarjeta por Kiwify. El acceso es inmediato y hay garantía de 7 días con reembolso del 100%.</p></details>
+        <details><summary>¿Cómo usar IA en la arquitectura?</summary><p>Usa la IA en las puntas del proceso: imágenes de estudio y presentación, briefing y moodboard, propuesta comercial, marketing del estudio y documentos de obra. El proyecto técnico, las decisiones y la responsabilidad profesional siguen con el arquitecto, que revisa todo antes de mostrarlo al cliente.</p></details>
+        <details><summary>¿Cuál es la mejor IA para render de arquitectura en 2026?</summary><p>Depende de la tarea. Para render a partir del modelo 3D, Veras (incluido en Enscape, V-Ray y Corona desde mayo de 2026) y PromeAI. Para poner una pieza real en un ambiente y editar fotos, ChatGPT Images 2.5 y Nano Banana, en Gemini. Para concepto y moodboard, Midjourney V8.1.</p></details>
+        <details><summary>¿Cuánto tiempo ahorra un arquitecto con IA?</summary><p>En un estudio de una persona con 2 proyectos por mes, los workflows de la guía llevan las tareas de render, propuesta, moodboard, marketing y documentos de cerca de 52 a 12 horas mensuales: aproximadamente 40 horas por mes. Es una estimación; el resultado depende del volumen y la práctica.</p></details>
+        <details><summary>¿La IA va a reemplazar al arquitecto?</summary><p>No. La IA genera imágenes convincentes, no correctas, y no asume responsabilidad técnica. Reemplaza las horas de render, las propuestas atrasadas y el Instagram parado; el repertorio, las decisiones de proyecto y la firma siguen siendo del arquitecto.</p></details>
+        <details><summary>¿Necesito pagar herramientas de IA además de la guía?</summary><p>No necesariamente. El kit inicial tiene versiones gratuitas; cuando crezca el volumen, la guía muestra qué vale la pena suscribir.</p></details>
+        <details><summary>¿Sirve para quien nunca usó IA?</summary><p>Sí. El plan de 7 días y la Clase 1 empiezan desde cero.</p></details>
+        <details><summary>Soy diseñadora de interiores. ¿Me sirve?</summary><p>Sí. Los workflows son los mismos, con ejemplos de interiores todo el tiempo.</p></details>
+        <details><summary>¿Necesito modelo 3D?</summary><p>No. Los workflows parten de fotos simples y croquis. Si usas Enscape, V-Ray o Corona, también mostramos el camino con Veras.</p></details>
+        <details><summary>¿Sirve para quien no especifica productos?</summary><p>Sí. El Workflow 2 es uno de siete; los otros cubren render, briefing, propuesta, marketing y obra.</p></details>
+        <details><summary>¿Cómo recibo el material?</summary><p>Acceso inmediato en el área de miembros de Kiwify: e-book, 60 prompts, plantillas en PDF y Word, planilla y videoclases.</p></details>
+        <details><summary>¿El contenido está actualizado?</summary><p>Sí, Edición Noviembre 2026. Las actualizaciones futuras son gratuitas.</p></details>
+        <details><summary>¿Y si no me gusta?</summary><p>7 días de garantía incondicional. Lo pides y te lo devolvemos.</p></details>
+        <details><summary>¿Cuáles son las formas de pago?</summary><p>Tarjeta, directo en Kiwify.</p></details>
+        <details><summary>Tengo una duda antes de comprar.</summary><p>Escríbenos por WhatsApp al +55 43 99696-9874: Alice conoce la guía de punta a punta y responde al instante.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- fim -->
+<section class="band end gut" id="fim">
+  <span class="loc tech">Lámina 07 / 07 · Entrega</span>
+  <div class="wrap">
+    <span class="eyebrow dtl"><b aria-hidden="true">13</b><span>El próximo paso</span><i aria-hidden="true">A-13</i></span>
+    <h2>Dentro de un mes, puedes estar igual que hoy.</h2>
+    <p>Madrugadas de render, propuestas atrasadas, Instagram parado. O un sistema en marcha, con imágenes en minutos, propuesta en 24 horas y 40 horas de vuelta en tu mes.</p>
+    <div class="act"><a class="btn cta" href="#" data-loc="final">Quiero mi acceso · US$ 17</a></div>
+    <p class="ps">PD: con 7 días de garantía, el único riesgo es seguir haciendo todo a mano.</p>
+  </div>
+</section>
+</main>
+
+<footer class="gut"><div class="wrap"><span>IA para Arquitectos · Marmer Butik · Edición Noviembre 2026</span><span class="cred">Sitio por <a href="https://www.alavanca-web.com/?utm_source=iaparaarquitetos&amp;utm_medium=referral&amp;utm_campaign=credito-rodape" target="_blank" rel="noopener">Alavanca Web</a></span><span class="note">*Estimación basada en los workflows de la guía aplicados a un estudio de 2 proyectos por mes. Las imágenes de ambientes son conceptuales, generadas con IA.</span></div></footer></div><script>window.IAQ_HDR=()=>{const e=[...document.querySelectorAll(".header-section, .shopify-section-group-header-group, header")].find((e=>"sticky"===getComputedStyle(e).position&&!e.closest("#iaq")));return e?Math.round(e.getBoundingClientRect().height):0};const iaqSetHH=()=>document.getElementById("iaq").style.setProperty("--iaq-hh",IAQ_HDR()+"px");iaqSetHH();addEventListener("resize",iaqSetHH);addEventListener("load",iaqSetHH);</script><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.marmerbutik.com/#organization","name":"Marmer Butik","legalName":"M.B. E-COMMERCE LTDA ME","url":"https://www.marmerbutik.com","logo":"https://iaparaarquitetos.com.br/img/logo-marmer.png","foundingDate":"2013","address":{"@type":"PostalAddress","addressLocality":"Londrina","addressRegion":"PR","addressCountry":"BR"},"sameAs":["https://www.instagram.com/marmerbutik","https://www.youtube.com/@MarmerButik"]},{"@type":"Person","@id":"https://iaparaarquitetos.com.br/#marcos","name":"Marcos Bovo","jobTitle":"Fundador de Marmer Butik","worksFor":{"@id":"https://www.marmerbutik.com/#organization"}},{"@type":"WebSite","@id":"https://global.marmerbutik.com/#website","url":"https://global.marmerbutik.com/","name":"Marmer Butik — Tienda global","inLanguage":"es","publisher":{"@id":"https://www.marmerbutik.com/#organization"}},{"@type":"WebPage","@id":"https://global.marmerbutik.com/pages/ia-para-arquitectos#webpage","url":"https://global.marmerbutik.com/pages/ia-para-arquitectos","name":"IA para Arquitectos: guía práctica con 7 workflows y 60 prompts","inLanguage":"es","isPartOf":{"@id":"https://global.marmerbutik.com/#website"},"about":{"@id":"https://global.marmerbutik.com/pages/ia-para-arquitectos#product"},"primaryImageOfPage":"https://iaparaarquitetos.com.br/img/capa.jpg","author":{"@id":"https://iaparaarquitetos.com.br/#marcos"},"dateModified":"2026-11-03","description":"IA para arquitectos y diseñadores de interiores: 7 workflows, 4 videoclases y 60 prompts para render, briefing, propuesta y marketing."},{"@type":"Product","@id":"https://global.marmerbutik.com/pages/ia-para-arquitectos#product","name":"IA para Arquitectos — Guía práctica + 60 prompts + plantillas","url":"https://global.marmerbutik.com/pages/ia-para-arquitectos","sku":"IA-ARQ-2026-11-ES","image":["https://iaparaarquitetos.com.br/img/capa.jpg","https://iaparaarquitetos.com.br/img/w1-depois.jpg","https://iaparaarquitetos.com.br/img/w2-depois-1.jpg"],"brand":{"@type":"Brand","name":"Marmer Butik"},"category":"Curso y e-book digital","description":"Kit práctico para que arquitectos y diseñadores de interiores usen IA: e-book de 36 páginas con 7 workflows (del modelo 3D al render, de la foto de la pieza al ambiente, antes y después del inmueble, briefing y moodboard, propuesta en 24 horas, marketing en 2h por semana, documentos y obra), 4 videoclases, 60 prompts, 7 plantillas en PDF y Word y hoja de cálculo de ROI.","offers":{"@type":"Offer","price":"17.00","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://pay.kiwify.com/yySS7sM","priceValidUntil":"2027-12-31","seller":{"@id":"https://www.marmerbutik.com/#organization"},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":["MX","CO","AR","CL","PE","EC","UY","PY","BO","CR","PA","DO","GT","US"],"returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":7,"returnFees":"https://schema.org/FreeReturn"}}},{"@type":"FAQPage","@id":"https://global.marmerbutik.com/pages/ia-para-arquitectos#faq","mainEntity":[{"@type":"Question","name":"¿Qué es IA para Arquitectos?","acceptedAnswer":{"@type":"Answer","text":"Es un kit práctico de Marmer Butik para que arquitectos y diseñadores de interiores usen inteligencia artificial en el día a día del estudio. Incluye un e-book de 36 páginas con 7 workflows, 4 videoclases, 60 prompts listos, 7 plantillas en PDF y Word y una hoja de cálculo de ROI. Cuesta US$ 17, con acceso inmediato y garantía de 7 días."}},{"@type":"Question","name":"¿Cómo usar IA en la arquitectura?","acceptedAnswer":{"@type":"Answer","text":"Usa la IA en los extremos del proceso: imágenes de estudio y presentación, briefing y moodboard, propuesta comercial, marketing del estudio y documentos de obra. El proyecto técnico, las decisiones y la responsabilidad profesional siguen siendo del arquitecto, que revisa todo antes de mostrarlo al cliente."}},{"@type":"Question","name":"¿Cuál es la mejor IA para render de arquitectura en 2026?","acceptedAnswer":{"@type":"Answer","text":"Depende de la tarea. Para render a partir del modelo 3D, Veras (incluido en Enscape, V-Ray y Corona desde mayo de 2026) y PromeAI. Para poner una pieza real en un ambiente y editar fotos, ChatGPT Images 2.5 y Nano Banana, en Gemini. Para concepto y moodboard, Midjourney V8.1."}},{"@type":"Question","name":"¿Cuánto tiempo ahorra un arquitecto con IA?","acceptedAnswer":{"@type":"Answer","text":"En un estudio de una persona con 2 proyectos al mes, los workflows de la guía llevan las tareas de render, propuesta, moodboard, marketing y documentos de unas 52 a 12 horas mensuales: aproximadamente 40 horas al mes. Es una estimación; el resultado depende del volumen y de la práctica."}},{"@type":"Question","name":"¿La IA va a reemplazar al arquitecto?","acceptedAnswer":{"@type":"Answer","text":"No. La IA genera imágenes convincentes, no correctas, y no asume responsabilidad técnica. Reemplaza las horas de render, las propuestas atrasadas y el Instagram parado; el repertorio, las decisiones de proyecto y la firma siguen siendo del arquitecto."}},{"@type":"Question","name":"¿Tengo que pagar herramientas de IA además de la guía?","acceptedAnswer":{"@type":"Answer","text":"No necesariamente. El kit inicial tiene versiones gratuitas; cuando el volumen crezca, la guía muestra cuáles vale la pena contratar."}},{"@type":"Question","name":"¿Sirve si nunca usé IA?","acceptedAnswer":{"@type":"Answer","text":"Sí. El plan de 7 días y la Clase 1 empiezan desde cero."}},{"@type":"Question","name":"Soy diseñador de interiores. ¿Me sirve?","acceptedAnswer":{"@type":"Answer","text":"Sí. Los workflows son los mismos, con ejemplos de interiores todo el tiempo."}},{"@type":"Question","name":"¿Necesito un modelo 3D?","acceptedAnswer":{"@type":"Answer","text":"No. Los workflows parten de fotos simples y bocetos. Si usas Enscape, V-Ray o Corona, también mostramos el camino con Veras."}},{"@type":"Question","name":"¿Cómo recibo el material?","acceptedAnswer":{"@type":"Answer","text":"Acceso inmediato en el área de miembros de Kiwify: e-book, 60 prompts, plantillas en PDF y Word, hoja de cálculo y videoclases."}},{"@type":"Question","name":"¿El contenido está actualizado?","acceptedAnswer":{"@type":"Answer","text":"Sí, Edición Noviembre 2026. Las actualizaciones futuras son gratuitas."}},{"@type":"Question","name":"¿Y si no me gusta?","acceptedAnswer":{"@type":"Answer","text":"7 días de garantía incondicional. Lo pides y te devolvemos el dinero."}},{"@type":"Question","name":"¿Cuáles son las formas de pago?","acceptedAnswer":{"@type":"Answer","text":"Tarjeta internacional o PayPal, directo en Kiwify. El precio es en dólares y recibes el comprobante de compra por e-mail."}},{"@type":"Question","name":"¿Sirve si no especifico productos?","acceptedAnswer":{"@type":"Answer","text":"Sí. El Workflow 2 es uno de los siete; los demás cubren render, briefing, propuesta, marketing y obra."}},{"@type":"Question","name":"Tengo una duda antes de comprar.","acceptedAnswer":{"@type":"Answer","text":"Escríbenos por WhatsApp al +55 43 99696-9874 y te respondemos."}}]}]}</script><script>
+(function(){
+document.getElementById('iaq').classList.remove('no-js');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce)document.getElementById('iaq').classList.add('rm');
+const cl=(x,a,b)=>Math.max(a,Math.min(b,x));
+const fmt=n=>'US$ '+Math.round(n).toLocaleString('en-US');
+
+/* ---------- eventos (o GTM só carrega no domínio real) ---------- */
+window.dataLayer=window.dataLayer||[];
+const track=(event,data={})=>{try{const event_id=event+'.'+Date.now().toString(36)+Math.random().toString(36).slice(2,7);window.dataLayer.push({event,event_id,ia_location:data.location||'',ia_detail:String(data.location??data.q??data.aula??''),...data})}catch(e){}};
+track('ia_arq_view');
+/* GTM: a loja já tem o seu */
+/* checkout Kiwify com UTMs repassadas */
+let qs;try{qs=new URLSearchParams(location.search)}catch(e){qs=new URLSearchParams()}
+const pass=new URLSearchParams();['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck'].forEach(k=>{if(qs.get(k))pass.set(k,qs.get(k))});
+const checkout='https://pay.kiwify.com/yySS7sM'+(pass.toString()?'?'+pass:'');
+document.querySelectorAll('.cta').forEach(a=>{a.href=checkout;a.target='_blank';a.rel='noopener';a.addEventListener('click',()=>track('ia_arq_cta',{location:a.dataset.loc}))});
+document.getElementById('wa').addEventListener('click',()=>track('ia_arq_whatsapp'));
+document.querySelectorAll('#faq details').forEach((d,i)=>d.addEventListener('toggle',()=>d.open&&track('ia_arq_faq',{q:i+1})));
+document.querySelectorAll('.aula').forEach(a=>a.addEventListener('click',()=>track('ia_arq_video',{aula:a.dataset.aula})));
+
+
+/* ---------- v29: na rotina — um vídeo por vez, com som ---------- */
+(function(){const cs=[...document.querySelectorAll('.ugc')];if(!cs.length)return;
+cs.forEach(c=>{const v=c.querySelector('video'),b=c.querySelector('.pl');const q={};
+b.addEventListener('click',()=>{cs.forEach(o=>{if(o!==c){const ov=o.querySelector('video');ov.pause()}});c.classList.add('on');v.controls=true;v.muted=false;try{v.currentTime=0}catch(e){}const p=v.play();if(p&&p.catch)p.catch(()=>{});track('ia_arq_video',{ugc:c.dataset.ugc,acao:'play'})});
+v.addEventListener('play',()=>cs.forEach(o=>{if(o!==c)o.querySelector('video').pause()}));
+v.addEventListener('ended',()=>{if(!q.e){q.e=1;track('ia_arq_video',{ugc:c.dataset.ugc,acao:'fim'})}})})})();
+/* ---------- VSL: começa muda (as legendas estão no vídeo); o toque recomeça do início com som ---------- */
+(function(){const f=document.getElementById('vslF'),v=document.getElementById('vslV'),b=document.getElementById('vslP');if(!v)return;let som=0,q={};
+if(!reduce){v.loop=true;const tenta=()=>{const p=v.play();if(p&&p.catch)p.catch(()=>{})};if(document.readyState==='complete')tenta();else addEventListener('load',tenta)}
+b.addEventListener('click',()=>{som=1;f.classList.add('on');v.loop=false;v.controls=true;v.muted=false;try{v.currentTime=0}catch(e){}const p=v.play();if(p&&p.catch)p.catch(()=>{});track('ia_arq_video',{location:'vsl',aula:'vsl-play'})});
+v.addEventListener('timeupdate',()=>{if(!som||!v.duration)return;const r=v.currentTime/v.duration;[25,50,75,95].forEach(n=>{if(r*100>=n&&!q[n]){q[n]=1;track('ia_arq_video',{location:'vsl',aula:'vsl-'+n})}})});
+})();
+/* ---------- abertura: o vídeo da obra toca sozinho (mudo, em loop); a régua acompanha o tempo do vídeo ---------- */
+const v=document.getElementById('vd'),story=document.getElementById('story'),steps=[...document.querySelectorAll('#steps li')],fill=document.getElementById('fill');
+const tbN=document.getElementById('tbN'),tbE=document.getElementById('tbE');
+const ETAPA=['Terreno', 'Implantación', 'Volumetría', 'Cimentación', 'Estructura', 'Fachada', 'Paisajismo', 'Entrega'];
+/* prancha (0..7.6) <-> segundo do vídeo: horizontal 14 s, vertical 8,4 s */
+const K=[[0,0],[1,0.6],[2,1.4],[3,3.4],[4,5.8],[5,8.2],[6,10.6],[7,13.0],[7.6,13.95]];
+const KM=[[0,0],[1,1.0],[2,1.9],[3,3.1],[4,4.4],[5,5.7],[6,6.8],[7,7.8],[7.6,8.35]];
+const MQ=matchMedia('(max-aspect-ratio: 4/5), (max-width: 720px)');
+const PH=matchMedia('(max-width: 600px)');/* celular */
+let last=-1;
+function toP(t){const K_=PH.matches?KM:K;for(let k=1;k<K_.length;k++){if(t<=K_[k][1]){const a=K_[k-1],b=K_[k],f=(t-a[1])/((b[1]-a[1])||1);return a[0]+(b[0]-a[0])*f}}return K_[K_.length-1][0]}
+function regua(){const p=toP(v.currentTime||0),st=Math.round(p);
+  if(st!==last){steps.forEach((li,i)=>{li.classList.toggle('on',i===st-1);li.classList.toggle('done',i<st-1)});tbN.textContent=String(Math.min(st,7)).padStart(2,'0')+' / 07';tbE.textContent=ETAPA[Math.min(st,7)];last=st}
+  fill.style.height='calc('+(cl(p-1,0,6)/6*100).toFixed(2)+'% - 12px * '+(cl(p-1,0,6)/6).toFixed(3)+')'}
+let vis=false;
+function toca(){if(reduce||!vis)return;const pr=v.play();if(pr&&pr.catch)pr.catch(()=>{})}
+function pickSrc(){const want=PH.matches?'https://iaparaarquitetos.com.br/media/obra-1080-m.mp4':'https://iaparaarquitetos.com.br/media/obra-1080.mp4';if(v.getAttribute('src')!==want){v.setAttribute('src',want);v.poster=PH.matches?'https://iaparaarquitetos.com.br/img/obra-poster-m.jpg':'https://iaparaarquitetos.com.br/img/obra-poster.jpg';v.load();toca()}}
+v.muted=true;v.loop=!reduce;v.setAttribute('loop','');
+/* com "reduzir movimento": sem animação, mostra a casa pronta */
+v.addEventListener('loadedmetadata',()=>{if(reduce){try{v.currentTime=Math.max(0,v.duration-.05)}catch(e){}}regua()});
+v.addEventListener('timeupdate',regua);
+(function loop(){if(!v.paused)regua();requestAnimationFrame(loop)})();
+/* pausa quando a abertura sai da tela; volta a tocar quando ela reaparece */
+if('IntersectionObserver' in window){new IntersectionObserver(es=>{es.forEach(e=>{vis=e.isIntersecting;if(vis)toca();else v.pause()})},{threshold:.05}).observe(story)}
+/* alguns celulares só liberam o vídeo depois do primeiro toque */
+function unlock(){toca();removeEventListener('touchstart',unlock);removeEventListener('click',unlock)}
+addEventListener('touchstart',unlock,{passive:true});addEventListener('click',unlock);
+[MQ,PH].forEach(q=>q.addEventListener?q.addEventListener('change',pickSrc):q.addListener(pickSrc));
+pickSrc();
+
+
+/* ---------- elementos fixos: logo, link do topo, som e atalho de compra ---------- */
+const lg=document.getElementById('mlogo'),topBar=document.querySelector('.top'),firstTxt=document.querySelector('.card'),sb=document.getElementById('snd'),buy=document.getElementById('buy'),fim=document.getElementById('oferta');
+function chrome(){
+  const r=document.getElementById('inicio').getBoundingClientRect(),out=r.bottom<innerHeight*.5;
+  const hv=r.bottom<innerHeight*.45;
+  lg.classList.toggle('gone',hv);
+  document.getElementById('ialogo').classList.toggle('gone',hv);
+  topBar.classList.toggle('gone',hv);/* some junto com o logo */
+  sb.classList.toggle('gone',out);
+  const o=fim.getBoundingClientRect(),inOffer=o.top<innerHeight&&o.bottom>0;
+  const ef=document.getElementById('fim').getBoundingClientRect();
+  const vs=document.getElementById('vsl'),vr=vs?vs.getBoundingClientRect():{top:1e9,bottom:-1},inVsl=vr.top<innerHeight*.85&&vr.bottom>innerHeight*.15;
+  buy.classList.toggle('gone',!out||inOffer||inVsl||ef.top<innerHeight*.7);
+}
+addEventListener('scroll',chrome,{passive:true});addEventListener('resize',chrome);chrome();
+
+/* ---------- prancha ativa: cota anima e o texto é digitado ---------- */
+const cards=[...document.querySelectorAll('.chapters .card, #pranchas .card')];
+const typing=!reduce;
+if(typing){
+  document.getElementById('iaq').classList.add('js-ty');
+  cards.filter(c=>c.closest('.chapters')).forEach(c=>c.querySelectorAll('.ty').forEach(el=>{
+    const walk=n=>{[...n.childNodes].forEach(ch=>{
+      if(ch.nodeType===3){const frag=document.createDocumentFragment();ch.textContent.split(/(\s+)/).forEach(tok=>{if(!tok)return;if(/^\s+$/.test(tok)){const s=document.createElement('span');s.className='c sp';s.textContent=tok;frag.appendChild(s);return}const w=document.createElement('span');w.className='wd';[...tok].forEach(chr=>{const s=document.createElement('span');s.className='c';s.textContent=chr;w.appendChild(s)});frag.appendChild(w)});n.replaceChild(frag,ch)}
+      else if(ch.nodeType===1)walk(ch)})};
+    walk(el);
+  }));
+}
+const done=new WeakSet();
+function typeCard(c){
+  if(done.has(c))return;done.add(c);
+  const els=[...c.querySelectorAll('.ty')];let i=0;
+  const next=()=>{if(i>=els.length)return;const el=els[i++],cs=[...el.querySelectorAll('.c')],fast=el.tagName==='P';let j=0,prev=null;
+    const step=()=>{const n=fast?5:2;for(let k=0;k<n&&j<cs.length;k++,j++){const s=cs[j];s.classList.add('v');if(prev)prev.classList.remove('cur');s.classList.add('cur');prev=s;if(window.mbKey&&k===0)window.mbKey(/\s/.test(s.textContent))}
+      if(j<cs.length)setTimeout(step,fast?16:30);else{setTimeout(()=>prev&&prev.classList.remove('cur'),500);setTimeout(next,160)}};
+    step()};
+  next();
+}
+const seenP={};
+function cardsIn(){cards.forEach((c,i)=>{const r=c.getBoundingClientRect(),mid=r.top+r.height/2;if(mid<innerHeight*.82&&r.bottom>innerHeight*.12){c.classList.add('in');if(typing&&c.closest('.chapters'))typeCard(c);if(i>0&&!seenP[i]){seenP[i]=1;track('ia_arq_plano',{plano:i})}}})}
+addEventListener('scroll',cardsIn,{passive:true});
+if(typing)setTimeout(()=>typeCard(cards[0]),500);cardsIn();
+
+/* ---------- auto-play: 10 s parado no topo, a obra anda sozinha até a entrega ---------- */
+let idleT=0,auto=false,lastY=-1,autoAt=0;
+function stopAuto(){if(auto){auto=false}clearTimeout(idleT);armIdle()}
+function armIdle(){clearTimeout(idleT);if(reduce)return;idleT=setTimeout(()=>{if(scrollY<8&&!document.hidden){auto=true;autoAt=performance.now();lastY=scrollY;requestAnimationFrame(autoStep)}},10000)}
+function autoStep(t){if(!auto)return;const end=story.offsetTop+story.offsetHeight-innerHeight;if(scrollY>=end-2){auto=false;return}
+  const dt=Math.min(50,t-autoAt);autoAt=t;const speed=(story.offsetHeight)/18000;/* ~18 s do terreno à entrega */
+  window.scrollBy(0,Math.max(1,speed*dt));requestAnimationFrame(autoStep)}
+['wheel','touchstart','keydown','mousedown'].forEach(e=>addEventListener(e,stopAuto,{passive:true}));
+armIdle();
+
+/* ---------- som: trilha do vídeo, toca enquanto a obra anda e some quando para ---------- */
+const au=document.getElementById('au'),sbl=sb.querySelector('span');
+let AC=null,G=null,on=false,lastScroll=-1e9,nextKey=0,mixT=0;
+addEventListener('scroll',()=>{lastScroll=performance.now()},{passive:true});
+function build(){AC=new (window.AudioContext||window.webkitAudioContext)();G=AC.createGain();G.gain.value=0;try{const s=AC.createMediaElementSource(au);s.connect(G)}catch(e){}G.connect(AC.destination)}
+function mix(){
+  if(!AC)return;const t=AC.currentTime,r=story.getBoundingClientRect(),vis=r.bottom>innerHeight*.5;
+  const moving=auto||performance.now()-lastScroll<700||Math.abs(target-cur)>.05;
+  G.gain.setTargetAtTime(on&&vis&&moving?.9:0,t,moving?.12:.6);
+  if(on&&vis&&moving){if(au.paused){if(au.readyState>=1&&Math.abs(au.currentTime-cur)>2.5){try{au.currentTime=cur}catch(e){}}au.play().catch(()=>{})}}
+  else if(!au.paused&&G.gain.value<.02)au.pause();
+}
+window.mbKey=function(space){
+  if(!on||!AC)return;const now=performance.now();if(now-lastScroll<260&&!auto)return;if(now<nextKey)return;
+  nextKey=now+(space?140:65)+Math.random()*(space?120:90);
+  const nb=AC.__nb||(AC.__nb=(()=>{const n=AC.sampleRate,b=AC.createBuffer(1,n,AC.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;return b})());
+  const t=AC.currentTime+Math.random()*.01,vv=(.75+Math.random()*.5)*1.2;
+  const hit=(f,q,peak,dur,at)=>{const s=AC.createBufferSource();s.buffer=nb;const fl=AC.createBiquadFilter();fl.type='bandpass';fl.frequency.value=f;fl.Q.value=q;const g=AC.createGain();g.gain.value=0;s.connect(fl);fl.connect(g);g.connect(AC.destination);g.gain.setValueAtTime(0,at);g.gain.linearRampToValueAtTime(peak,at+.002);g.gain.exponentialRampToValueAtTime(.0003,at+dur);s.start(at,Math.random()*.8);s.stop(at+dur+.02)};
+  if(space){hit(260,1.2,.5*vv,.07,t);hit(700,2,.1*vv,.03,t+.05)}else{hit(3800+Math.random()*1500,3,.14*vv,.012,t);hit(750+Math.random()*350,1.8,.28*vv,.035,t+.003)}
+};
+sb.addEventListener('click',()=>{
+  if(!AC)build();
+  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+  on=!on;if(on&&AC.state==='suspended')AC.resume();
+  if(on&&au.preload!=='auto'){au.preload='auto';au.load()}
+  sb.setAttribute('aria-pressed',on);sbl.textContent=on?'Som ligado':'Ativar som';
+  if(on){au.play().then(()=>{}).catch(()=>{});if(!mixT)mixT=setInterval(mix,120)}
+  lastScroll=performance.now();mix();
+});
+document.addEventListener('visibilitychange',()=>{if(!AC)return;if(document.hidden){AC.suspend();au.pause()}else if(on)AC.resume()});
+
+/* ---------- a prova: abas e cortina antes/depois ---------- */
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function sel(t){tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on})}
+tabs.forEach((b,i)=>{b.addEventListener('click',()=>sel(b));b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];sel(n);n.focus()}})});
+/* a cortina vai e volta sozinha, abrindo o antes e o depois (como na LP anterior); para quando o visitante arrasta e retoma depois de 5 s parado */
+const SWEEP=6500,HI=90,LO=10,sm=x=>x*x*(3-2*x);
+function sweepAt(ms,t0){const f=(((ms-t0)%SWEEP)+SWEEP)%SWEEP/SWEEP;if(f<.12)return HI;if(f<.5)return HI+(LO-HI)*sm((f-.12)/.38);if(f<.62)return LO;return LO+(HI-LO)*sm((f-.62)/.38)}
+document.querySelectorAll('.wipe').forEach(w=>{
+  const inp=w.querySelector('input');let vis=false,userUntil=0,t0=performance.now()-SWEEP*.31,raf=0;
+  const set=v=>{w.style.setProperty('--x',v+'%');inp.value=v};
+  const tickW=now=>{raf=0;if(!vis)return;if(now>=userUntil)set(sweepAt(now,t0).toFixed(2));raf=requestAnimationFrame(tickW)};
+  const start=()=>{if(!raf)raf=requestAnimationFrame(tickW)};/* anda sempre, também com "reduzir movimento" ligado no iPhone (como na LP anterior) */
+  const user=()=>{userUntil=performance.now()+5000;const v=+inp.value,d=cl((HI-v)/(HI-LO),0,1);const f=.12+.38*(d<.5?Math.sqrt(d/2):1-Math.sqrt((1-d)/2));t0=userUntil-f*SWEEP};
+  inp.addEventListener('input',()=>{w.style.setProperty('--x',inp.value+'%');user()});
+  /* só pausa quando o visitante arrasta de fato; tocar para rolar a página não interrompe */
+  set(HI);
+  if('IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;if(vis)start()}),{threshold:.25}).observe(w)}else{vis=true;start()}
+});
+
+/* ---------- a conta ---------- */
+const qp=document.getElementById('qp'),qh=document.getElementById('qh');
+function conta(){const p=+qp.value,h=+qh.value,hrs=p*20;
+  document.getElementById('oqp').textContent=p;document.getElementById('oqh').textContent=fmt(h);
+  document.getElementById('rh').textContent=hrs+' h';document.getElementById('rm').textContent=fmt(hrs*h);document.getElementById('ry').textContent=fmt(hrs*h*12);
+  document.getElementById('rbar').style.width=(hrs/200*100)+'%'}
+let calcT=false;const calcEv=()=>{if(!calcT){calcT=true;track('ia_arq_calculadora')}};
+qp.addEventListener('input',()=>{conta();calcEv()});qh.addEventListener('input',()=>{conta();calcEv()});conta();
+})();
+
+
+(()=>{const vs=[...document.querySelectorAll('.mov-v video')];if(!vs.length)return;
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const liga=v=>{if(!v.src){v.src=v.dataset.src;v.load()}};
+if(calmo){vs.forEach(v=>{v.controls=true;v.preload='none';v.addEventListener('play',()=>liga(v),{once:true});v.src=v.dataset.src});return}
+if(!('IntersectionObserver' in window)){vs.forEach(v=>{liga(v);v.play().catch(()=>{})});return}
+const perto=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){liga(e.target);perto.unobserve(e.target)}}),{rootMargin:'600px 0px'});
+const ve=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){liga(v);v.play().catch(()=>{})}else v.pause()}),{threshold:.35});
+vs.forEach(v=>{perto.observe(v);ve.observe(v)});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)vs.forEach(v=>v.pause())});})();
+</script>
