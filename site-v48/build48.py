@@ -48,7 +48,20 @@ t=t[:m.start(2)]+json.dumps(g,ensure_ascii=False,separators=(',',':'))+t[m.end(2
 wr('index.html',t)
 # outras páginas
 c=rd('cursos/index.html')
-c=R(c,'<b>R$ 48,50</b><s>R$ 97</s><span>50% off · 12x de R$ 5,02</span>','<b>R$ 97</b><span>12x de R$ 10,03</span>');c=R(c,'"price":"48.50"','"price":"97.00"');c=R(c,'"dateModified":"2026-12-24"',f'"dateModified":"{D}"');c=R(c,'valor:48.5','valor:97');wr('cursos/index.html',c)
+c=R(c,'<b>R$ 48,50</b><s>R$ 97</s><span>50% off · 12x de R$ 5,02</span>','<b>R$ 97</b><span>12x de R$ 10,03</span>');c=R(c,'"price":"48.50"','"price":"97.00"');c=R(c,'"dateModified":"2026-12-24"',f'"dateModified":"{D}"');c=R(c,'valor:48.5','valor:97');# catálogo: campos do Search Console (descrição e política de devolução), copiados das páginas de cada produto
+prod={}
+for _f in('index.html','tour-animado/index.html'):
+    for _m in re.findall(r'<script type="application/ld\+json">(.*?)</script>',rd(_f),re.S):
+        for _x in json.loads(_m).get('@graph',[]):
+            if _x.get('@type')=='Product':prod[_x['@id']]=_x
+_m=re.search(r'(<script type="application/ld\+json">)(.*?)(</script>)',c,re.S);_g=json.loads(_m.group(2));_n=0
+for _x in _g['@graph']:
+    if _x.get('@type')=='ItemList':
+        for _i in _x['itemListElement']:
+            _p=_i['item'];_s=prod[_p['@id']];_p['description']=_s['description'];_p['offers']['hasMerchantReturnPolicy']=_s['offers']['hasMerchantReturnPolicy'];_n+=1
+assert _n==3
+c=c[:_m.start(2)]+json.dumps(_g,ensure_ascii=False,separators=(',',':'))+c[_m.end(2):]
+wr('cursos/index.html',c)
 c=rd('tour-animado/index.html');c=R(c,'R$&nbsp;48,50.','R$&nbsp;97.');wr('tour-animado/index.html',c)
 c=rd('blog/index.html');c=R(c,'valor:48.5','valor:97');wr('blog/index.html',c)
 for f in('render-com-ia','prompts-para-arquitetos'):
