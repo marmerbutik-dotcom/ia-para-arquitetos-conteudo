@@ -4,4 +4,4 @@ function tic(){const r=F-Date.now();if(r<=0){C.forEach(c=>c.remove());clearInter
 C.forEach(c=>{const n=c.querySelector('.cont-n');n.hidden=false;for(const k in v){const e=n.querySelector('[data-'+k+']'),x=z(v[k]);if(e.textContent!==x)e.textContent=x}})}
 tic();id=setInterval(tic,1000)})();
 /* no celular, o WhatsApp flutuante espera a primeira dobra passar para não cobrir o preço */
-addEventListener('DOMContentLoaded',function(){const w=document.getElementById('wafl'),c=document.getElementById('compra');if(!w||!c||!('IntersectionObserver' in window))return;new IntersectionObserver(e=>w.classList.toggle('fora',e[0].isIntersecting)).observe(c)});
+addEventListener('DOMContentLoaded',function(){const w=document.getElementById('wafl'),c=document.getElementById('compra');if(!w||!c||!('IntersectionObserver' in window))return;new IntersectionObserver(e=>w.classList.toggle('fora',e[0].isIntersecting||e[0].boundingClientRect.top>0)).observe(c)});

@@ -34,7 +34,7 @@
 .ancora b{color:var(--ink);font-weight:500}
 @media (max-width:860px){
   #inicio .hero-t > .dtl{order:-1}
-  #inicio .compra{order:2}#inicio .vsl-v{order:3}#inicio .ganho{order:4}#inicio .nota-h{order:5}
+  #inicio .vsl-v{order:2}#inicio .compra{order:3}#inicio .ganho{order:4}#inicio .nota-h{order:5}
   #inicio h1{max-width:none}
 }
 @media (max-width:560px){.compra{padding:16px}.compra-s{grid-template-columns:1fr}.selo7{max-width:none}.cont-g{flex-direction:column;align-items:flex-start}.micro{font-size:.62rem;letter-spacing:.05em}}
